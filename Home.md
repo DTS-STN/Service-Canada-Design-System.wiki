@@ -22,6 +22,8 @@ Welcome to the DECD-Design-System wiki!
 
 [Comparison between Axes an other web browser tools]( https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a )
 
+[Screen Reader Tools for testing different browsers](https://dequeuniversity.com/screenreaders/)
+
 
 # Code Review Helpful Tips
 Based on ["How to Do Code Reviews Like a Human"](https://mtlynch.io/human-code-reviews-1/) by Michael Lynch
