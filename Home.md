@@ -24,6 +24,9 @@ Welcome to the DECD-Design-System wiki!
 
 [Screen Reader Tools for testing different browsers](https://dequeuniversity.com/screenreaders/)
 
+[Helpful Commands for Screen Reader Testing](https://www.tpgi.com/basic-screen-reader-commands-for-accessibility-testing/)
+
+
 
 # Code Review Helpful Tips
 Based on ["How to Do Code Reviews Like a Human"](https://mtlynch.io/human-code-reviews-1/) by Michael Lynch
