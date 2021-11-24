@@ -1,10 +1,10 @@
-# Brand
+# Brand - _Draft_
 
-# Colour
+# Colour - _Draft_
 
-# Type
+# Type - _Draft_
 
-# Images
+# Images - _Draft_
 blurb
 
 ## Photo Libraries
@@ -13,6 +13,6 @@ blurb
 ## Selecting for Diversity, Inclusion, and Accessibility
 blurb
 
-# Icons
+# Icons - _Draft_
 
-# Illustrations
+# Illustrations - _Draft_
