@@ -19,7 +19,29 @@ Additionally, the following libraries provide more inclusive photo sets with fre
 * [Jopwell Collection](https://jopwell.pixieset.com/thejopwellcollection/ )
 
 ## Selecting for Diversity, Inclusion, and Accessibility
-blurb
+
+### Principles 
+
+**Connection **
+* Have more than one person in an image 
+* Include realistic diversity: use authentic and genuine imagery, which is best conveyed using real people being themselves, that reflect everyday life, not actors hired to play a part 
+* Create a visible relationship between people that is positive 
+
+**Openness **
+* Include people with disabilities 
+* Feature non-traditional dimensions of diversity like people with larger bodies 
+* Include unique subsets of diverse populations 
+* Have people with intersectionality in diversity 
+
+**Balance **
+* Everyone is featured with the same prominence 
+* Ensure multiple dimensions of diversity are represented in an image 
+* Represent the spectrum of people that your potential customer base could be 
+
+### Setting and environment 
+When choosing images, the context is as important as the focus of the person(s) or object(s).  
+
+Consider the portrayal of a senior’s experience. The first photo implies a sedentary lifestyle and loss of mobility, not only by the focus on the game, but also the setting. The second photo is fully of action and life, which is reinforced by the context. 
 
 # Icons - _Draft_
 
