@@ -1,14 +1,5 @@
 Welcome to the DECD-Design-System wiki!
 
-# Articles
-
-# Styles
-Type
-
-# Components
-
-# Templates
-
 # Testing Documentation
 
 ## Useful Links
