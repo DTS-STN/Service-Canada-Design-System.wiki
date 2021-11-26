@@ -47,11 +47,13 @@ Consider the portrayal of a senior’s experience. The first photo implies a sed
 **IMAGE 1 (Do Not Use)** Playing games in doors. Dark room. Seated with wheelchair and walker clearly visible.
  
 ![Old retired husband and wife enjoying chess game](https://image.freepik.com/free-photo/old-retired-husband-wife-enjoying-chess-game_482257-10105.jpg)
+
 <a href="https://www.freepik.com/photos/people">People photo created by DCStudio - www.freepik.com</a>
 
 **IMAGE 2 (Good To Use)** Exercising outdoors. Bright lighting. Green colour symbolizing life and vitality.
  
 ![Group of senior friends jogging together in a park Free Photo](https://image.freepik.com/free-photo/group-senior-friends-jogging-together-park_53876-46873.jpg)
+
 <a href="https://www.freepik.com/photos/health">Health photo created by rawpixel.com - www.freepik.com</a>
 
 ### Products and services for everyone
@@ -62,17 +64,17 @@ Consider the suggestion of technology to enhance connection within a virtual env
 **IMAGE 1 (Do Not Use)** Use of technology to overcome physical disabilities
 
 ![Retired woman using vr glasses and nurse assisting](https://image.freepik.com/free-photo/retired-woman-using-vr-glasses-nurse-assisting_482257-19566.jpg)
+
 <a href="https://www.freepik.com/photos/people">People photo created by DCStudio - www.freepik.com</a>
 
 **IMAGE 2 (Good To Use)** Use of technology to explore new experiences
 
 ![Photo of virtual reality glasses on office table](https://image.freepik.com/free-photo/photo-virtual-reality-glasses-office-table_1163-4349.jpg)
+
 <a href="https://www.freepik.com/photos/business">Business photo created by yanalya - www.freepik.com</a>
 
 ### Text size, placement, and contrast 
 If you feel it is necessary to include text on top of images, ensure compliance with WCAG guidelines by adjusting the size, placement, and contrast. Simple tools can be used to test for visibility (e.g. http://www.brandwood.com/a11y/)   
-
-Consider the following example. The first image shows small, dark text over a dark region of the image, while the second shows dark text over a light region of the image. Which is easier to see? While the placement and contrast helped the test pass on one criteria, an increase in the size of the text helped move it a bit more.  
 
 IMAGE 1 (X) Fails all tests
 
@@ -94,11 +96,13 @@ Consider the portrayal of a senior’s friend group. The first photo does a good
 **IMAGE 1 (Do Not Use)** Same age, Same race
 
 ![Modern seniors taking picture of themselves](https://image.freepik.com/free-photo/modern-seniors-taking-picture-themselves_1098-13089.jpg)
+
 <a href="https://www.freepik.com/photos/coffee">Coffee photo created by pressfoto - www.freepik.com</a>
 
 **IMAGE 2 (Good To Use)** Mixed race, age, and abilities
 
 ![Group of friends meeting after work](https://image.freepik.com/free-photo/group-friends-meeting-after-work_53876-146044.jpg)
+
 <a href="https://www.freepik.com/photos/people">People photo created by rawpixel.com - www.freepik.com</a>
 
 # Icons - _Draft_
