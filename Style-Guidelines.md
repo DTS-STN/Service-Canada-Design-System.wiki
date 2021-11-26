@@ -91,14 +91,15 @@ When selecting images for your site, remember to ask yourself:
 
 Consider the portrayal of a senior’s friend group. The first photo does a good job of showing mixed races. The second photo additional shows that people can have friends of all ages and body types. 
 
-IMAGE 1 (X) Same age, Same race
+**IMAGE 1 (Do Not Use)** Same age, Same race
 
 ![Modern seniors taking picture of themselves](https://image.freepik.com/free-photo/modern-seniors-taking-picture-themselves_1098-13089.jpg)
 <a href="https://www.freepik.com/photos/coffee">Coffee photo created by pressfoto - www.freepik.com</a>
 
-IMAGE 2 (Y) Mixed race, age, and body types
+**IMAGE 2 (Good To Use)** Mixed race, age, and abilities
 
-
+![Group of friends meeting after work](https://image.freepik.com/free-photo/group-friends-meeting-after-work_53876-146044.jpg)
+<a href="https://www.freepik.com/photos/people">People photo created by rawpixel.com - www.freepik.com</a>
 
 # Icons - _Draft_
 
