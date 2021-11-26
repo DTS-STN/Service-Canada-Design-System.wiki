@@ -23,18 +23,18 @@ Additionally, the following libraries provide more inclusive photo sets with fre
 
 ### Principles 
 
-**Connection **
+**Connection**
 * Have more than one person in an image 
 * Include realistic diversity: use authentic and genuine imagery, which is best conveyed using real people being themselves, that reflect everyday life, not actors hired to play a part 
 * Create a visible relationship between people that is positive 
 
-**Openness **
+**Openness**
 * Include people with disabilities 
 * Feature non-traditional dimensions of diversity like people with larger bodies 
 * Include unique subsets of diverse populations 
 * Have people with intersectionality in diversity 
 
-**Balance **
+**Balance**
 * Everyone is featured with the same prominence 
 * Ensure multiple dimensions of diversity are represented in an image 
 * Represent the spectrum of people that your potential customer base could be 
