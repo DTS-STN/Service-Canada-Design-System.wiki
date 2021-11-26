@@ -109,6 +109,18 @@ Consider the portrayal of a senior’s friend group. The first photo does a good
 
 # Illustrations - _Draft_
 
-Start by checking out the general pattern and style guidance from the Canada.ca design system and GC Design Library in Figma.
+Start by checking out the general [pattern](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) in Figma.  
 
-In addition to what’s specified above, we have additional guidance on where to find images, and how to better select for diversity, inclusion, and accessibility.
+In addition to what’s specified above, we have additional guidance on where to find images, and how to better select for diversity, inclusion, and accessibility. 
+
+## Photo Libraries
+DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
+
+Additionally, the following libraries provide more inclusive photo sets with free, creative commons licenses:
+* [Ouch!](https://icons8.com/ouch)
+* [Absurd](https://absurd.design/illustrations.html)
+* [Stubborn](https://genderphotos.vice.com/)
+* [Whoosh](https://www.ls.graphics/whoosh)
+* [Charco Illustrations]
+* [Humaaans]
+* [UnDraw]
