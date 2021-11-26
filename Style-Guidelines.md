@@ -44,6 +44,39 @@ When choosing images, the context is as important as the focus of the person(s) 
 
 Consider the portrayal of a senior’s experience. The first photo implies a sedentary lifestyle and loss of mobility, not only by the focus on the game, but also the setting. The second photo is fully of action and life, which is reinforced by the context. 
 
+IMAGE 1 (X) Playing games in doors. Dark room. Seated with wheelchair and walker clearly visible. 
+IMAGE 2 (Y) Exercising outdoors. Bright lighting. Green colour symbolizing life and vitality. 
+
+### Products and services for everyone
+At some point, it becomes impossible to include the full diversity of people that may use your product or service offering. To avoid excluding important individuals or groups, it may be better to select images that don’t include people at all. 
+
+Consider the suggestion of technology to enhance connection within a virtual environment. The first photo implies that it is mainly for those who have physical disabilities, while the photo of second implies active movement is required. Instead, better to focus on the technology itself, and show the games and environments from the inside view of what the individuals will experience. 
+
+IMAGE 1 (X) Use of technology to overcome physical disabilities
+IMAGE 2 (Y) Use of technology to explore new experiences
+
+### Text size, placement, and contrast 
+If you feel it is necessary to include text on top of images, ensure compliance with WCAG guidelines by adjusting the size, placement, and contrast. Simple tools can be used to test for visibility (e.g. http://www.brandwood.com/a11y/)   
+
+Consider the following example. The first image shows small, dark text over a dark region of the image, while the second shows dark text over a light region of the image. Which is easier to see? While the placement and contrast helped the test pass on one criteria, an increase in the size of the text helped move it a bit more.  
+
+IMAGE 1 (X) Fails all tests
+IMAGE 2 (Y) Passes all tests
+
+### Check your own biases 
+When selecting images for your site, remember to ask yourself: 
+
+* Who is missing or excluded?  
+* Can any photos be swapped out for a different type of person? 
+* Would I want to be portrayed this way? If this was a photo of me or someone I love, would I be okay with how they are represented? 
+* Are any stereotypes being perpetuated in the photo I am using? Am I depicting someone in the role our culture typically puts them in or making a more unexpected choice?  
+* Can everyone who might view the photo see someone like themselves represented in it? 
+
+Consider the portrayal of a senior’s friend group. The first photo does a good job of showing mixed races. The second photo additional shows that people can have friends of all ages and body types. 
+
+IMAGE 1 (X) Same age, Same race
+IMAGE 2 (Y) Mixed race, age, and body types
+
 # Icons - _Draft_
 
 # Illustrations - _Draft_
