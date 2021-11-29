@@ -10,5 +10,9 @@ AUGMENTED - Missing line heights were added
 
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=2%3A206)
 
+![H1, H2](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1%2C%20H2.PNG)
+![H3, H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H3%2C%20H4.PNG)
+![H5, H6](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H5%2C%20H6.PNG)
+
 # Body Text (p) - _Draft_
 Body text was accepted from the [GC Design Figma Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A77)
