@@ -129,8 +129,8 @@ Additionally, the following libraries provide more inclusive photo sets with fre
 
 In many instances, Illustrations should be used over images in certain circumstances:
 * When looking to provide visual context/tell a story
-* Data representation (charts/graphs)
 * To add a personal feel to your images
+* Data representation (charts/graphs)
 
 There are also certain cases, where it is not advisable to use illustrations:
 * Authenticity
@@ -140,11 +140,29 @@ There are also certain cases, where it is not advisable to use illustrations:
 
 #### Visual Context
 
-An illustration can also be used for Storytelling or to provide context. At times words will not be enough to provide context for what you need to pass on to the user, and an image may not be readily available or will have to be heavily modified. Instead an illustration will help in conveying the whole context. 
+An illustration can be used for Storytelling or to provide context. At times words will not be enough to provide context for what you need to pass on to the user, and an image may not be readily available or will have to be heavily modified. Instead an illustration will help in conveying the whole context. 
 
 ![Modern diverse group of people](https://image.freepik.com/free-vector/multicultural-people-standing-together_74855-6583.jpg)
 
-<a href="https://image.freepik.com/free-vector/multicultural-people-standing-together_74855-6583.jpg">Multicultural people standing together photo created by pch.vector - www.freepik.com</a>
+<a href="https://www.freepik.com/search?dates=any&demographic=any-people&format=search&page=1&query=diversity&sort=popular">Multicultural people standing together photo created by pch.vector - www.freepik.com</a>
 
 This illustration shows many people of various interests from various backgrounds. This specific illustration conveys that what we are doing is for all. The illustration is also able to convey the mood or feelings of the individual as well to the viewer as noted by the little symbols (sunshine, music note, heart etc) above the illustrated people.
 
+#### Personal Feel
+
+Illustrations work well if you want to convey a sense of uniqueness or brand to the user. This could include characters, colours, designs that could be associated to your brand that would otherwise be difficult to find in a specific image.
+
+![Branding feel](https://image.freepik.com/free-psd/stationery-branding-mockup-scene-creator_165789-248.jpg)
+
+<a href="https://www.freepik.com/search?dates=any&demographic=any-people&format=search&page=1&query=brand&sort=popular">Branding photo created by Freepix - www.freepik.com</a>
+
+This illustration is for a brand called Simple. From the illustration this brand focuses on gray/greens and browns (earthy tones) for it's colours. It also shows many screens meaning that this brand's app can be accessed from multiple devices at once.
+
+#### Graphs and Charts
+
+Illustrations are used for charts and graphs to depict the data you are representing.
+![Graphs](https://image.freepik.com/free-vector/two-infographic-charts_1057-287.jpg)
+
+<a href="https://www.freepik.com/search?format=search&page=1&query=graphs%20charts">Branding photo created by Ibrandify - www.freepik.com</a>
+
+The above charts are two examples of data depicting money spent over the year and where it was spent. This helps identify to the user that this person/company's spending habits over the year.
