@@ -12,7 +12,9 @@ Full list can be found in the [DECD Design System Extended Figma Library](https:
 # Type - _Draft_
 Typography were imported from the GC Design Library Figma, then:
 
-AUGMENTED - Missing line heights were added  
+AUGMENTED - Missing line heights were added
+
+ADDED - Display face was added  
 
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1)
 
