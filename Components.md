@@ -16,4 +16,5 @@ Full list can be found in the [DECD Design System Extended Figma Library](https:
 
 # Body Text (p) - _Draft_
 Body text was accepted from the [GC Design Figma Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A77)
+
 ![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body.PNG)
