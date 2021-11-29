@@ -136,7 +136,7 @@ Additionally, the following libraries provide more inclusive photo sets with fre
 * [Humaaans](https://www.humaaans.com/)
 * [UnDraw](https://undraw.co/illustrations)
 
-##Illustrations Over Images
+## Illustrations Over Images
 
 In many instances, Illustrations should be used over images in certain circumstances:
 * When looking to provide visual context/tell a story
@@ -194,18 +194,18 @@ If the goal is to look authentic and/or to endorse a product, then an illustrati
 
 Although both of these images have people drinking, the first one conveys a sense of authenticity and endorsement for the drink that the woman is holding. This is because one can relate to the realism of the photo. The second one, although does provide two people drinking, does not convey the same level of realism or endorsement. If the goal is to tell a story that the people are drinking then the second one works well. If the goal is to sell the water bottle or the drink, then the first image would work better for the product.
 
-### Best Practices
+## Best Practices
 Here are some best practices when selecting or creating illustrations:
 * Reusable Assets
 * Colours
 * Accessibility
 * Charts and Graphs
 
-#### Reusable Assets
+### Reusable Assets
 
 It is a good practice to make or use reusable assets especially if you intend that there will many illustrations that you will be using over your site. This will allow the building of a library so that as you have/create more illustrations, they are easier to maintain or create new ones based on the assets you have. 
 
-#### Colours
+### Colours
 
 There are some best practices for how to use colours in illustrations
 * 2-4 (max) colours used
@@ -219,11 +219,11 @@ There are some best practices for how to use colours in illustrations
 <a href="https://www.freepik.com/search?dates=any&demographic=any-people&format=search&page=1&query=Colour%20wheel&sort=popular">Colour wheel vectors created by macrovector- www.freepik.com</a>
 
 
-#### Accessibility
+### Accessibility
 
 Ensure that colours (mentioned above), fonts and aspects of the illustration meet the accessibility requirements set. Illustrations should have valid colour contrasts, colour combinations and font sizes at a minimum. Your message may not be conveyed if your illustrations are for more than decoration and are not consumable by some of the users.
 
-#### Charts and Graphs
+### Charts and Graphs
 
 Colours
 * Use different colours to convey different data items (not just shades of the same colour)
