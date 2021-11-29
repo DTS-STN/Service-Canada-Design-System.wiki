@@ -121,6 +121,6 @@ Additionally, the following libraries provide more inclusive photo sets with fre
 * [Absurd](https://absurd.design/illustrations.html)
 * [Stubborn](https://genderphotos.vice.com/)
 * [Whoosh](https://www.ls.graphics/whoosh)
-* [Charco Illustrations]
-* [Humaaans]
-* [UnDraw]
+* [Charco Illustrations](https://www.karthiksrinivas.in/charco)
+* [Humaaans](https://www.humaaans.com/)
+* [UnDraw](https://undraw.co/illustrations)
