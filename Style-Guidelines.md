@@ -16,7 +16,7 @@ Below is a mapping of the new generic colour names that are used in the Extended
 # Type - _Draft_
 Typography were imported from the GC Design Library Figma, then:
 
-AUGMENTED - Missing line heights were added
+AUGMENTED - Missing line heights were added to Headings and Body text
 
 ADDED - Display face was added  
 
