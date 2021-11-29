@@ -214,6 +214,11 @@ There are some best practices for how to use colours in illustrations
 * Using complimentary and analogus colours in the same illustration can add with detail/depth
 * Uses hues within a colour instead of resorting to different colours automatically
 
+![Colour wheel](https://image.freepik.com/free-vector/color-theory-poster_1284-24503.jpg)
+
+<a href="https://www.freepik.com/search?dates=any&demographic=any-people&format=search&page=1&query=Colour%20wheel&sort=popular">Colour wheel vectors created by macrovector- www.freepik.com</a>
+
+
 #### Accessibility
 
 Ensure that colours (mentioned above), fonts and aspects of the illustration meet the accessibility requirements set. Illustrations should have valid colour contrasts, colour combinations and font sizes at a minimum. Your message may not be conveyed if your illustrations are for more than decoration and are not consumable by some of the users.
