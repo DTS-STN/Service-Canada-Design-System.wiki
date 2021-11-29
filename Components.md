@@ -6,6 +6,6 @@ Component has been added and can be found in the [DECD Design System Extended Fi
 # Heading <H1-H6> - DRAFT
 Headings were imported from the GC Design Library Figma, then:
 
-ALTERED - line-heights were added
+AUGMENTED - Missing line heights were added
 
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=2%3A206)
