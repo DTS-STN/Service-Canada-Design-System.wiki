@@ -130,7 +130,7 @@ Start by checking out the general [pattern](https://design.canada.ca/common-desi
 
 In addition to what’s specified above, we have additional guidance on when to use when to use illustrations and best practices. 
 
-## Photo Libraries
+## Illustration Libraries
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
 
 Additionally, the following libraries provide more inclusive photo sets with free, creative commons licenses:
