@@ -124,3 +124,25 @@ Additionally, the following libraries provide more inclusive photo sets with fre
 * [Charco Illustrations](https://www.karthiksrinivas.in/charco)
 * [Humaaans](https://www.humaaans.com/)
 * [UnDraw](https://undraw.co/illustrations)
+
+##Illustrations Over Images
+
+In many instances, Illustrations should be used over images in certain circumstances:
+* When looking to provide visual context/tell a story
+* Data representation (charts/graphs)
+* To add a personal feel to your images
+
+There are also certain cases, where it is not advisable to use illustrations:
+* Authenticity
+* Endorsement
+
+###When To Use
+
+#### Visual Context
+
+An illustration can also be used for Storytelling or to provide context. At times words will not be enough to provide context for what you need to pass on to the user, and an image may not be readily available or will have to be heavily modified. Instead an illustration will help in conveying the whole context. 
+
+![Modern diverse group of people](https://image.freepik.com/free-vector/multicultural-people-standing-together_74855-6583.jpg)
+
+This illustration shows many people of various interests from various backgrounds. This specific illustration conveys that what we are doing is for all. The illustration is also able to convey the mood or feelings of the individual as well to the viewer as noted by the little symbols (sunshine, music note, heart etc) above the illustrated people.
+
