@@ -13,7 +13,7 @@ Below is a mapping of the new generic colour names that are used in the Extended
 
 [Colour mapping anatomy](https://014gc.sharepoint.com/sites/DECD/DFFA%20Document%20Library/Forms/AllItems.aspx?id=%2Fsites%2FDECD%2FDFFA%20Document%20Library%2FDesign%20System%2FImages%20for%20documentation%2FColour%20Anatomy%2EPNG&parent=%2Fsites%2FDECD%2FDFFA%20Document%20Library%2FDesign%20System%2FImages%20for%20documentation)
 
-![](https://014gc.sharepoint.com/:i:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/Colours/DS-Colours-Neutrals.PNG)
+![](https://014gc.sharepoint.com/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/Colours/DS-Colours-Neutrals.PNG)
 
 # Type - _Draft_
 Typography were imported from the GC Design Library Figma, then:
