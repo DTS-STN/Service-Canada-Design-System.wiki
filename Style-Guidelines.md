@@ -126,6 +126,26 @@ Consider the portrayal of a senior’s friend group. The first photo does a good
 Start by checking out the general pattern and style guidance from the Canada.ca design system and GC Design Library in Figma.
 
 In addition to what’s specified above, we have additional guidance on icons. 
+## Best Practices 
+For inclusivity purposes:
+* ensure icons are always accompanied by a visible text label.
+* avoid using icons with conflicting meanings.
+
+## Formatting 
+When formatting an icon: 
+* place the icon in line with its associated text label and center align icons. 
+* match the icon colour to the text it is next to. 
+* use solid colours only. 
+
+## Sizes
+**General Use Icons**
+Scale icon frames to be 20px X 20px to use for buttons, form fields, external or email links, and links to non-HTML files. 
+
+**Alert Icons** 
+Scales icon frames to 26px X 26px for alert icons.
+
+**Social Media **
+Scale Social Media icon frames to 32px X 32px for social media feeds.
 
 # Illustrations - _Draft_
 
