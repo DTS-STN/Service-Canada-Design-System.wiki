@@ -13,6 +13,9 @@ Below is a mapping of the new generic colour names that are used in the Extended
 
 ![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20Anatomy.PNG)
 
+
+![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping.png)
+
 # Type - _Draft_
 Typography were imported from the GC Design Library Figma, then:
 
