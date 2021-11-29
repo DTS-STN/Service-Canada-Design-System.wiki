@@ -196,7 +196,40 @@ Although both of these images have people drinking, the first one conveys a sens
 
 ### Best Practices
 Here are some best practices when selecting or creating illustrations:
-* Use reusable assets to build a library as you go
+* Reusable Assets
 * Colours
 * Accessibility
 * Charts and Graphs
+
+#### Reusable Assets
+
+It is a good practice to make or use reusable assets especially if you intend that there will many illustrations that you will be using over your site. This will allow the building of a library so that as you have/create more illustrations, they are easier to maintain or create new ones based on the assets you have. 
+
+#### Colours
+
+There are some best practices for how to use colours in illustrations
+* 2-4 (max) colours used
+* If using complementary colours, ensure that they are not jarring to the eye (contrast ratios)
+* Stick to analogus colours if possible (colours next to each other on the colour wheel)
+* Using complimentary and analogus colours in the same illustration can add with detail/depth
+* Uses hues within a colour instead of resorting to different colours automatically
+
+#### Accessibility
+
+Ensure that colours (mentioned above), fonts and aspects of the illustration meet the accessibility requirements set. Illustrations should have valid colour contrasts, colour combinations and font sizes at a minimum. Your message may not be conveyed if your illustrations are for more than decoration and are not consumable by some of the users.
+
+#### Charts and Graphs
+
+Colours
+* Use different colours to convey different data items (not just shades of the same colour)
+* Use high contrasts colours
+* Use text and labels to identify elements
+
+Fonts
+* Avoid display fonts
+* Stick to serif fonts
+* Place labels in easy to read manners
+
+Axis
+* Use regular intervals
+* Use separate charts if there's a wide range for data points
