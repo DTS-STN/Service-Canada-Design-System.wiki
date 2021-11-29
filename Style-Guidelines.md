@@ -125,7 +125,7 @@ Consider the portrayal of a senior’s friend group. The first photo does a good
 # Icons - _Draft_
 Start by checking out the general pattern and style guidance from the Canada.ca design system and GC Design Library in Figma.
 
-In addition to what’s specified above, we have additional guidance on when to use when to use illustrations and best practices.
+In addition to what’s specified above, we have additional guidance on icons. 
 
 # Illustrations - _Draft_
 
