@@ -244,3 +244,5 @@ Fonts
 Axis
 * Use regular intervals
 * Use separate charts if there's a wide range for data points
+
+![](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20Anatomy.PNG)
