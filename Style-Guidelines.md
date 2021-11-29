@@ -177,7 +177,7 @@ If the goal is to look authentic and/or to endorse a product, then an illustrati
 
 <a href="https://www.freepik.com/search?dates=any&demographic=any-people&format=search&page=1&query=sports%20drink&sort=popular">Drinking photo created by marymarkevich - www.freepik.com</a>
 
-![Illustration Drink] (https://image.freepik.com/free-vector/young-man-woman-drinking-water-orange-juice-very-hot-summer-days_10045-403.jpg)
+![Illustration Drink](https://image.freepik.com/free-vector/young-man-woman-drinking-water-orange-juice-very-hot-summer-days_10045-403.jpg)
 
 <a href="https://www.freepik.com/search?dates=any&demographic=any-people&format=search&page=1&query=sports%20drink&sort=popular">Drinking illustration created by syarifahbit- www.freepik.com</a>
 
