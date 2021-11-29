@@ -146,7 +146,7 @@ Scale icon frames to be 20px X 20px to use for buttons, form fields, external or
 
 Scales icon frames to 26px X 26px for alert icons.
 
-**Social Media **
+**Social Media**
 
 Scale Social Media icon frames to 32px X 32px for social media feeds.
 
