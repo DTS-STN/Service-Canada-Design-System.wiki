@@ -4,6 +4,7 @@
 Colours were imported from the GC Design Library Figma, then:
 
 ALTERED - Functional names were replaced with generic colour names
+
 AUGMENTED - Additional shades were created to allow for flexibility and choice
 
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
