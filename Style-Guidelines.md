@@ -143,7 +143,8 @@ There are also certain cases, where it is not advisable to use illustrations:
 An illustration can also be used for Storytelling or to provide context. At times words will not be enough to provide context for what you need to pass on to the user, and an image may not be readily available or will have to be heavily modified. Instead an illustration will help in conveying the whole context. 
 
 ![Modern diverse group of people](https://image.freepik.com/free-vector/multicultural-people-standing-together_74855-6583.jpg)
-<a href="https://www.freepik.com/free-vector/multicultural-people-standing-together_9176081.htm#page=1&query=diversity&position=2&from_view=search">People photo created by pch.vector - www.freepik.com</a>
+
+<a href="https://image.freepik.com/free-vector/multicultural-people-standing-together_74855-6583.jpg">Multicultural people standing together photo created by pch.vector - www.freepik.com</a>
 
 This illustration shows many people of various interests from various backgrounds. This specific illustration conveys that what we are doing is for all. The illustration is also able to convey the mood or feelings of the individual as well to the viewer as noted by the little symbols (sunshine, music note, heart etc) above the illustrated people.
 
