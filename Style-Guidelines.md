@@ -124,7 +124,7 @@ Consider the portrayal of a senior’s friend group. The first photo does a good
 
 Start by checking out the general [pattern](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) in Figma.  
 
-In addition to what’s specified above, we have additional guidance on when to use when to use illustrations and best practices for illustrations. 
+In addition to what’s specified above, we have additional guidance on when to use when to use illustrations and best practices. 
 
 ## Photo Libraries
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
