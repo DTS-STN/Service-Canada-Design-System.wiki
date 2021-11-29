@@ -11,7 +11,7 @@ Full list can be found in the [DECD Design System Extended Figma Library](https:
 
 Below is a mapping of the new generic colour names that are used in the Extended Figma to the functional names in the GC Design Library Core Figma.
 
-![Colour mapping anatomy](src/assets/wiki_images/Colour Anatomy.PNG)
+![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20Anatomy.PNG)
 
 # Type - _Draft_
 Typography were imported from the GC Design Library Figma, then:
