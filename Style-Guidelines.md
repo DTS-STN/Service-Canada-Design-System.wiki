@@ -163,7 +163,7 @@ Illustrations work well if you want to convey a sense of uniqueness or brand to 
 
 <a href="https://www.freepik.com/search?dates=any&demographic=any-people&format=search&page=1&query=brand&sort=popular">Branding illustration created by Freepix - www.freepik.com</a>
 
-This illustration is for a brand called Simple. From the illustration this brand focuses on gray/greens and browns (earthy tones) for it's colours. It also shows many screens meaning that this brand's app can be accessed from multiple devices at once.
+This illustration is for a stationary brand called Simple. From the illustration this brand focuses on gray/greens and browns (earthy tones) for it's colours. It also shows many screens meaning that this brand's app can be accessed from multiple devices at once. This Illustration has more of a real feel to help sell the stationary 
 
 #### Graphs and Charts
 
