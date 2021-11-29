@@ -193,3 +193,10 @@ If the goal is to look authentic and/or to endorse a product, then an illustrati
 <a href="https://www.freepik.com/search?dates=any&demographic=any-people&format=search&page=1&query=sports%20drink&sort=popular">Drinking illustration created by syarifahbit- www.freepik.com</a>
 
 Although both of these images have people drinking, the first one conveys a sense of authenticity and endorsement for the drink that the woman is holding. This is because one can relate to the realism of the photo. The second one, although does provide two people drinking, does not convey the same level of realism or endorsement. If the goal is to tell a story that the people are drinking then the second one works well. If the goal is to sell the water bottle or the drink, then the first image would work better for the product.
+
+### Best Practices
+Here are some best practices when selecting or creating illustrations:
+* Use reusable assets to build a library as you go
+* Colours
+* Accessibility
+* Charts and Graphs
