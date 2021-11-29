@@ -139,12 +139,15 @@ When formatting an icon:
 
 ## Sizes
 **General Use Icons**
+
 Scale icon frames to be 20px X 20px to use for buttons, form fields, external or email links, and links to non-HTML files. 
 
 **Alert Icons** 
+
 Scales icon frames to 26px X 26px for alert icons.
 
 **Social Media **
+
 Scale Social Media icon frames to 32px X 32px for social media feeds.
 
 # Illustrations - _Draft_
