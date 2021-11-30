@@ -58,6 +58,7 @@ Do not use the horizontal line to:
 * create a border around content or an object 
 * group content together
 
+## Types
 The horizontal line comes in three states:  regular, prominent, and muted.
 
 # Vertical Divider - _Draft_ 
