@@ -1,9 +1,9 @@
-# Grids / Responsive Breakpoints - _Draft_
+# Grids / Responsive Breakpoints - _Preview_
 Grids did not exist in the Canada.ca Design System.
 
 Component has been added and can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480)
 
-# Headings (H1-H6) - _Draft_
+# Headings (H1-H6) - _Preview_
 Headings were imported from the GC Design Library Figma, then:
 
 AUGMENTED - Missing line heights were added
@@ -14,7 +14,7 @@ Full list can be found in the [DECD Design System Extended Figma Library](https:
 ![H3, H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H3%2C%20H4.PNG)
 ![H5, H6](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H5%2C%20H6.PNG)
 
-# Body Text (p) - _Draft_
+# Body Text (p) - _Preview_
 Body text was accepted from the [GC Design Figma Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A77)
 
 ![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body.PNG)
