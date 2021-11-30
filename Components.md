@@ -15,6 +15,7 @@ Full list can be found in the [DECD Design System Extended Figma Library](https:
 Heading fonts must be consistent across Canada.ca pages, follow the heading hierarchy, and should be easily readable across devices. There are two type sets: one for desktop and tablet and one for small devices. 
 
 Heading 1 contains a red ruler underline. 
+![H1 Red Ruler Underline ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1-%20Red%20underline.png)
 
 ### Desktop and tablet
 When designing for desktop and tablet use the type sizing and line height below.  
@@ -25,6 +26,9 @@ When designing for desktop and tablet use the type sizing and line height be
 
 ### Small devices
 When designing for small devices use the type sizing and line height below. 
+![Small Device H1 H2 ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20Device-%20H1%2C%20H2.PNG)
+![Small device H3 H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H3%2CH4.PNG)
+![Small device H4 H5](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H5%2CH6.PNG)
 
 # Body Text (p) - _Preview_
 Body text was accepted from the [GC Design Figma Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A77)
