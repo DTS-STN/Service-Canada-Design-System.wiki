@@ -14,7 +14,6 @@ Full list can be found in the [DECD Design System Extended Figma Library](https:
 ## Usage 
 Heading fonts must be consistent across Canada.ca pages, follow the heading hierarchy, and should be easily readable across devices. There are two type sets: one for desktop and tablet and one for small devices. 
 
-## When to use
 ### Heading 1 
 
 * There can only be one Heading 1 per page.
