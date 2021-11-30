@@ -4,7 +4,7 @@ Grids did not exist in the Canada.ca Design System.
 Component has been added and can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480)
 
 # Headings (H1-H6) - _Preview_
-Headings were imported from the GC Design Library Figma, then:
+Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). Designs were imported from the GC Design Library Figma, then: 
 
 AUGMENTED - Missing line heights were added
 
