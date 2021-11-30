@@ -4,7 +4,6 @@
 Colours were imported from the GC Design Library Figma, then:
 
 ALTERED - Functional names were replaced with generic colour names
-
 AUGMENTED - Additional shades were created to allow for flexibility and choice
 
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
@@ -13,14 +12,12 @@ Below is a mapping of the new generic colour names that are used in the Extended
 
 ![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20Anatomy.PNG)
 
-
 ![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping.png)
 
 # Type - _Draft_
 Typography were imported from the GC Design Library Figma, then:
 
 AUGMENTED - Missing line heights were added to Headings and Body text
-
 ADDED - Display face was added  
 
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1)
@@ -28,7 +25,7 @@ Full list can be found in the [DECD Design System Extended Figma Library](https:
 # Images - _Draft_
 Start by checking out the general [pattern](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) in Figma.  
 
-In addition to what’s specified above, we have additional guidance on where to find images, and how to better select for diversity, inclusion, and accessibility. 
+In addition to what’s specified above, we have included guidance on where to find images, and how to better select for diversity, inclusion, and accessibility. 
 
 ## Photo Libraries
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
