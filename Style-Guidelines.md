@@ -7,6 +7,8 @@ ALTERED - Functional names were replaced with generic colour names
 
 AUGMENTED - Additional shades were created to allow for flexibility and choice
 
+Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/colours.html) guidance on using colours.
+
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
 
 Below is a mapping of the new generic colour names that are used in the Extended Figma to the functional names in the GC Design Library Core Figma.
@@ -21,6 +23,8 @@ Typography were imported from the GC Design Library Figma, then:
 AUGMENTED - Missing line heights were added to Headings and Body text
 
 ADDED - Display face was added  
+
+Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/typography.html) guidance on using type.
 
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1)
 
