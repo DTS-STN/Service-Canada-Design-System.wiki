@@ -39,9 +39,9 @@ Body text was accepted from the [GC Design Figma Library](https://www.figma.com/
 
 ![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body.PNG)
 
-# Image <IMG> - _Draft _
+# Image (IMG) - _Draft_
 
-# Section <DIV> - _Draft_
+# Section (DIV) - _Draft_
 
 # Horizontal Line - _Draft_
 
