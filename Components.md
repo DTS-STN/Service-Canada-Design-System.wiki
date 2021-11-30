@@ -14,9 +14,11 @@ Full list can be found in the [DECD Design System Extended Figma Library](https:
 ## Usage 
 Heading fonts must be consistent across Canada.ca pages, follow the heading hierarchy, and should be easily readable across devices. There are two type sets: one for desktop and tablet and one for small devices. 
 
+## When to use
 ### Heading 1 
 
-There can only be one Heading 1 per page and Heading 1 is the only heading to contain a red ruler underline. 
+* There can only be one Heading 1 per page.
+* Heading 1 is the only heading to contain a red ruler underline. 
 
 ![H1 Red Ruler Underline ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1-%20Red%20underline.png)
 
