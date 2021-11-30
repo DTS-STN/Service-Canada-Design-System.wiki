@@ -12,7 +12,7 @@ AUGMENTED - Missing line heights were added
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=2%3A206)
 
 ## Usage 
-Heading fonts must be consistent across Canada.ca pages, follow the heading hierarchy, and should be easily readable across devices. There are two type sets: one for desktop and tablet and one for small devices. 
+Heading fonts must be consistent across Canada.ca pages, follow the heading hierarchy (**ADD LINK TO ACCESSIBILITY GUIDELINES**), and should be easily readable across devices. There are two type sets: one for desktop and tablet and one for small devices. 
 
 ### Heading 1 
 
