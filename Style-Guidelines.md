@@ -125,7 +125,7 @@ Consider the portrayal of a senior’s friend group. The first photo does a good
 <a href="https://www.freepik.com/photos/people">People photo created by rawpixel.com - www.freepik.com</a>
 
 # Icons - _Draft_
-Start by checking out the general pattern and style guidance from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1) in Figma.
+Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1) in Figma.
 
 In addition to what’s specified above, we have additional guidance on icons. 
 ## Best Practices 
