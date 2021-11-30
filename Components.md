@@ -29,4 +29,4 @@ Body text was accepted from the [GC Design Figma Library](https://www.figma.com/
 
 # Text Link - _Draft_
 
-# Buttons - _Draft _
+# Buttons - _Draft_
