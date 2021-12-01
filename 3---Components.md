@@ -89,6 +89,7 @@ Body text was accepted from the [GC Design Figma Library](https://www.figma.com/
 * The divider can be orientated horizontally or vertically. 
 
 ![Horizontal dividers regular, prominent, muted states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Horizontal%20dividers.PNG)
+
 ![Vertical divider states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Vertical%20dividers.PNG)
 
 ## Usage
