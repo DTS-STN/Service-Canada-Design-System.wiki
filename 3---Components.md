@@ -83,27 +83,25 @@ Body text was accepted from the [GC Design Figma Library](https://www.figma.com/
 
 # Section (DIV) - _Draft_
 
-# Horizontal Divider - _Draft_
+# Dividers - _Draft_
 ## Anatomy 
-The horizontal divider comes in three states:  regular, prominent, and muted.
+* Dividers come in three states:  regular, prominent, and muted.
+* The divider can be orientated horizontally or vertically. 
+
 ![Horizontal dividers regular, prominent, muted states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Horizontal%20dividers.PNG)
+![Vertical divider states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Vertical%20dividers.PNG)
 
 ## Usage
-The horizontal line is used to divide content when using whitespace isn't enough. 
+Dividers are used to divide content when using whitespace isn't enough. 
 
-The horizontal line can be used to separate content in a: 
+Divivders can be used to separate content in a: 
 * card
 * table 
 * content area
 
-Do not use the horizontal line to: 
+Do not use a divider to: 
 * create a border around content or an object 
 * group content together
-
-
-# Vertical Divider - _Draft_ 
-
-![Vertical divider states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Vertical%20dividers.PNG)
 
 # Text Link - _Draft_
 
