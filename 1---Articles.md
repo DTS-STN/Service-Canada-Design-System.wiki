@@ -24,7 +24,9 @@ Describes the usability requirements for Government of Canada websites, includin
 
 Ensures the uniform application of a high level of web accessibility across Government of Canada websites and web applications.
 
-### WCAG 2.0 (list does not include AAA standards, only A and AA)
+### WCAG 2.0 
+
+(list does not include AAA standards, only A and AA)
 
 **[WCAG 2.0 Guidelines](https://www.w3.org/TR/WCAG20/#guidelines)**
 
@@ -39,3 +41,15 @@ A wide range of recommendations for making Web content more accessible to a wide
 An overview of:
 *  WCAG 2.0, which uses four design principles (each with their own guidelines and corresponding success criteria of level A, AA, or AAA), and
 *  WCAG 2.1, which is backwards compatible with WCAG 2.0 (the 2.0 success criteria are the same as in 2.1, but 2.1 has additional guidelines).
+
+### [Policy on Communications and Federal Identity](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=30683)
+
+🔗 https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=30683
+
+Gives context and rules for how the Government of Canada (GC) enables communication with the public about policies, programs, services and initiatives, including the administration of the GC official symbols.
+
+[Directive on the Management of Communications](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=30682)
+
+🔗 https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=30682
+
+Provides rules for managing and coordinating communications, including procedures for advertising, public opinion research, social media and web communications.
