@@ -32,7 +32,7 @@ The gutters in between columns have a fixed width and only scale when the text s
 ## Column Layout and text
 Layouts in our products are generally in an eight or 12 column configuration. The simplest layout is a centered, single block that spans eight columns. Alternatively, the layout can be extended to use the remaining four columns if there is a need for primary and secondary information.
 
-Using the default font size value in the Atlassian type stack, we can optimize the max width of paragraphs for a comfortable reading experience. There's an overall maximum width set in the layout to ensure that the line length of text does not exceed a readable measure of 100 characters per line. At 14px, the recommended line length falls at eight columns. With the exception of code, text blocks should not be set across more than that.
+Using the default font size value in the type stack, we can optimize the max width of paragraphs for a comfortable reading experience. There's an overall maximum width set in the layout to ensure that the line length of text does not exceed a readable measure of 100 characters per line. At 14px, the recommended line length falls at eight columns. With the exception of code, text blocks should not be set across more than that.
 
 ![Column layouts and text](https://images.ctfassets.net/8j5aqoy0ts8s/1nSrQ0AqcydTn6b9EFILbo/dd3fb27fdf6beaafcbfd45a5e65bab78/grid-text-layout.png)
 
