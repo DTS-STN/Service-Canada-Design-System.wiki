@@ -15,11 +15,6 @@ When documenting styles, the following sections should be included:
 4. **Links** - Provide links to references, research, and libraries where possible
 
 ***
-# Component Families
-**[Lego Theme]**
-A group of components with a similar design goal. Examples include: Forms, Tables, Reports, Cards, User, etc.
-
-***
 # Elemental Components
 **[Lego Bricks]**
 The designs and code that make up the building blocks of the design system. These generally follow the HTML elements. Examples include: Header (H1, H2..), Buttons, Form inputs, etc.) and some custom ones (Date Picker, Menu, Progress Bar, etc.)
@@ -28,6 +23,11 @@ The designs and code that make up the building blocks of the design system. Thes
 # Composite Components
 **[Lego Sets]**
 The designs and code that are made up of the building blocks to achieve design goals and a repeatable user experience. Examples include: Form, Table, Card, List, etc.
+
+***
+# Component Families
+**[Lego Theme]**
+A group of components with a similar design goal. Examples include: Forms, Tables, Reports, Cards, User, etc.
 
 ***
 # Guidelines
