@@ -76,3 +76,15 @@ This guidance supports the requirements in the Policy on Communications and Fede
 🔗 https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=27167
 
 Outlines procedures to ensure the ready availability and efficient, cost-effective publication of your communications products.
+
+### [Official Languages Act ](https://laws-lois.justice.gc.ca/eng/acts/O-3.01/)
+
+🔗 https://laws-lois.justice.gc.ca/eng/acts/O-3.01/
+
+An Act respecting the status and use of the official languages of Canada.
+
+### [Canada.ca Content Style Guide ](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc1)
+
+🔗 https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc1
+
+This guide establishes the rules you must use to develop and edit English web content that will be published on a Government of Canada website. 
