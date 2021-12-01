@@ -45,6 +45,7 @@ Body text was accepted from the [GC Design Figma Library](https://www.figma.com/
 # Horizontal Line - _Draft_
 ## Anatomy 
 The horizontal line comes in three states:  regular, prominent, and muted.
+![Horizontal dividers regular, prominent, muted states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Horizontal%20dividers.PNG)
 
 ## Usage
 The horizontal line is used to divide content when using whitespace isn't enough. 
@@ -60,6 +61,8 @@ Do not use the horizontal line to:
 
 
 # Vertical Divider - _Draft_ 
+
+![Vertical divider states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Vertical%20dividers.PNG)
 
 # Text Link - _Draft_
 
