@@ -3,7 +3,7 @@
 
 # Governing Standards
 
-[Government of Canada Digital Standards ](canada-ca.github.io/digital-playbook-guide-numerique/views-vues/single-page-seule/en/digital-standards.html#work-in-the-open-by-default )
+### [Government of Canada Digital Standards ](canada-ca.github.io/digital-playbook-guide-numerique/views-vues/single-page-seule/en/digital-standards.html#work-in-the-open-by-default )
 
 🔗 https://canada-ca.github.io/digital-playbook-guide-numerique/views-vues/single-page-seule/en/digital-standards.html#work-in-the-open-by-default
 
@@ -13,6 +13,29 @@ Includes guidelines, checklists, and implementation guides to enable teams to:
 
   
 
-[Standard on Web Usability ](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227) 
+### [Standard on Web Usability ](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227) 
 
 🔗 https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227
+
+Describes the usability requirements for Government of Canada websites, including requirements for domain names, terms, conditions and archiving online web content, as well as common page layouts and visual design elements.
+
+### [Standard on Web Accessibility- Canada.ca ](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=23601)
+🔗  https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=23601
+
+Ensures the uniform application of a high level of web accessibility across Government of Canada websites and web applications.
+
+### WCAG 2.0 (list does not include AAA standards, only A and AA)
+
+**[WCAG 2.0 Guidelines](https://www.w3.org/TR/WCAG20/#guidelines)**
+
+🔗 https://www.w3.org/TR/WCAG20/#perceivable 
+
+A wide range of recommendations for making Web content more accessible to a wider range of people with disabilities, including blindness and low vision, deafness and hearing loss, learning disabilities, cognitive limitations, limited movement, speech disabilities, photosensitivity and combinations of these. Following these guidelines will also often make your Web content more usable to users in general. 
+
+**[WCAG 2.0 and WCAG 2.1: Bringing Accessibility into the 21st Century](https://go.3playmedia.com/hubfs/WP%20PDFs/WCAG%20wp%20final-1.pdf)**
+
+🔗 https://go.3playmedia.com/hubfs/WP%20PDFs/WCAG%20wp%20final-1.pdf  
+
+An overview of:
+*  WCAG 2.0, which uses four design principles (each with their own guidelines and corresponding success criteria of level A, AA, or AAA), and
+*  WCAG 2.1, which is backwards compatible with WCAG 2.0 (the 2.0 success criteria are the same as in 2.1, but 2.1 has additional guidelines).
