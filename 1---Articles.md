@@ -11,7 +11,6 @@ Includes guidelines, checklists, and implementation guides to enable teams to:
 * share evidence, research, and decision making openly, and
 * make sensitive data, information, and newly developed code open for sharing and reusability.
 
-  
 
 ### [Standard on Web Usability ](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227) 
 
@@ -71,3 +70,9 @@ Sets out requirements for ensuring the optimization of Government of Canada webs
 🔗 https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/guidance-publishing-government.html 
 
 This guidance supports the requirements in the Policy on Communications and Federal Identity, Directive on the Management of Communications and Procedures for Publishing.
+
+### [Procedures for Publishing ](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=27167)
+
+🔗 https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=27167
+
+Outlines procedures to ensure the ready availability and efficient, cost-effective publication of your communications products.
