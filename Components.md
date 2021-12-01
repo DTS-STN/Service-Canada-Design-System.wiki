@@ -45,6 +45,9 @@ Body text was accepted from the [GC Design Figma Library](https://www.figma.com/
 # Section (DIV) - _Draft_
 
 # Horizontal Line - _Draft_
+## Anatomy 
+The horizontal line comes in three states:  regular, prominent, and muted.
+
 ## Usage
 The horizontal line is used to divide content when using whitespace isn't enough. 
 
@@ -57,8 +60,6 @@ Do not use the horizontal line to:
 * create a border around content or an object 
 * group content together
 
-## Types
-The horizontal line comes in three states:  regular, prominent, and muted.
 
 # Vertical Divider - _Draft_ 
 
