@@ -18,6 +18,10 @@ Below is a mapping of the new generic colour names that are used in the Extended
 
 ![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping.png)
 
+## Usage 
+* Multi-use colours are available for all components.  
+* Specific-use only colours are only available in specific components. 
+
 ***
 # Type - _Preview_
 The types were imported from the GC Design Library Figma, then:
