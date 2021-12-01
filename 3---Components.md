@@ -6,7 +6,7 @@ Component has been added and can be found in the [DECD Design System Extended Fi
 ##Layout with the horizontal grid
 We define a horizontal grid for content and UI elements to align to, creating a visual structure with content. We prefer this over relying heavily on boxes and lines around content as it reduces the amount of elements a user needs to scan in order to digest what they see. We believe that the user's content should be the main focus of a page, so we reduce all unnecessary distractions.
 
-![Image showing the layout of the horizontal grid with signposts pointing to the placement of content and UI elements] (https://images.ctfassets.net/8j5aqoy0ts8s/6z6Q9e8DLoZjvjqCV8rrDQ/7465c2a940fd3f67e480d9d2826bb038/grid-cols-anatomy.png)
+![Image showing the layout of the horizontal grid with signposts pointing to the placement of content and UI elements](https://images.ctfassets.net/8j5aqoy0ts8s/6z6Q9e8DLoZjvjqCV8rrDQ/7465c2a940fd3f67e480d9d2826bb038/grid-cols-anatomy.png)
 
 * Global navigation: Minimum width of 60px.
 * Container navigation: Minimum width of 240px.
