@@ -28,6 +28,8 @@ ADDED - Display face was added
 
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/typography.html) guidance on using type.
 
+Display face: Patua One, Regular, 40px
+
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1)
 
 ***
