@@ -1,4 +1,4 @@
-#Articles
+# Articles
 **[Front of Lego Box]**
 Articles are content that supports the Design System. Examples include: About page, Using the DS, Support Devices, etc.
 
