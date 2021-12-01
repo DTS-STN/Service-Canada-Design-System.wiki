@@ -48,8 +48,26 @@ An overview of:
 
 Gives context and rules for how the Government of Canada (GC) enables communication with the public about policies, programs, services and initiatives, including the administration of the GC official symbols.
 
-[Directive on the Management of Communications](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=30682)
+### [Directive on the Management of Communications](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=30682)
 
 🔗 https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=30682
 
 Provides rules for managing and coordinating communications, including procedures for advertising, public opinion research, social media and web communications.
+
+### [Standard on Web Interoperability](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=25875)
+
+🔗 https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=25875 
+
+Improves Canadians’ web experience by using technologies that support mobile devices and by making information technology easier to use in order to find government information.
+
+### [Standard on Optimizing Websites and Applications for Mobile Devices ](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=27088)
+
+🔗 https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=27088
+
+Sets out requirements for ensuring the optimization of Government of Canada websites and applications with respect to mobile devices, and permits only the justifiable use of device-based mobile applications.
+
+### [Guidance on Publishing in the Government of Canada ](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/guidance-publishing-government.html)
+
+🔗 https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/guidance-publishing-government.html 
+
+This guidance supports the requirements in the Policy on Communications and Federal Identity, Directive on the Management of Communications and Procedures for Publishing.
