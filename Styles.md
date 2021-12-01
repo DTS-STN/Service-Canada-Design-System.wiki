@@ -1,5 +1,6 @@
 # Brand - _Draft_
 
+***
 # Colour - _Preview_
 Colours were imported from the GC Design Library Figma, then:
 
@@ -17,6 +18,7 @@ Below is a mapping of the new generic colour names that are used in the Extended
 
 ![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping.png)
 
+***
 # Type - _Preview_
 Typography were imported from the GC Design Library Figma, then:
 
@@ -28,6 +30,7 @@ Start by checking out the [Canada.ca design system](https://design.canada.ca/sty
 
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1)
 
+***
 # Images - _Current_
 Start by checking out the general [pattern](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance on "how and when to use images" from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) in Figma.  
 
@@ -99,12 +102,6 @@ Consider the suggestion of technology to enhance connection within a virtual env
 ### Text size, placement, and contrast 
 If you feel it is necessary to include text on top of images, ensure compliance with WCAG guidelines by adjusting the size, placement, and contrast. Simple tools can be used to test for visibility (e.g. http://www.brandwood.com/a11y/)   
 
-IMAGE 1 (X) Fails all tests
-
-
-IMAGE 2 (Y) Passes all tests
-
-
 ### Check your own biases 
 When selecting images for your site, remember to ask yourself: 
 
@@ -128,6 +125,7 @@ Consider the portrayal of a senior’s friend group. The first photo does a good
 
 <a href="https://www.freepik.com/photos/people">People photo created by rawpixel.com - www.freepik.com</a>
 
+***
 # Icons - _Draft_
 Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1) in Figma.
 
@@ -156,6 +154,7 @@ Scales icon frames to 26px X 26px for alert icons.
 
 Scale Social Media icon frames to 32px X 32px for social media feeds.
 
+***
 # Illustrations - _Current_
 
 Start by checking out the general [pattern](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) in Figma.  
