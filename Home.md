@@ -1,5 +1,8 @@
 Welcome to the DECD-Design-System wiki!
 
+# Inventory
+![Design System Inventory](https://014gc.sharepoint.com/:x:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design_System_Inventory.xlsx?d=wa92b30e004554067a2b2dc4e2d7a35f6&csf=1&web=1&e=6bo1YT)
+
 # Testing Documentation
 
 ## Useful Links
