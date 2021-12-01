@@ -42,9 +42,9 @@ Body text was accepted from the [GC Design Figma Library](https://www.figma.com/
 
 # Section (DIV) - _Draft_
 
-# Horizontal Line - _Draft_
+# Horizontal Divider - _Draft_
 ## Anatomy 
-The horizontal line comes in three states:  regular, prominent, and muted.
+The horizontal divider comes in three states:  regular, prominent, and muted.
 ![Horizontal dividers regular, prominent, muted states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Horizontal%20dividers.PNG)
 
 ## Usage
