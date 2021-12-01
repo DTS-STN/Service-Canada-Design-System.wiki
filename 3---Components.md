@@ -3,6 +3,24 @@ Grids did not exist in the Canada.ca Design System.
 
 Component has been added and can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480)
 
+##Layout with the horizontal grid
+We define a horizontal grid for content and UI elements to align to, creating a visual structure with content. We prefer this over relying heavily on boxes and lines around content as it reduces the amount of elements a user needs to scan in order to digest what they see. We believe that the user's content should be the main focus of a page, so we reduce all unnecessary distractions.
+
+![Image showing the layout of the horizontal grid with signposts pointing to the placement of content and UI elements] (https://images.ctfassets.net/8j5aqoy0ts8s/6z6Q9e8DLoZjvjqCV8rrDQ/7465c2a940fd3f67e480d9d2826bb038/grid-cols-anatomy.png)
+
+* Global navigation: Minimum width of 60px.
+* Container navigation: Minimum width of 240px.
+* Content: Adaptive width
+* Gutter: Fixed spacing between columns.
+* Column: Guides what the content aligns to.
+
+In our grid system we reserve space for the navigation on the left, and apply a center-aligned 12-column adaptive layout to the content. You can apply a fixed width or a fluid grid layout. The fixed-width layout has a max-width of 960px and is useful for long form content. The fluid layout full-screen works better for screens that are data or interaction heavy.
+
+You can combine multiple blocks of fixed and fluid layout underneath each other on a single screen. This is useful when you want to combine a piece of long form text with a code block that would be the full width of the screen.
+
+Both layouts are adaptive. This means column widths will react to whether the navigation is expanded or not, and columns will scale according to available screen real estate. When screen drops below the max-width of the fixed layout, both grid types effectively look the same.
+
+
 # Headings (H1-H6) - _Preview_
 ## Overview
 Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). Designs were imported from the GC Design Library Figma, then: 
