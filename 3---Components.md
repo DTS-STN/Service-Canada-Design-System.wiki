@@ -1,3 +1,15 @@
+# Documentation
+When documenting components, the following sections should be included:
+
+1. **4A Assessment** - Provide an overview of what exists in the Canada.ca Design System and GC Figma Design Library, and what the DECD Design System proposes to accept, alter, augment, or add.
+2. **Anatomy** - Show a picture of the ‘empty’ component and explain the elements that make it up. Indicate any interactivity. 
+3. **Usage** - Provide instruction on "when to use", "how to use", and "what to avoid" (if exists on Canada.ca, make a reference and provide a link)
+4. **Sample** - When possible, show a live version of the component with sample data
+5. **Related** - When possible, describe related components
+
+Provide links to references, research, and libraries where possible
+
+***
 # Grids / Responsive Breakpoints - _Preview_
 Grids did not exist in the Canada.ca Design System.
 
