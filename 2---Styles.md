@@ -13,7 +13,7 @@ Provide links to references, research, and libraries where possible
 ***
 # Colour - _Preview_
 
-### 4A Assessment - ALTER & AUGMENT
+### 4A - Alter & Augment
 The [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) colours were imported into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **altered** by replacing the "functional names" with generic colour names, and **augmented** with new shades. The full list of colours were grouped under multi vs specific use scenarios, which provides flexibility to future product designers.
 
 ### Usage
@@ -32,7 +32,7 @@ Below is a mapping of the new generic colour names that are used in the Extended
 ***
 # Type - _Preview_
 
-### 4A Assessment - AUGMENT & ADD
+### 4A - Augment & Add
 Headings and Body text details were augmented with missing line heights, and a new "display" type face was **added**.
 
 ### Usage
@@ -47,7 +47,7 @@ The full typography list can be found in the [DECD Design System Extended Figma 
 ***
 # Images - _Current_
 
-### 4A Assessment - AUGMENT
+### 4A - Augment
 We **augmented** the existing guidance with details on where to find images, and how to better select for diversity, inclusion, and accessibility. 
 
 ### Usage 
@@ -144,32 +144,27 @@ Consider the portrayal of a senior’s friend group. The first photo does a good
 
 ***
 # Icons - _Draft_
-Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1) in Figma.
 
-In addition to what’s specified above, we have additional guidance on icons. 
-## Best Practices 
+### 4A - Augment
+We **augmented** the Canada.ca Design System and Style Guide with best practices for icons
+
+### Best Practices 
 For inclusivity purposes:
 * ensure icons are always accompanied by a visible text label.
 * avoid using icons with conflicting meanings.
 
-## Formatting 
-When formatting an icon: 
+### Usage
+Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1) in Figma.
+
+When **formatting** an icon: 
 * place the icon in line with its associated text label and center align icons. 
 * match the icon colour to the text it is next to. 
 * use solid colours only. 
 
-## Sizes
-**General Use Icons**
-
-Scale icon frames to be 20px X 20px to use for buttons, form fields, external or email links, and links to non-HTML files. 
-
-**Alert Icons** 
-
-Scales icon frames to 26px X 26px for alert icons.
-
-**Social Media**
-
-Scale Social Media icon frames to 32px X 32px for social media feeds.
+When **Sizing** an icon:
+*General Use Icons* - Scale icon frames to be 20px X 20px to use for buttons, form fields, external or email links, and links to non-HTML files. 
+*Alert Icons* - Scales icon frames to 26px X 26px for alert icons.
+*Social Media* - Scale Social Media icon frames to 32px X 32px for social media feeds.
 
 ***
 # Illustrations - _Current_
