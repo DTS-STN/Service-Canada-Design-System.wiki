@@ -101,47 +101,49 @@ Guidance on selecting images for Diversity, Inclusion, and Accessibility can be 
 
 **2. Products and services for everyone**
 
-At some point, it becomes impossible to include the full diversity of people that may use your product or service offering. To avoid excluding important individuals or groups, it may be better to select images that don’t include people at all. 
+> At some point, it becomes impossible to include the full diversity of people that may use your product or service offering. To avoid excluding important individuals or groups, it may be better to select images that don’t include people at all. 
 
-Consider the suggestion of technology to enhance connection within a virtual environment. The first photo implies that it is mainly for those who have physical disabilities, while the photo of second implies active movement is required. Instead, better to focus on the technology itself, and show the games and environments from the inside view of what the individuals will experience. 
+> Consider the suggestion of technology to enhance connection within a virtual environment. The first photo implies that it is mainly for those who have physical disabilities, while the photo of second implies active movement is required. Instead, better to focus on the technology itself, and show the games and environments from the inside view of what the individuals will experience. 
 
-**IMAGE 1 (Do Not Use)** Use of technology to overcome physical disabilities
+> **IMAGE 1 (Do Not Use)** Use of technology to overcome physical disabilities
 
-![Retired woman using vr glasses and nurse assisting](https://image.freepik.com/free-photo/retired-woman-using-vr-glasses-nurse-assisting_482257-19566.jpg)
+> ![Retired woman using vr glasses and nurse assisting](https://image.freepik.com/free-photo/retired-woman-using-vr-glasses-nurse-assisting_482257-19566.jpg)
 
-<a href="https://www.freepik.com/photos/people">People photo created by DCStudio - www.freepik.com</a>
+> <a href="https://www.freepik.com/photos/people">People photo created by DCStudio - www.freepik.com</a>
 
-**IMAGE 2 (Good To Use)** Use of technology to explore new experiences
+> **IMAGE 2 (Good To Use)** Use of technology to explore new experiences
 
-![Photo of virtual reality glasses on office table](https://image.freepik.com/free-photo/photo-virtual-reality-glasses-office-table_1163-4349.jpg)
+> ![Photo of virtual reality glasses on office table](https://image.freepik.com/free-photo/photo-virtual-reality-glasses-office-table_1163-4349.jpg)
 
-<a href="https://www.freepik.com/photos/business">Business photo created by yanalya - www.freepik.com</a>
+> <a href="https://www.freepik.com/photos/business">Business photo created by yanalya - www.freepik.com</a>
 
-### Text size, placement, and contrast 
-If you feel it is necessary to include text on top of images, ensure compliance with WCAG guidelines by adjusting the size, placement, and contrast. Simple tools can be used to test for visibility (e.g. http://www.brandwood.com/a11y/)   
+**3. Text size, placement, and contrast **
 
-### Check your own biases 
-When selecting images for your site, remember to ask yourself: 
+> If you feel it is necessary to include text on top of images, ensure compliance with WCAG guidelines by adjusting the size, placement, and contrast. Simple tools can be used to test for visibility (e.g. http://www.brandwood.com/a11y/)   
 
-* Who is missing or excluded?  
-* Can any photos be swapped out for a different type of person? 
-* Would I want to be portrayed this way? If this was a photo of me or someone I love, would I be okay with how they are represented? 
-* Are any stereotypes being perpetuated in the photo I am using? Am I depicting someone in the role our culture typically puts them in or making a more unexpected choice?  
-* Can everyone who might view the photo see someone like themselves represented in it? 
+**4. Check your own biases**
 
-Consider the portrayal of a senior’s friend group. The first photo does a good job of showing mixed races. The second photo additional shows that people can have friends of all ages and body types. 
+> When selecting images for your site, remember to ask yourself: 
 
-**IMAGE 1 (Do Not Use)** Same age, Same race
+> * Who is missing or excluded?  
+> * Can any photos be swapped out for a different type of person? 
+> * Would I want to be portrayed this way? If this was a photo of me or someone I love, would I be okay with how they are represented? 
+> * Are any stereotypes being perpetuated in the photo I am using? Am I depicting someone in the role our culture typically puts them in or making a more unexpected choice?  
+> * Can everyone who might view the photo see someone like themselves represented in it? 
 
-![Modern seniors taking picture of themselves](https://image.freepik.com/free-photo/modern-seniors-taking-picture-themselves_1098-13089.jpg)
+> Consider the portrayal of a senior’s friend group. The first photo does a good job of showing mixed races. The second photo additional shows that people can have friends of all ages and body types. 
 
-<a href="https://www.freepik.com/photos/coffee">Coffee photo created by pressfoto - www.freepik.com</a>
+> **IMAGE 1 (Do Not Use)** Same age, Same race
 
-**IMAGE 2 (Good To Use)** Mixed race, age, and abilities
+> ![Modern seniors taking picture of themselves](https://image.freepik.com/free-photo/modern-seniors-taking-picture-themselves_1098-13089.jpg)
 
-![Group of friends meeting after work](https://image.freepik.com/free-photo/group-friends-meeting-after-work_53876-146044.jpg)
+> <a href="https://www.freepik.com/photos/coffee">Coffee photo created by pressfoto - www.freepik.com</a>
 
-<a href="https://www.freepik.com/photos/people">People photo created by rawpixel.com - www.freepik.com</a>
+> **IMAGE 2 (Good To Use)** Mixed race, age, and abilities
+
+> ![Group of friends meeting after work](https://image.freepik.com/free-photo/group-friends-meeting-after-work_53876-146044.jpg)
+
+> <a href="https://www.freepik.com/photos/people">People photo created by rawpixel.com - www.freepik.com</a>
 
 ***
 # Icons - _Draft_
