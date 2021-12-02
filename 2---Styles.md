@@ -4,7 +4,8 @@ When documenting articles, the following sections should be included:
 1. **4A Assessment** - Provide an overview of what exists in the Canada.ca Design System and GC Figma Design Library, and what the DECD Design System proposes to accept, alter, augment, or add.
 2. **Usage** - Provide instruction on "when to use", "how to use", and "what to avoid" (if exists on Canada.ca, make a reference and provide a link)
 3. **Details** - When altering, augmenting, or adding, provide a visual example via screenshot
-4. **Links** - Provide links to references, research, and libraries where possible
+
+Provide links to references, research, and libraries where possible
 
 ***
 # Brand - _Draft_
@@ -13,7 +14,7 @@ When documenting articles, the following sections should be included:
 # Colour - _Preview_
 
 ### 4A Assessment - ALTER & AUGMENT
-The [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) colours were imported into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then altered by replacing the "functional names" with generic colour names, and augmented with new shades. The full list of colours were grouped under multi vs specific use scenarios, which provides flexibility to future product designers.
+The [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) colours were imported into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **altered** by replacing the "functional names" with generic colour names, and **augmented** with new shades. The full list of colours were grouped under multi vs specific use scenarios, which provides flexibility to future product designers.
 
 ### Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/colours.html) guidance on using colours. 
@@ -21,7 +22,7 @@ Start by checking out the [Canada.ca design system](https://design.canada.ca/sty
 * Specific-use only colours are only available in specific components. 
 
 ### Details
-The full list of colours can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
+The full colours list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
 
 Below is a mapping of the new generic colour names that are used in the Extended Figma to the functional names in the GC Design Library Core Figma.
 
@@ -30,25 +31,26 @@ Below is a mapping of the new generic colour names that are used in the Extended
 
 ***
 # Type - _Preview_
-The types were imported from the GC Design Library Figma, then:
 
-AUGMENTED - Missing line heights were added to Headings and Body text
+### 4A Assessment - AUGMENT & ADD
+Headings and Body text details were augmented with missing line heights, and a new "display" type face was **added**.
 
-ADDED - Display face was added  
-
+### Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/typography.html) guidance on using type.
 
-Display face: Patua One, Regular, 40px
 
-Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1)
+### Details
+The new Display face: Patua One, Regular, 40px
+
+The full typography list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1)
 
 ***
 # Images - _Current_
 
-## 4A Assessment - AUGMENT
-We augmented the existing guidance with details on where to find images, and how to better select for diversity, inclusion, and accessibility. 
+### 4A Assessment - AUGMENT
+We **augmented** the existing guidance with details on where to find images, and how to better select for diversity, inclusion, and accessibility. 
 
-## Usage 
+### Usage 
 Guidance on [patterns](https://design.canada.ca/common-design-patterns/images.html) and [styles](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10), including how and when to use images can be found at the [Canada.ca design system website](https://www.canada.ca/en/government/about/design-system.html).
 
 ## Photo Libraries
