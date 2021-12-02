@@ -248,47 +248,46 @@ Start by checking out the general [pattern](https://design.canada.ca/common-desi
 
 > Although both of these images have people drinking, the first one conveys a sense of authenticity and endorsement for the drink that the woman is holding. This is because one can relate to the realism of the photo. The second one, although does provide two people drinking, does not convey the same level of realism or endorsement. If the goal is to tell a story that the people are drinking then the second one works well. If the goal is to sell the water bottle or the drink, then the first image would work better for the product.
 
-**Best Practices**
+### Best Practices
 Here are some best practices when selecting or creating illustrations:
 * Reusable Assets
 * Colours
 * Accessibility
 * Charts and Graphs
 
-### Reusable Assets
+**1. Reusable Assets**
 
-It is a good practice to make or use reusable assets especially if you intend that there will many illustrations that you will be using over your site. This will allow the building of a library so that as you have/create more illustrations, they are easier to maintain or create new ones based on the assets you have. 
+> It is a good practice to make or use reusable assets especially if you intend that there will many illustrations that you will be using over your site. This will allow the building of a library so that as you have/create more illustrations, they are easier to maintain or create new ones based on the assets you have. 
 
-### Colours
+**2. Colours**
 
-There are some best practices for how to use colours in illustrations
-* 2-4 (max) colours used
-* If using complementary colours, ensure that they are not jarring to the eye (contrast ratios)
-* Stick to analogus colours if possible (colours next to each other on the colour wheel)
-* Using complimentary and analogus colours in the same illustration can add with detail/depth
-* Uses hues within a colour instead of resorting to different colours automatically
+> There are some best practices for how to use colours in illustrations
+> * 2-4 (max) colours used
+> * If using complementary colours, ensure that they are not jarring to the eye (contrast ratios)
+> * Stick to analogus colours if possible (colours next to each other on the colour wheel)
+> * Using complimentary and analogus colours in the same illustration can add with detail/depth
+> * Uses hues within a colour instead of resorting to different colours automatically
 
-![Colour wheel](https://image.freepik.com/free-vector/color-theory-poster_1284-24503.jpg)
+> ![Colour wheel](https://image.freepik.com/free-vector/color-theory-poster_1284-24503.jpg)
 
-<a href="https://www.freepik.com/search?dates=any&demographic=any-people&format=search&page=1&query=Colour%20wheel&sort=popular">Colour wheel vectors created by macrovector- www.freepik.com</a>
+> <a href="https://www.freepik.com/search?dates=any&demographic=any-people&format=search&page=1&query=Colour%20wheel&sort=popular">Colour wheel vectors created by macrovector- www.freepik.com</a>
 
+**3. Accessibility**
 
-### Accessibility
+> Ensure that colours (mentioned above), fonts and aspects of the illustration meet the accessibility requirements set. Illustrations should have valid colour contrasts, colour combinations and font sizes at a minimum. Your message may not be conveyed if your illustrations are for more than decoration and are not consumable by some of the users.
 
-Ensure that colours (mentioned above), fonts and aspects of the illustration meet the accessibility requirements set. Illustrations should have valid colour contrasts, colour combinations and font sizes at a minimum. Your message may not be conveyed if your illustrations are for more than decoration and are not consumable by some of the users.
+**4. Charts and Graphs**
 
-### Charts and Graphs
+> Colours
+> * Use different colours to convey different data items (not just shades of the same colour)
+> * Use high contrasts colours
+> * Use text and labels to identify elements
 
-Colours
-* Use different colours to convey different data items (not just shades of the same colour)
-* Use high contrasts colours
-* Use text and labels to identify elements
+> Fonts
+> * Avoid display fonts
+> * Stick to serif fonts
+> * Place labels in easy to read manners
 
-Fonts
-* Avoid display fonts
-* Stick to serif fonts
-* Place labels in easy to read manners
-
-Axis
-* Use regular intervals
-* Use separate charts if there's a wide range for data points
+> Axis
+> * Use regular intervals
+> * Use separate charts if there's a wide range for data points
