@@ -1,9 +1,18 @@
+# Documentation
+When documenting articles, the following sections should be included:
+
+1. **4A Assessment** - Provide an overview of what exists in the Canada.ca Design System and GC Figma Design Library, and what the DECD Design System proposes to accept, alter, augment, or add.
+2. **Usage** - Provide instruction on "when to use", "how to use", and "what to avoid" (if exists on Canada.ca, make a reference and provide a link)
+3. **Details** - When altering, augmenting, or adding, provide a visual example via screenshot
+4. **Links** - Provide links to references, research, and libraries where possible
+
+***
 # Brand - _Draft_
 
 ***
 # Colour - _Preview_
-Colours were imported from the GC Design Library Figma, then:
 
+## 4A Assessment
 ALTERED - Functional names were replaced with generic colour names
 
 AUGMENTED - Additional shades were created to allow for flexibility and choice
@@ -37,9 +46,12 @@ Full list can be found in the [DECD Design System Extended Figma Library](https:
 
 ***
 # Images - _Current_
-Start by checking out the general [pattern](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance on "how and when to use images" from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) in Figma.  
 
-In addition to what’s specified above, we have included guidance on where to find images, and how to better select for diversity, inclusion, and accessibility. 
+## 4A Assessment - AUGMENT
+We augmented the existing guidance with details on where to find images, and how to better select for diversity, inclusion, and accessibility. 
+
+## Usage 
+Guidance on [patterns](https://design.canada.ca/common-design-patterns/images.html) and [styles](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10), including how and when to use images can be found at the [Canada.ca design system website](https://www.canada.ca/en/government/about/design-system.html).
 
 ## Photo Libraries
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
