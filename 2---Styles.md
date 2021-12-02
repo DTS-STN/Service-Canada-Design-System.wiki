@@ -13,7 +13,7 @@ When documenting articles, the following sections should be included:
 # Colour - _Preview_
 
 ### 4A Assessment - ALTER & AUGMENT
-The GC Design Library colours were imported into the DECD Extended Figma, then altered by replacing the "functional names" were replaced with generic colour names, and augmented with new shades. The full list of colours were grouped under multi vs specific use scenarios, which provides flexibility to future product designers.
+The [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) colours were imported into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then altered by replacing the "functional names" with generic colour names, and augmented with new shades. The full list of colours were grouped under multi vs specific use scenarios, which provides flexibility to future product designers.
 
 ### Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/colours.html) guidance on using colours. 
@@ -21,7 +21,7 @@ Start by checking out the [Canada.ca design system](https://design.canada.ca/sty
 * Specific-use only colours are only available in specific components. 
 
 ### Details
-Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
+The full list of colours can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
 
 Below is a mapping of the new generic colour names that are used in the Extended Figma to the functional names in the GC Design Library Core Figma.
 
