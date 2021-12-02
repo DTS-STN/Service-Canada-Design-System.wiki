@@ -162,18 +162,17 @@ When **formatting** an icon:
 * use solid colours only. 
 
 When **Sizing** an icon:
-*General Use Icons* - Scale icon frames to be 20px X 20px to use for buttons, form fields, external or email links, and links to non-HTML files. 
-*Alert Icons* - Scales icon frames to 26px X 26px for alert icons.
-*Social Media* - Scale Social Media icon frames to 32px X 32px for social media feeds.
+* **General Use Icons** - Scale icon frames to be 20px X 20px to use for buttons, form fields, external or email links, and links to non-HTML files. 
+* **Alert Icons** - Scales icon frames to 26px X 26px for alert icons.
+* **Social Media** - Scale Social Media icon frames to 32px X 32px for social media feeds.
 
 ***
 # Illustrations - _Current_
 
-Start by checking out the general [pattern](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) in Figma.  
+### 4A - Augment
+We **augmented** the Canada.ca Design System and Style Guide with best practices for icons, and a list of libraries to find stock illustrations.
 
-In addition to what’s specified above, we have additional guidance on when to use when to use illustrations and best practices. 
-
-## Illustration Libraries
+### Illustration Libraries
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
 
 Additionally, the following libraries provide more inclusive photo sets with free, creative commons licenses:
@@ -184,6 +183,9 @@ Additionally, the following libraries provide more inclusive photo sets with fre
 * [Charco Illustrations](https://www.karthiksrinivas.in/charco)
 * [Humaaans](https://www.humaaans.com/)
 * [UnDraw](https://undraw.co/illustrations)
+
+### Usage
+Start by checking out the general [pattern](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) in Figma.  
 
 ## Illustrations Over Images
 
