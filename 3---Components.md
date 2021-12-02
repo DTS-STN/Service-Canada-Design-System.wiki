@@ -17,7 +17,7 @@ Provide links to references, research, and libraries where possible
 
 Component can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480)
 
-### Usage
+### Anatomy
 **Layout with the horizontal grid**
 
 We define a horizontal grid for content and UI elements to align to, creating a visual structure with content. We prefer this over relying heavily on boxes and lines around content as it reduces the amount of elements a user needs to scan in order to digest what they see. We believe that the user's content should be the main focus of a page, so we reduce all unnecessary distractions.
@@ -30,6 +30,7 @@ We define a horizontal grid for content and UI elements to align to, creating a 
 * Gutter: Fixed spacing between columns.
 * Column: Guides what the content aligns to.
 
+### Usage
 In our grid system we reserve space for the navigation on the left, and apply a center-aligned 12-column adaptive layout to the content. You can apply a fixed width or a fluid grid layout. The fixed-width layout has a max-width of 960px and is useful for long form content. The fluid layout full-screen works better for screens that are data or interaction heavy.
 
 You can combine multiple blocks of fixed and fluid layout underneath each other on a single screen. This is useful when you want to combine a piece of long form text with a code block that would be the full width of the screen.
