@@ -12,23 +12,21 @@ When documenting articles, the following sections should be included:
 ***
 # Colour - _Preview_
 
-## 4A Assessment
-ALTERED - Functional names were replaced with generic colour names
+### 4A Assessment - ALTER & AUGMENT
+The GC Design Library colours were imported into the DECD Extended Figma, then altered by replacing the "functional names" were replaced with generic colour names, and augmented with new shades. The full list of colours were grouped under multi vs specific use scenarios, which provides flexibility to future product designers.
 
-AUGMENTED - Additional shades were created to allow for flexibility and choice
+### Usage
+Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/colours.html) guidance on using colours. 
+* Multi-use colours are available for all components.  
+* Specific-use only colours are only available in specific components. 
 
-Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/colours.html) guidance on using colours.
-
+### Details
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
 
 Below is a mapping of the new generic colour names that are used in the Extended Figma to the functional names in the GC Design Library Core Figma.
 
 ![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20mapping%20anatomy.PNG)
 ![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping-%20cropped.png)
-
-## Usage 
-* Multi-use colours are available for all components.  
-* Specific-use only colours are only available in specific components. 
 
 ***
 # Type - _Preview_
