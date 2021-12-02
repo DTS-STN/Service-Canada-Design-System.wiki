@@ -26,8 +26,8 @@ The full colours list can be found in the [DECD Design System Extended Figma Lib
 
 Below is a mapping of the new generic colour names that are used in the Extended Figma to the functional names in the GC Design Library Core Figma.
 
-![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20mapping%20anatomy.PNG)
-![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping-%20cropped.png)
+> ![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20mapping%20anatomy.PNG)
+> ![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping-%20cropped.png)
 
 ***
 # Type - _Preview_
@@ -80,7 +80,8 @@ Guidance on selecting images for Diversity, Inclusion, and Accessibility can be 
 * Ensure multiple dimensions of diversity are represented in an image 
 * Represent the spectrum of people that your potential customer base could be 
 
-**1. Setting and environment **
+
+**1. Setting and Environment**
 
 > When choosing images, the context is as important as the focus of the person(s) or object(s).  
 
