@@ -64,8 +64,6 @@ Guidance on [patterns](https://design.canada.ca/common-design-patterns/images.ht
 ### Details
 Guidance on selecting images for Diversity, Inclusion, and Accessibility can be found below:
 
-### Principles 
-
 **Connection**
 * Have more than one person in an image 
 * Include realistic diversity: use authentic and genuine imagery, which is best conveyed using real people being themselves, that reflect everyday life, not actors hired to play a part 
@@ -82,24 +80,26 @@ Guidance on selecting images for Diversity, Inclusion, and Accessibility can be 
 * Ensure multiple dimensions of diversity are represented in an image 
 * Represent the spectrum of people that your potential customer base could be 
 
-### Setting and environment 
-When choosing images, the context is as important as the focus of the person(s) or object(s).  
+**1. Setting and environment **
 
-Consider the portrayal of a senior’s experience. The first photo implies a sedentary lifestyle and loss of mobility, not only by the focus on the game, but also the setting. The second photo is fully of action and life, which is reinforced by the context. 
+> When choosing images, the context is as important as the focus of the person(s) or object(s).  
 
-**IMAGE 1 (Do Not Use)** Playing games in doors. Dark room. Seated with wheelchair and walker clearly visible.
- 
-![Old retired husband and wife enjoying chess game](https://image.freepik.com/free-photo/old-retired-husband-wife-enjoying-chess-game_482257-10105.jpg)
+> Consider the portrayal of a senior’s experience. The first photo implies a sedentary lifestyle and loss of mobility, not only by the focus on the game, but also the setting. The second photo is fully of action and life, which is reinforced by the context. 
 
-<a href="https://www.freepik.com/photos/people">People photo created by DCStudio - www.freepik.com</a>
+> **IMAGE 1 (Do Not Use)** Playing games in doors. Dark room. Seated with wheelchair and walker clearly visible.
+>  
+> ![Old retired husband and wife enjoying chess game](https://image.freepik.com/free-photo/old-retired-husband-wife-enjoying-chess-game_482257-10105.jpg)
 
-**IMAGE 2 (Good To Use)** Exercising outdoors. Bright lighting. Green colour symbolizing life and vitality.
- 
-![Group of senior friends jogging together in a park Free Photo](https://image.freepik.com/free-photo/group-senior-friends-jogging-together-park_53876-46873.jpg)
+> <a href="https://www.freepik.com/photos/people">People photo created by DCStudio - www.freepik.com</a>
 
-<a href="https://www.freepik.com/photos/health">Health photo created by rawpixel.com - www.freepik.com</a>
+> **IMAGE 2 (Good To Use)** Exercising outdoors. Bright lighting. Green colour symbolizing life and vitality.
+>  
+> ![Group of senior friends jogging together in a park Free Photo](https://image.freepik.com/free-photo/group-senior-friends-jogging-together-park_53876-46873.jpg)
 
-### Products and services for everyone
+> <a href="https://www.freepik.com/photos/health">Health photo created by rawpixel.com - www.freepik.com</a>
+
+**2. Products and services for everyone**
+
 At some point, it becomes impossible to include the full diversity of people that may use your product or service offering. To avoid excluding important individuals or groups, it may be better to select images that don’t include people at all. 
 
 Consider the suggestion of technology to enhance connection within a virtual environment. The first photo implies that it is mainly for those who have physical disabilities, while the photo of second implies active movement is required. Instead, better to focus on the technology itself, and show the games and environments from the inside view of what the individuals will experience. 
