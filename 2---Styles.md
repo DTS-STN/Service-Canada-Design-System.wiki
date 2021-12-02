@@ -148,11 +148,6 @@ Consider the portrayal of a senior’s friend group. The first photo does a good
 ### 4A - Augment
 We **augmented** the Canada.ca Design System and Style Guide with best practices for icons
 
-### Best Practices 
-For inclusivity purposes:
-* ensure icons are always accompanied by a visible text label.
-* avoid using icons with conflicting meanings.
-
 ### Usage
 Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1) in Figma.
 
@@ -165,6 +160,11 @@ When **Sizing** an icon:
 * **General Use Icons** - Scale icon frames to be 20px X 20px to use for buttons, form fields, external or email links, and links to non-HTML files. 
 * **Alert Icons** - Scales icon frames to 26px X 26px for alert icons.
 * **Social Media** - Scale Social Media icon frames to 32px X 32px for social media feeds.
+
+### Details
+For inclusivity purposes:
+* ensure icons are always accompanied by a visible text label.
+* avoid using icons with conflicting meanings.
 
 ***
 # Illustrations - _Current_
