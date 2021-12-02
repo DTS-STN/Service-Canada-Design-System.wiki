@@ -38,7 +38,6 @@ Headings and Body text details were augmented with missing line heights, and a n
 ### Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/typography.html) guidance on using type.
 
-
 ### Details
 The new Display face: Patua One, Regular, 40px
 
@@ -50,10 +49,7 @@ The full typography list can be found in the [DECD Design System Extended Figma 
 ### 4A - Augment
 We **augmented** the existing guidance with details on where to find images, and how to better select for diversity, inclusion, and accessibility. 
 
-### Usage 
-Guidance on [patterns](https://design.canada.ca/common-design-patterns/images.html) and [styles](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10), including how and when to use images can be found at the [Canada.ca design system website](https://www.canada.ca/en/government/about/design-system.html).
-
-## Photo Libraries
+### Photo Libraries
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
 
 Additionally, the following libraries provide more inclusive photo sets with free, creative commons licenses:
@@ -62,7 +58,11 @@ Additionally, the following libraries provide more inclusive photo sets with fre
 * [Vice - Gender Photos](https://genderphotos.vice.com/ )
 * [Jopwell Collection](https://jopwell.pixieset.com/thejopwellcollection/ )
 
-## Selecting for Diversity, Inclusion, and Accessibility
+### Usage 
+Guidance on [patterns](https://design.canada.ca/common-design-patterns/images.html) and [styles](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10), including how and when to use images can be found at the [Canada.ca design system website](https://www.canada.ca/en/government/about/design-system.html).
+
+### Details
+Guidance on selecting images for Diversity, Inclusion, and Accessibility can be found below:
 
 ### Principles 
 
