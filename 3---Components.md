@@ -68,13 +68,13 @@ In place of the grid, use AUI's <a href="https://docs.atlassian.com/aui/latest/d
 ### 4A - Augment
 Exiting Headings were imported into the DECD Extended Figma library, then augmented with missing line heights, and red ruler underline. 
 
-## Anatomy
+### Anatomy
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=2%3A206)
 
 Heading 1 is the only heading to contain a red ruler underline. 
 ![H1 Anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1%20Anatomy.PNG)
 
-## Usage 
+### Usage 
 Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
 
 Heading fonts must be consistent across Canada.ca pages, follow the heading hierarchy (**ADD LINK TO ACCESSIBILITY GUIDELINES**), and should be easily readable across devices. There can only be one Heading 1 per page.
