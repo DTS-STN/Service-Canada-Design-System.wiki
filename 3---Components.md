@@ -127,7 +127,8 @@ Body text was accepted from the [GC Design Figma Library](https://www.figma.com/
 ***
 # Dividers - _Draft_
 
-### 4A - 
+### 4A 
+Added dividers, as they did not exist in the GC Design Library. Component can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=380%3A269). 
 
 ### Anatomy 
 * Dividers come in three states:  regular, prominent, and muted.
