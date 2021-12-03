@@ -151,6 +151,7 @@ Do not use a divider to:
 * group content together
 
 ### Examples
+![Horizontal Divider example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1-%20Red%20underline.png)
 ![Horizontal divider example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Horizontal%20divider%20example.PNG)
 ![Vertical divider examples](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Vertical%20divider%20sample.PNG)
 
