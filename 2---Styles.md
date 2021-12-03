@@ -4,6 +4,7 @@ When documenting styles, the following sections should be included:
 1. **4A Assessment** - Provide an overview of what exists in the Canada.ca Design System and GC Figma Design Library, and what the DECD Design System proposes to accept, alter, augment, or add.
 2. **Usage** - Provide instruction on "when to use", "how to use", and "what to avoid" (if exists on Canada.ca, make a reference and provide a link)
 3. **Details** - When altering, augmenting, or adding, provide a visual example via screenshot
+4. **Research** - Include a link to our research document in SharePoint
 
 Provide links to references, research, and libraries where possible
 
@@ -28,6 +29,9 @@ Below is a mapping of the new generic colour names that are used in the Extended
 
 > ![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20mapping%20anatomy.PNG)
 > ![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping-%20cropped.png)
+
+### Research
+[Research Doc](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A013_Colour.docx?d=w5db1060b30e0481ca05d5fe771507e08&csf=1&web=1&e=IK5e4X)
 
 ***
 # Type - _Preview_
