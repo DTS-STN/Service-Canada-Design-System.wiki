@@ -1,10 +1,9 @@
 # Documentation
 When documenting styles, the following sections should be included:
 
-1. **4A Assessment** - Provide an overview of what exists in the Canada.ca Design System and GC Figma Design Library, and what the DECD Design System proposes to accept, alter, augment, or add.
+1. **4A Assessment** - Provide an overview of what exists in the Canada.ca Design System and GC Figma Design Library, and what the DECD Design System proposes to accept, alter, augment, or add. Include a link to our research document in SharePoint, if applicable.
 2. **Usage** - Provide instruction on "when to use", "how to use", and "what to avoid" (if exists on Canada.ca, make a reference and provide a link)
 3. **Details** - When altering, augmenting, or adding, provide a visual example via screenshot
-4. **Research** - Include a link to our research document in SharePoint
 
 Provide links to references, research, and libraries where possible
 
@@ -16,6 +15,8 @@ Provide links to references, research, and libraries where possible
 
 ### 4A - Alter & Augment
 The [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) colours were imported into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **altered** by replacing the "functional names" with generic colour names, and **augmented** with new shades. The full list of colours were grouped under multi vs specific use scenarios, which provides flexibility to future product designers.
+
+[Research Doc - Colour](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A013_Colour.docx?d=w5db1060b30e0481ca05d5fe771507e08&csf=1&web=1&e=IK5e4X)
 
 ### Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/colours.html) guidance on using colours. 
@@ -30,14 +31,13 @@ Below is a mapping of the new generic colour names that are used in the Extended
 > ![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20mapping%20anatomy.PNG)
 > ![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping-%20cropped.png)
 
-### Research
-[Research Doc](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A013_Colour.docx?d=w5db1060b30e0481ca05d5fe771507e08&csf=1&web=1&e=IK5e4X)
-
 ***
 # Type - _Preview_
 
 ### 4A - Augment & Add
 Headings and Body text details were augmented with missing line heights, and a new "display" type face was **added**.
+
+[Research Doc - Type](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A014_Type.docx?d=wca18bdfa299640a78f12b547247a5215&csf=1&web=1&e=V97U6r)
 
 ### Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/typography.html) guidance on using type.
@@ -52,6 +52,8 @@ The full typography list can be found in the [DECD Design System Extended Figma 
 
 ### 4A - Augment
 We **augmented** the existing guidance with details on where to find images, and how to better select for diversity, inclusion, and accessibility. 
+
+[Research Doc - Images](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A027_Images.docx?d=w6219cdee75eb4c9c9a8bc5b0f6e15a06&csf=1&web=1&e=LZh9q0)
 
 ### Libraries
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
@@ -155,6 +157,8 @@ Guidance on selecting images for Diversity, Inclusion, and Accessibility can be 
 ### 4A - Augment
 We **augmented** the Canada.ca Design System and Style Guide with best practices for icons
 
+[Research Doc - Icons](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A028_Icons.docx?d=w0aad02e417d44409b0ba0fa5a1e41918&csf=1&web=1&e=PZakRh)
+
 ### Usage
 Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1) in Figma.
 
@@ -178,6 +182,8 @@ For inclusivity purposes:
 
 ### 4A - Augment
 We **augmented** the Canada.ca Design System and Style Guide with best practices for icons, and a list of libraries to find stock illustrations.
+
+[Research Doc - Illustrations](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A026_Illustrations.docx?d=weaa3e837a6294701a4c33908443bd838&csf=1&web=1&e=80suT2)
 
 ### Libraries
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
