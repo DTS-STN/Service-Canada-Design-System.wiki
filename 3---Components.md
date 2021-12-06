@@ -191,6 +191,10 @@ Square, rounded, thumbnail
 
 **Size**
 
+Use the grids below to help size images for desktop and mobile. 
+
+![Desktop sizing grid](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG%20Sizing%20Desktop%20Grid.PNG)
+
 **Loading**
 
 Choose an image loading technique based on the goal and location of the image. 
