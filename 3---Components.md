@@ -205,7 +205,7 @@ Choose an image loading technique based on the goal and location of the image.
 
 **Source**
  
-Image content can be stores locally or linked. See Images and Illustrations for libraries and best practices. 
+Image content can be stored locally or linked. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) and [Illustrations ](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#illustrations---current) for libraries and best practices. 
 
 **Responsive** 
 
