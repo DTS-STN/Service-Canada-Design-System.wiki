@@ -172,3 +172,28 @@ Do not use a divider to:
 ### Anatomy
 
 ### Usage
+
+# Images <IMG> - _Draft_
+
+### 4A- Augmented
+
+The current <IMG> implementation for canada.ca was imported into the DECD Extended Figma library and additional shapes and guidance were added. 
+
+### Anatomy
+
+Square, rounded, thumbnail
+
+### Usage
+
+Shape
+
+Size
+
+Loading
+
+Source 
+
+Responsive 
+
+Alt text
+
