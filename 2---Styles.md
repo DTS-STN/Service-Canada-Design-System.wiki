@@ -167,10 +167,10 @@ When **formatting** an icon:
 * match the icon colour to the text it is next to. 
 * use solid colours only. 
 
-When **Sizing** an icon:
+When **sizing** an icon:
 * **General Use Icons** - Scale icon frames to be 20px X 20px to use for buttons, form fields, external or email links, and links to non-HTML files. 
 * **Alert Icons** - Scales icon frames to 26px X 26px for alert icons.
-* **Social Media** - Scale Social Media icon frames to 32px X 32px for social media feeds.
+* **Social Media** - Scale Social Media icon frames to 32px X 32px for "share this page" buttons and scale Social Media icon frames to 44px X 44px for social media feeds. 
 
 ### Details
 For inclusivity purposes:
