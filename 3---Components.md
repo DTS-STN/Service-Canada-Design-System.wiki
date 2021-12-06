@@ -92,7 +92,7 @@ When designing for desktop and tablet use the type sizing and line height be
 **Small devices**
 When designing for small devices use the type sizing and line height below. 
 
-![Small Device H1 H2 ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20Device-%20H1%2C%20H2.PNG)
+![Small Device H1 H2 ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H1%2C%20H2%20updated.PNG)
 ![Small device H3 H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H3%2CH4.PNG)
 ![Small device H4 H5](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H5%2CH6.PNG)
 
