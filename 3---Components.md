@@ -185,15 +185,28 @@ Square, rounded, thumbnail
 
 ### Usage
 
-Shape
+**Shape**
+* Do not mix shapes. 
+* Use shapes consistently across a product.
 
-Size
+**Size**
 
-Loading
+**Loading**
 
-Source 
+Choose an image loading technique based on the goal and location of the image. 
 
-Responsive 
+* Lazy-load images: best for non-essential images. 
+* Load progressive images: best for images when content relies on the related image. 
+* Preload images: only if lazy loading and progressive loading is not an option. 
 
-Alt text
+**Source**
+ 
+Image content can be stores locally or linked. See Images and Illustrations for libraries and best practices. 
 
+**Responsive** 
+
+Ensure all image components include the responsive tag.  
+
+**Alt text**
+
+Always include alt text for inclusivity and accessibility purposes. See Images for best practices around writing alt text.  
