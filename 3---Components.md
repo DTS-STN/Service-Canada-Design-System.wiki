@@ -107,15 +107,6 @@ Body text was accepted from the [GC Design Figma Library](https://www.figma.com/
 ### Usage
 
 ***
-# Image (IMG) - _Draft_
-
-### 4A 
-
-### Anatomy
-
-### Usage
-
-***
 # Section (DIV) - _Draft_
 
 ### 4A 
@@ -173,11 +164,11 @@ Do not use a divider to:
 
 ### Usage
 
-# Images <IMG> - _Draft_
+# Images (IMG) - _Draft_
 
 ### 4A- Augmented
 
-The current <IMG> implementation for canada.ca was imported into the DECD Extended Figma library and additional shapes and guidance were added. 
+The current (IMG) implementation for canada.ca was imported into the DECD Extended Figma library and additional shapes and guidance were added. 
 
 ### Anatomy
 
