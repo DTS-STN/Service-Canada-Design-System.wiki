@@ -66,13 +66,13 @@ H1-Page heading
 
 H2- Section 1 
 
-H3- Sub-section 1
+H3- Subsection 1
 
 H3- Subsection 2 
 
 H2- Section 2 
 
-H3- Sub-section 1
+H3- Subsection 1
 
 H3- Subsection 2 
 
