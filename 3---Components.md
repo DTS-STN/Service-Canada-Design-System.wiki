@@ -54,7 +54,7 @@ Body text was accepted from the [GC Design Figma Library](https://www.figma.com/
 
 ### Usage
 
-The body text described above is the same for desktop, tablet, and mobile. 
+The body text described above is the same for desktop, tablet, and mobile. Body text should be used for long passages of writing and any text that is not a heading, display or caption.  
 
 ***
 # Section (DIV) - _Draft_
