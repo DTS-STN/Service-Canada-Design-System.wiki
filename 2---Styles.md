@@ -39,7 +39,10 @@ Below is a mapping of the new generic colour names that are used in the Extended
 We **augmented** the GCDS’ existing [existing layout guidance ](https://design.canada.ca/styles/layouts.html) with grids for tablets and phones, as well as additional details around column sizes. The tablet and phone grid layouts use Bootstrap 3 grids (same as the GCDS).
 
 ### Usage
-The full grid layouts can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480).
+Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/layouts.html) for guidance on layouts. 
+The full grid layouts (including the additional tablet and phone layouts) can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480).
+
+### Details
 
 * Gutter: 15px on each side of a column (so 30px between columns).
 * Column: Guides what the content aligns to.
