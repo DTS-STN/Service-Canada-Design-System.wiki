@@ -36,10 +36,12 @@ Below is a mapping of the new generic colour names that are used in the Extended
 # Grids / Responsive Breakpoints - _Preview_
 
 ### 4A - Add
-**Added** grids, as they did not exist in the GC Design Library. Component can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480)
+We **augmented** the GCDS’ existing [existing layout guidance ](https://design.canada.ca/styles/layouts.html) with grids for tablets and phones, as well as additional details around column sizes. The tablet and phone grid layouts use Bootstrap 3 grids (same as the GCDS).
 
-### Anatomy
-**Layout with the horizontal grid**
+### Usage
+The full grid layouts can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480).
+
+![](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A488)
 
 We define a horizontal grid for content and UI elements to align to, creating a visual structure with content. We prefer this over relying heavily on boxes and lines around content as it reduces the amount of elements a user needs to scan in order to digest what they see. We believe that the user's content should be the main focus of a page, so we reduce all unnecessary distractions.
 
