@@ -19,8 +19,8 @@ Existing Headings were imported into the DECD Extended Figma library, then augme
 ### Anatomy
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=2%3A206)
 
-Heading 1 is the only heading to contain a red ruler underline. 
-![H1 Anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1%20Anatomy.PNG)
+Heading 1 is the only heading to contain a red ruler underline. An institutional byline can be added to Heading 1.
+![H1 Anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1%20Anatomy%20w%20byline.PNG)
 
 ### Usage 
 Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
@@ -44,18 +44,6 @@ When designing for small devices use the type sizing and line height below. 
 ![Small device H3 H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H3%2CH4.PNG)
 ![Small device H4 H5](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H5%2CH6.PNG)
 
-# Body Text (p) - _Preview_
-
-### 4A - Accept
-Body text was accepted from the [GC Design Figma Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A77)
-
-### Anatomy
-![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body.PNG)
-
-### Usage
-
-The body text described above is the same for desktop, tablet, and mobile. Body text should be used for long passages of writing and any text that is not a heading, display or caption.  
-
 **Heading Hierarchy** 
 
 Headings should follow in order from H1 (most important) to H6 (least important) and skipping a heading rank should be avoided. A higher heading rank (H2) should only follow a lower heading rank (H3) when closing off a subsection. 
@@ -75,6 +63,17 @@ H2- Section 2
 H3- Subsection 1
 
 H3- Subsection 2 
+# Body Text (p) - _Preview_
+
+### 4A - Accept
+Body text was accepted from the [GC Design Figma Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A77)
+
+### Anatomy
+![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body.PNG)
+
+### Usage
+
+The body text described above is the same for desktop, tablet, and mobile. Body text should be used for long passages of writing and any text that is not a heading, display or caption.  
 
 ***
 # Section (DIV) - _Draft_
