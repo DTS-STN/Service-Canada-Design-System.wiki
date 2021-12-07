@@ -41,34 +41,25 @@ We **augmented** the GCDS’ existing [existing layout guidance ](https://design
 ### Usage
 The full grid layouts can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480).
 
-![](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A488)
-
-We define a horizontal grid for content and UI elements to align to, creating a visual structure with content. We prefer this over relying heavily on boxes and lines around content as it reduces the amount of elements a user needs to scan in order to digest what they see. We believe that the user's content should be the main focus of a page, so we reduce all unnecessary distractions.
-
-![Image showing the layout of the horizontal grid with signposts pointing to the placement of content and UI elements](https://images.ctfassets.net/8j5aqoy0ts8s/6z6Q9e8DLoZjvjqCV8rrDQ/7465c2a940fd3f67e480d9d2826bb038/grid-cols-anatomy.png)
-
-* Global navigation: Minimum width of 60px.
-* Container navigation: Minimum width of 240px.
-* Content: Adaptive width
-* Gutter: Fixed spacing between columns.
+* Gutter: 15px on each side of a column (so 30px between columns).
 * Column: Guides what the content aligns to.
 
-### Usage
-In our grid system we reserve space for the navigation on the left, and apply a center-aligned 12-column adaptive layout to the content. You can apply a fixed width or a fluid grid layout. The fixed-width layout has a max-width of 960px and is useful for long form content. The fluid layout full-screen works better for screens that are data or interaction heavy.
+**Desktop Grid**
+When designing for desktop, use a Figma artboard size width of 1440px, with a max content width of 1140px
 
-You can combine multiple blocks of fixed and fluid layout underneath each other on a single screen. This is useful when you want to combine a piece of long form text with a code block that would be the full width of the screen.
+![](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Desktop%20grid%20-%201440px%20wide.png)
 
-Both layouts are adaptive. This means column widths will react to whether the navigation is expanded or not, and columns will scale according to available screen real estate. When screen drops below the max-width of the fixed layout, both grid types effectively look the same.
 
-**Gutter Spacing**
+**Tablet Grid**
+When designing for tablet, use a Figma artboard size width of 768px, with a max content width of 720px
 
-The gutters in between columns have a fixed width and only scale when the text size scales to maintain a distinct and legible separation of content. There are three different gutter sizes to allow for different types of content spacing: compact, cozy, and comfortable.
+![](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Tablet%20grid%20-%20768px%20wide.png)
 
-![Gutter Spacing Image](https://images.ctfassets.net/8j5aqoy0ts8s/6RXRW2aGPHseNoV5846eEW/f89a3dc96e183f47e4e5c338c8e1ad59/grid-cols-spacing.png)
+**Phone Grid**
+When designing for phone, use a Figma artboard size width of 320px, with a max content width of 290px
 
-* Compact: Least whitespace between columns.
-* Cozy: (Default) normal whitespace between columns.
-* Comfortable: Most whitespace between columns.
+![](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Phone%20grid%20-%20320px%20wide.png)
+
 
 **Column Layout and text**
 
@@ -76,16 +67,11 @@ Layouts in our products are generally in an eight or 12 column configuration. Th
 
 Using the default font size value in the type stack, we can optimize the max width of paragraphs for a comfortable reading experience. There's an overall maximum width set in the layout to ensure that the line length of text does not exceed a readable measure of 100 characters per line. At 14px, the recommended line length falls at eight columns. With the exception of code, text blocks should not be set across more than that.
 
-![Column layouts and text](https://images.ctfassets.net/8j5aqoy0ts8s/1nSrQ0AqcydTn6b9EFILbo/dd3fb27fdf6beaafcbfd45a5e65bab78/grid-text-layout.png)
 
 **Best Practices**
 
 * Keep layouts simple. Consider a single block of eight columns or two blocks of eight and four for basic layout.
 * Maximum line length should span up to eight columns, which is the ideal size for all content types. Do not go over this size for normal text.
-
-**Server**
-
-In place of the grid, use AUI's <a href="https://docs.atlassian.com/aui/latest/docs/page.html">page layout guidelines</a>.
 
 
 ***
