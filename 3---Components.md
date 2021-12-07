@@ -56,6 +56,26 @@ Body text was accepted from the [GC Design Figma Library](https://www.figma.com/
 
 The body text described above is the same for desktop, tablet, and mobile. Body text should be used for long passages of writing and any text that is not a heading, display or caption.  
 
+**Heading Hierarchy** 
+
+Headings should follow in order from H1 (most important) to H6 (least important) and skipping a heading rank should be avoided. A higher heading rank (H2) should only follow a lower heading rank (H3) when closing off a subsection. 
+
+Example: 
+
+H1-Page heading
+
+H2- Section 1 
+
+H3- Sub-section 1
+
+H3- Subsection 2 
+
+H2- Section 2 
+
+H3- Sub-section 1
+
+H3- Subsection 2 
+
 ***
 # Section (DIV) - _Draft_
 
