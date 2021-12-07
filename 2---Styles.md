@@ -61,18 +61,6 @@ When designing for phone, use a Figma artboard size width of 320px, with a max c
 ![](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Phone%20grid%20-%20320px%20wide.png)
 
 
-**Column Layout and text**
-
-Layouts in our products are generally in an eight or 12 column configuration. The simplest layout is a centered, single block that spans eight columns. Alternatively, the layout can be extended to use the remaining four columns if there is a need for primary and secondary information.
-
-Using the default font size value in the type stack, we can optimize the max width of paragraphs for a comfortable reading experience. There's an overall maximum width set in the layout to ensure that the line length of text does not exceed a readable measure of 100 characters per line. At 14px, the recommended line length falls at eight columns. With the exception of code, text blocks should not be set across more than that.
-
-
-**Best Practices**
-
-* Keep layouts simple. Consider a single block of eight columns or two blocks of eight and four for basic layout.
-* Maximum line length should span up to eight columns, which is the ideal size for all content types. Do not go over this size for normal text.
-
 
 ***
 # Type - _Preview_
