@@ -14,7 +14,7 @@ Provide links to references, research, and libraries where possible
 # Headings (H1-H6) - _Preview_
 
 ### 4A - Augment
-Exiting Headings were imported into the DECD Extended Figma library, then augmented with missing line heights, and red ruler underline. 
+Existing Headings were imported into the DECD Extended Figma library, then augmented with missing line heights, and red ruler underline. 
 
 ### Anatomy
 Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=2%3A206)
