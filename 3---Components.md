@@ -17,7 +17,7 @@ Provide links to references, research, and libraries where possible
 Existing Headings were imported into the DECD Extended Figma library, then augmented with missing line heights, and red ruler underline. 
 
 ### Anatomy
-Full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=2%3A206)
+The full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=2%3A206)
 
 Heading 1 is the only heading to contain a red ruler underline. An institutional byline can be added to Heading 1.
 ![H1 Anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1%20Anatomy%20w%20byline.PNG)
