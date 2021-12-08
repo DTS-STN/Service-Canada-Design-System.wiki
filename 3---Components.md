@@ -127,13 +127,20 @@ Do not use a divider to:
 ***
 # Buttons - _Draft_
 
-### 4A - ALTERED
-We **altered** the canada.ca buttons by removing borders and shadows, changing the text style, and updating the hover states to be more visible. 
+### 4A - ALTERED + ADDED
+We **altered** the canada.ca buttons by removing borders and shadows and changing the text style. A focus state button was **added**. 
 
 ### Anatomy
+![Button anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Anatomy.PNG)
 
 ### Usage
 
+Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/buttons.html) guidance on when to supertask, primary, secondary, danger and link buttons. 
+
+**Focus State**
+When to use:
+
+![Button types](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Types.PNG)
 # Images (IMG) - _Draft_
 
 ### 4A- Augmented
