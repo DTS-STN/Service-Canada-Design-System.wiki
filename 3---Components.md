@@ -128,6 +128,7 @@ Do not use a divider to:
 # Buttons - _Draft_
 
 ### 4A - ALTERED
+We **altered** the canada.ca buttons by removing borders and shadows, changing the text style, and updating the hover states to be more visible. 
 
 ### Anatomy
 
