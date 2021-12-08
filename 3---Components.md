@@ -127,8 +127,8 @@ Do not use a divider to:
 ***
 # Buttons - _Draft_
 
-### 4A - ALTERED + ADDED
-We **altered** the canada.ca buttons by removing borders and shadows and changing the text style. A focus state button was **added**. 
+### 4A - ALTERED + AUGMENTED
+We **altered** the canada.ca buttons by removing borders and shadows and changing the text style. We **augmented** by adding a focus state for the buttons. 
 
 ### Anatomy
 ![Button anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Anatomy.PNG)
