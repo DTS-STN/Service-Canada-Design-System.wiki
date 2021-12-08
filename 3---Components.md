@@ -138,7 +138,9 @@ We **altered** the canada.ca buttons by removing borders and shadows and changin
 Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/buttons.html) guidance on when to supertask, primary, secondary, danger and link buttons. 
 
 **Focus State**
+
 When to use:
+Use the focus state when the end user has selected the button with their keyboard or mouse. 
 
 ![Button types](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Types.PNG)
 # Images (IMG) - _Draft_
