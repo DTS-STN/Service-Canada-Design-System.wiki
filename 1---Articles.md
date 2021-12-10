@@ -10,10 +10,28 @@ When documenting articles, the following sections should be included:
 ## Supported Browser
 Supported browsers are the latest browser versions that are tested against Design System.
 
-* Chrome  latest
-* Firefox  latest
-* Edge   latest
-* Safari  latest
+ <table>
+  <tr>
+    <th>Browser</th>
+    <th>Supported versions</th>
+  </tr>
+  <tr>
+    <td>Chrome</td>
+    <td>latest</td>
+  </tr>
+  <tr>
+    <td>Firefox</td>
+    <td>latest and extended support release (ESR)</td>
+  </tr>
+  <tr>
+    <td>Edge</td>
+    <td>2 most recent major versions</td>
+  </tr>
+  <tr>
+    <td>Safari</td>
+    <td>2 most recent major versions</td>
+  </tr>
+</table>
 
 ## Non-supported Browser
 Design System does not support any version of IE, including IE 11.
