@@ -25,7 +25,7 @@ Heading 1 is the only heading to contain a red ruler underline. An institutional
 ### Usage 
 Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
 
-Heading fonts must be consistent across Canada.ca pages, follow the heading hierarchy (**ADD LINK TO ACCESSIBILITY GUIDELINES**), and should be easily readable across devices. There can only be one Heading 1 per page.
+Heading fonts must be consistent across Canada.ca pages, follow the heading hierarchy, and should be easily readable across devices. There can only be one Heading 1 per page.
 
 There are two type sets: one for desktop and tablet and one for small devices. 
 
