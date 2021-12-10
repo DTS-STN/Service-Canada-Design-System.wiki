@@ -7,6 +7,16 @@ When documenting articles, the following sections should be included:
 ***
 # Browser Support
 
+## Supported Browser
+Supported browsers are the latest browser versions that are tested against Design System.
+
+* Chrome  latest
+* Firefox  latest
+* Edge   latest
+* Safari  latest
+
+## Non-supported Browser
+Design System does not support any version of IE, including IE 11.
 
 # Governing Standards
 
