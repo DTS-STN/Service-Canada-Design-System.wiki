@@ -10,7 +10,7 @@ Provide links to references, research, and libraries where possible
 
 # Content Guide - Draft
 
-### 4A - Augment
+### 4A - Accept (unless additional language on Service Canada is required)
 
 The existing [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html) contain comprehensive rules for creating web content that can be easily found, understood, and used. 
 
@@ -76,7 +76,3 @@ The official page includes the following:
 > * Write descriptive links
 > * Make sure that links work
 > * Linking to non-government content
-
-# Forms > Review and Submit
-
-# Forms > Review and Give Consent
