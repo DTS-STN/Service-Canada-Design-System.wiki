@@ -148,8 +148,10 @@ Use the focus state when the end user has selected the button with their keyboar
 Check out the [Icons style section](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#icons---draft) for guidance about when and how to use icons.   
 
 ![Button types](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Types.PNG)
-# Images (IMG) - _Draft_
 ![Button types with icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Types%20w%20Icons.PNG)
+
+# Images (IMG) - _Draft_
+
 
 ### 4A- Augmented
 
