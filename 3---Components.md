@@ -194,3 +194,61 @@ Always include alt text for inclusivity and accessibility purposes. See Images f
 # Caption
 
 # Message
+
+# Banner
+
+# Tag/Chip
+
+# Toggle
+
+# Cards
+
+# Tabs
+
+# Non-Authenticated Header
+
+# Authenticated Header
+
+# Footer
+
+# Accordion
+
+# Carousels
+
+# Modal (Pop-up)
+
+# Callout
+
+# Quote
+
+# Code
+
+# Menu
+
+# Pagination
+
+# Upload File
+
+# Download File
+
+# Hierarchy
+
+# Right-hand Navigation
+
+# Top Navigation
+
+# Forms Navigation
+
+# Form Text Input Field
+
+# Label
+
+# List
+
+# Navigation > Multi-Step
+
+# Simple table
+
+# Form Hint
+
+# Exception Handling (System issues)
