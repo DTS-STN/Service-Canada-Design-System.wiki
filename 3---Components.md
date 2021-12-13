@@ -190,3 +190,7 @@ Ensure all image components include the responsive tag.
 **Alt text**
 
 Always include alt text for inclusivity and accessibility purposes. See Images for best practices around writing alt text.  
+
+# Caption
+
+# Message
