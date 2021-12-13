@@ -20,13 +20,13 @@ The [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Des
 
 ### Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/colours.html) guidance on using colours. 
-* Multi-use colours are available for all components.  
-* Specific-use only colours are only used in the component highlighted in the colour mapping below. 
+There are two colour palettes in the Extended Figma: a multi-use colour palette and specific-use only colour palette. Multi use colours can be used for any components or styles. Specific-use only colours can only be used in the component highlighted in the colour mapping below. 
+
 
 ### Details
 The full colours list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
 
-Below is a mapping of the new generic colour names that are used in the Extended Figma to the functional names in the GC Design Library Core Figma.
+Below is a mapping of the new generic colour names that are used in the Extended Figma to the functional names in the GC Design Library Core Figma. The functional name in the Core Figma are the use cases for the specific-use colours. 
 
 > ![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20mapping%20anatomy.PNG)
 > ![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping-%20cropped.png)
