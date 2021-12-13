@@ -123,3 +123,8 @@ An Act respecting the status and use of the official languages of Canada.
 🔗 https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc1
 
 This guide establishes the rules you must use to develop and edit English web content that will be published on a Government of Canada website. 
+
+# What's New
+# Providing Feedback
+# Using the Design System
+# About the Design System
