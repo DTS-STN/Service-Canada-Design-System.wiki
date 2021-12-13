@@ -199,7 +199,7 @@ Ensure all image components include the responsive tag.
 
 **Alt text**
 
-Always include alt text for inclusivity and accessibility purposes. See [https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current](Images) for best practices around writing alt text.  
+Always include alt text for inclusivity and accessibility purposes. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) for best practices around writing alt text.  
 
 # Caption
 
