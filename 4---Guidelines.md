@@ -38,7 +38,8 @@ The official page includes the following:
 
 3. [Tone](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc7)
 > * Write directly to the person
-> * Use "we" to refer to the Government of Canada <-- _Important considerations on when to use **WE / OUR**, when to use **Government of Canada**, and when to use **Service Canada**_
+> * Use "we" to refer to the Government of Canada
+> > * Important considerations on when to use **WE / OUR** vs **Government of Canada** vs **Service Canada**
 > * Expressing an obligation or a recommendation
 
 4. [Style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc8)
