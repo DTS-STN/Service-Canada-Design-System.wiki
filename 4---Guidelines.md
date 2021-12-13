@@ -7,3 +7,8 @@ When documenting styles, the following sections should be included:
 Provide links to references, research, and libraries where possible
 
 ***
+
+# Content Guide
+
+### 4A Assessment - Augment
+
