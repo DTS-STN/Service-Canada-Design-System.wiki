@@ -127,7 +127,7 @@ Do not use a divider to:
 ***
 # Buttons - _Draft_
 
-### 4A - ALTERED + AUGMENTED
+### 4A - Alter & Augment
 We **altered** the canada.ca buttons by removing borders and shadows and changing the text style. We **augmented** by adding a focus state for the buttons. 
 
 ### Anatomy
