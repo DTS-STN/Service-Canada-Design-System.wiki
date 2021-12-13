@@ -232,7 +232,9 @@ Always include alt text for inclusivity and accessibility purposes. See Images f
 # Download File
 
 # Hierarchy
-
+# Collection (Message/file/folder)
+# Favicon
+# Slider
 # Right-hand Navigation
 
 # Top Navigation
