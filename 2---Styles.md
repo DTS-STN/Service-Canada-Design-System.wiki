@@ -21,7 +21,7 @@ The [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Des
 ### Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/colours.html) guidance on using colours. 
 * Multi-use colours are available for all components.  
-* Specific-use only colours are only available in specific components. 
+* Specific-use only colours are only used in the component highlighted in the colour mapping below. 
 
 ### Details
 The full colours list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
