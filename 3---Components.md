@@ -159,10 +159,13 @@ The current (IMG) implementation for canada.ca was imported into the DECD Extend
 
 **Square**
 
+![Image with squared corners example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG-squared.PNG)
 
 **Rounded**
 
-For images with a rounded edge use a radius of 4px. 
+![Rounded corner image example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG-rounded.PNG)
+
+For images with a rounded corners use a radius of 4px. 
 
 
 ### Usage
@@ -176,6 +179,7 @@ For images with a rounded edge use a radius of 4px.
 Use the grids below to help size images for desktop and mobile. 
 
 ![Desktop sizing grid](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG%20Sizing%20Desktop%20Grid.PNG)
+![IMG mobile sizing grid](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG-%20mobile%20grid.PNG)
 
 **Loading**
 
@@ -195,7 +199,7 @@ Ensure all image components include the responsive tag.
 
 **Alt text**
 
-Always include alt text for inclusivity and accessibility purposes. See Images for best practices around writing alt text.  
+Always include alt text for inclusivity and accessibility purposes. See [https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current](Images) for best practices around writing alt text.  
 
 # Caption
 
