@@ -38,8 +38,7 @@ The official page includes the following:
 
 3. [Tone](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc7)
 > * Write directly to the person
-> * Use "we" to refer to the Government of Canada <-- **Important considerations when referencing Service Canada**
-> > * Use "we" and "our" when writing on behalf of the Government of Canada. For example: **Don't Write** If you started a new claim within the last 52 weeks and there are still weeks payable on that claim, Service Canada will automatically renew your existing claim. **Do Write** If you started a new claim within the last 52 weeks and there are still weeks payable on that claim, we will automatically renew your existing claim. 
+> * Use "we" to refer to the Government of Canada <-- **Important considerations on when to use **WE / OUR**, when to use **Government of Canada**, and when to use **Service Canada**
 > * Expressing an obligation or a recommendation
 
 4. [Style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc8)
