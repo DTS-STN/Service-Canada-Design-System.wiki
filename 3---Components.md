@@ -249,8 +249,9 @@ Always include alt text for inclusivity and accessibility purposes. See Images f
 
 # Navigation > Multi-Step
 
-# Simple table
+# Tables
 
 # Form Hint
-
+# Contextual, in line tip
 # Exception Handling (System issues)
+
