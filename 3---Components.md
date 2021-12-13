@@ -157,13 +157,19 @@ The current (IMG) implementation for canada.ca was imported into the DECD Extend
 
 ### Anatomy
 
-Square, rounded, thumbnail
+**Square**
+
+
+**Rounded**
+
+For images with a rounded edge use a radius of 4px. 
+
 
 ### Usage
 
 **Shape**
 * Do not mix shapes. 
-* Use shapes consistently across a product.
+* Use shapes consistently across a product or site.
 
 **Size**
 
