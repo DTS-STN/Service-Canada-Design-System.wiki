@@ -48,18 +48,18 @@ The full grid layouts (including the additional tablet and phone layouts) can be
 * Column: Guides what the content aligns to.
 
 **Desktop Grid**
-When designing for desktop, use a Figma artboard size width of 1440px, with a max content width of 1140px
+When designing for desktop, use a **Figma artboard size width of 1440px**, with a **max content width of 1140px**
 
 ![](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Desktop%20grid%20-%201440px%20wide.png)
 
 
 **Tablet Grid**
-When designing for tablet, use a Figma artboard size width of 768px, with a max content width of 720px
+When designing for tablet, use a **Figma artboard size width of 768px**, with a **max content width of 720px**
 
 ![](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Tablet%20grid%20-%20768px%20wide.png)
 
 **Phone Grid**
-When designing for phone, use a Figma artboard size width of 320px, with a max content width of 290px
+When designing for phone, use a **Figma artboard size width of 320px**, with a **max content width of 290px**
 
 ![](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Phone%20grid%20-%20320px%20wide.png)
 
