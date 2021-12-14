@@ -25,7 +25,7 @@ Heading 1 is the only heading to contain a red ruler underline. There is also a 
 ### Usage 
 Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
 
-**It is important that Headings follow the heading hierarchy, in order from H1 (most important) to H6 (least important). Skipping a heading level should be avoided, and there can only be one "Heading 1" per page.**
+**It is important that Headings follow the heading hierarchy, in order from H1 (most important) to H6 (least important). Skipping a heading level should be avoided, and there can only be one "Heading 1" per page.** For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structure/headings/)
 
 There are two type sets: one for desktop and tablet and one for small devices. 
 
@@ -118,7 +118,7 @@ We **altered** the canada.ca buttons by removing borders and shadows and changin
 
 ### Usage
 
-Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/buttons.html) guidance on when to supertask, primary, secondary, danger and link buttons. 
+Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/buttons.html) guidance on when to use supertask, primary, secondary, danger and link buttons. 
 
 
 **Focus State**
