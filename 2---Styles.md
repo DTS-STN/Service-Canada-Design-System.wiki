@@ -14,7 +14,7 @@ Provide links to references, research, and libraries where possible
 # Colour - _Preview_
 
 ### 4A - Alter & Augment
-The [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) colours were imported into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **altered** by replacing the "functional names" with generic colour names, and **augmented** with new shades. The full list of colours were grouped under multi vs specific use scenarios, which provides flexibility to future product designers.
+The [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) colours were imported into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **altered** by replacing the "functional names" with generic colour names, and **augmented** with new shades. The full list of colours were grouped under multi vs specific-use scenarios, which provides flexibility to future product designers.
 
 [Research Doc - Colour](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A013_Colour.docx?d=w5db1060b30e0481ca05d5fe771507e08&csf=1&web=1&e=IK5e4X)
 
