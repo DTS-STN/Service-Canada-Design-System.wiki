@@ -14,7 +14,7 @@ Provide links to references, research, and libraries where possible
 # Headings (H1-H6) - _Preview_
 
 ### 4A - Augment
-We imported the Headings from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76)into the [DECD Extended Figma library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then augmented them with missing line heights. 
+We imported the heading 1 from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76)into the [DECD Extended Figma library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then augmented them with missing line heights. 
 
 ### Anatomy
 The full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=2%3A206)
@@ -27,36 +27,6 @@ Start by checking out the general pattern and style guidance on "how and when to
 
 **It is important that Headings follow the heading hierarchy, in order from H1 (most important) to H6 (least important). Skipping a heading level should be avoided, and there can only be one "Heading 1" per page.** For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structure/headings/)
 
-There are two type sets: one for desktop and tablet and one for small devices. 
-
-**Desktop and tablet**
-
-When designing for desktop and tablet use the type sizing and line height below.  
-
-![H1, H2](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1%2C%20H2.PNG)
-![H3, H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H3%2C%20H4.PNG)
-![H5, H6](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H5%2C%20H6.PNG)
-
-**Small devices**
-When designing for small devices use the type sizing and line height below. 
-
-![Small Device H1 H2 ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H1%2C%20H2%20updated.PNG)
-![Small device H3 H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H3%2CH4.PNG)
-![Small device H4 H5](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H5%2CH6.PNG)
-
-
-
-# Body Text (p) - _Preview_
-
-### 4A - Accept
-Body text was accepted from the [GC Design Figma Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A77)
-
-### Anatomy
-![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body.PNG)
-
-### Usage
-
-The body text described above is the same for desktop, tablet, and mobile. Body text should be used for long passages of writing and any text that is not a heading, display or caption.  
 
 ***
 # Section (DIV) - _Draft_
