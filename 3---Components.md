@@ -46,21 +46,6 @@ When designing for small devices use the type sizing and line height below. 
 
 
 
-Example: 
-
-H1-Page heading
-
-H2- Section 1 
-
-H3- Subsection 1
-
-H3- Subsection 2 
-
-H2- Section 2 
-
-H3- Subsection 1
-
-H3- Subsection 2 
 # Body Text (p) - _Preview_
 
 ### 4A - Accept
