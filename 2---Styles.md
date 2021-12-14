@@ -99,7 +99,7 @@ Additionally, the following libraries provide more inclusive photo sets with fre
 * [Jopwell Collection](https://jopwell.pixieset.com/thejopwellcollection/ )
 
 ### Usage 
-Guidance on [patterns](https://design.canada.ca/common-design-patterns/images.html) and [styles](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10), including how and when to use images can be found at the [Canada.ca design system website](https://www.canada.ca/en/government/about/design-system.html).
+Guidance on [patterns](https://design.canada.ca/common-design-patterns/images.html) and [styles](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10), including how and when to use images can be found in the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html).
 
 ### Details
 Guidance on selecting images for Diversity, Inclusion, and Accessibility can be found below:
