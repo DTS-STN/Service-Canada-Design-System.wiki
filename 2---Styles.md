@@ -215,14 +215,14 @@ For inclusivity purposes:
 # Illustrations - _Current_
 
 ### 4A - Augment
-We **augmented** the Canada.ca Design System and Style Guide with best practices for icons, and a list of libraries to find stock illustrations.
+We **augmented** the Canada.ca Design System and Style Guide with best practices for illustrations, and a list of libraries to find stock illustrations.
 
 [Research Doc - Illustrations](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A026_Illustrations.docx?d=weaa3e837a6294701a4c33908443bd838&csf=1&web=1&e=80suT2)
 
 ### Libraries
-DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
+DECD has an account with [Freepik](https://www.freepik.com/) to access stock illustrations. Please contact Sidra Mahmood to access the premium content.  
 
-> Additionally, the following libraries provide more inclusive photo sets with free, creative commons licenses:
+> Additionally, the following libraries provide more inclusive illustration sets with free, creative commons licenses:
 > * [Ouch!](https://icons8.com/ouch)
 > * [Absurd](https://absurd.design/illustrations.html)
 > * [Stubborn](https://genderphotos.vice.com/)
@@ -232,7 +232,7 @@ DECD has an account with [Freepik](https://www.freepik.com/) to access stock ima
 > * [UnDraw](https://undraw.co/illustrations)
 
 ### Usage
-Start by checking out the general [pattern](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) in Figma.  
+Start by checking out the general [GCDS pattern for images](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) in Figma.  
 
 **Illustrations Over Images**
 
