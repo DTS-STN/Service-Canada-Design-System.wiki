@@ -36,7 +36,7 @@ Below is a mapping of the new generic colour names that are used in the Extended
 # Grids / Responsive Breakpoints - _Preview_
 
 ### 4A - Augment
-We **augmented** the GCDS' [existing layout guidance](https://design.canada.ca/styles/layouts.html) with grids for tablets and phones, as well as additional details around column sizes. All grid layouts use Bootstrap 3 grids (same as the GCDS).
+We **augmented** the Canada.ca design system [existing layout guidance](https://design.canada.ca/styles/layouts.html) with grids for tablets and phones, as well as additional details around column sizes. All grid layouts use Bootstrap 3 grids (same as the GCDS).
 
 ### Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/layouts.html) for guidance on layouts. 
@@ -189,7 +189,7 @@ Guidance on selecting images for Diversity, Inclusion, and Accessibility can be 
 # Icons - _Draft_
 
 ### 4A - Augment
-We **augmented** the Canada.ca Design System and Style Guide with best practices for icons and imported icons from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1). We also **augmented** these icons by including a set of general use icons that are ready to be used in buttons, forms, etc,. 
+We **augmented** the Canada.ca Design System with best practices for icons and imported icons from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1). We also **augmented** these icons by including a set of general use icons that are ready to be used in buttons, forms, etc.
 
 [Research Doc - Icons](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A028_Icons.docx?d=w0aad02e417d44409b0ba0fa5a1e41918&csf=1&web=1&e=PZakRh)
 
@@ -232,7 +232,7 @@ DECD has an account with [Freepik](https://www.freepik.com/) to access stock ill
 > * [UnDraw](https://undraw.co/illustrations)
 
 ### Usage
-Start by checking out the general [GCDS pattern for images](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) in Figma.  
+Start by checking out the general [pattern for images](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html).  
 
 **Illustrations Over Images**
 
