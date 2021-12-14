@@ -36,7 +36,7 @@ Below is a mapping of the new generic colour names that are used in the Extended
 # Grids / Responsive Breakpoints - _Preview_
 
 ### 4A - Augment
-We **augmented** the GCDS’ existing [existing layout guidance ](https://design.canada.ca/styles/layouts.html) with grids for tablets and phones, as well as additional details around column sizes. The tablet and phone grid layouts use Bootstrap 3 grids (same as the GCDS).
+We **augmented** the GCDS' [existing layout guidance](https://design.canada.ca/styles/layouts.html) with grids for tablets and phones, as well as additional details around column sizes. All grid layouts use Bootstrap 3 grids (same as the GCDS).
 
 ### Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/layouts.html) for guidance on layouts. 
