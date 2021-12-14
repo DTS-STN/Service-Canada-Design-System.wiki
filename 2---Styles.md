@@ -189,12 +189,12 @@ Guidance on selecting images for Diversity, Inclusion, and Accessibility can be 
 # Icons - _Draft_
 
 ### 4A - Augment
-We **augmented** the Canada.ca Design System and Style Guide with best practices for icons
+We **augmented** the Canada.ca Design System and Style Guide with best practices for icons and imported icons from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1). We also **augmented** these icons by including a set of general use icons that are ready to be used in buttons, forms, etc,. 
 
 [Research Doc - Icons](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A028_Icons.docx?d=w0aad02e417d44409b0ba0fa5a1e41918&csf=1&web=1&e=PZakRh)
 
 ### Usage
-Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1) in Figma.
+Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and refer to the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=111%3A10) for more information on icons.
 
 When **formatting** an icon: 
 * place the icon in line with its associated text label and center align icons. 
