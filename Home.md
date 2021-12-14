@@ -42,7 +42,12 @@ Based on ["How to Do Code Reviews Like a Human"](https://mtlynch.io/human-code-r
 7. **Respect the scope** - if the changelist doesn't touch the line, it's out of scope unless the changelist affects surrounding code
 
 
+# What's New
+Date: 2021-12-14
 
+* News 1
+* News 2
+* News 3
 
 
 
