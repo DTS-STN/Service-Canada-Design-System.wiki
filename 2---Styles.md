@@ -20,7 +20,7 @@ The [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Des
 
 ### Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/colours.html) guidance on using colours. 
-There are two colour palettes in the Extended Figma: a multi-use colour palette and specific-use only colour palette. Multi-use colours can be used for components or styles that have flexible colour guidelines (e.g., a background colour). Specific-use only colours can only be used in the component highlighted in the colour mapping below (e.g., red50 can only be used for a danger button in its default state). 
+There are two colour palettes in the Extended Figma: a multi-use colour palette and specific-use only colour palette. Multi-use colours can be used for components or styles that have flexible colour guidelines (e.g., a background colour). Specific-use only colours can only be used in the component highlighted in the colour mapping below (e.g., red 50 can only be used for a danger button in its default state). 
 
 
 ### Details
