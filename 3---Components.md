@@ -25,7 +25,7 @@ Heading 1 is the only heading to contain a red ruler underline. There is also a 
 ### Usage 
 Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
 
-Heading fonts must be consistent across Canada.ca pages, follow the heading hierarchy, and should be easily readable across devices. There can only be one Heading 1 per page.
+**It is important that Headings follow the heading hierarchy, in order from H1 (most important) to H6 (least important). Skipping a heading level should be avoided, and there can only be one "Heading 1" per page.**
 
 There are two type sets: one for desktop and tablet and one for small devices. 
 
@@ -44,9 +44,7 @@ When designing for small devices use the type sizing and line height below. 
 ![Small device H3 H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H3%2CH4.PNG)
 ![Small device H4 H5](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H5%2CH6.PNG)
 
-**Heading Hierarchy** 
 
-Headings should follow in order from H1 (most important) to H6 (least important) and skipping a heading rank should be avoided. A higher heading rank (H2) should only follow a lower heading rank (H3) when closing off a subsection. 
 
 Example: 
 
