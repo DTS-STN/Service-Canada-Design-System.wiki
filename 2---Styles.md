@@ -74,10 +74,31 @@ We imported Headings and Body text details from the [GC Design Library](https://
 [Research Doc - Type](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A014_Type.docx?d=wca18bdfa299640a78f12b547247a5215&csf=1&web=1&e=V97U6r)
 
 ### Usage
-Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/typography.html) guidance on using type.
+Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
+
+**It is important that Headings follow the heading hierarchy, in order from H1 (most important) to H6 (least important). Skipping a heading level should be avoided, and there can only be one "Heading 1" per page.** For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structure/headings/)
+
+There are two type sets: one for desktop and tablet and one for small devices. 
+
+**Desktop and tablet**
+
+When designing for desktop and tablet use the type sizing and line height below.  
+
+![H1, H2](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1%2C%20H2.PNG)
+![H3, H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H3%2C%20H4.PNG)
+![H5, H6](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H5%2C%20H6.PNG)
+![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body.PNG)
+
+**Small devices**
+
+When designing for small devices use the type sizing and line height below. 
+
+![Small Device H1 H2 ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H1%2C%20H2%20updated.PNG)
+![Small device H3 H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H3%2CH4.PNG)
+![Small device H4 H5](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H5%2CH6.PNG)
+![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body.PNG)
 
 ### Details
-The new Display face: Patua One, Regular, 40px
 
 The full typography list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1)
 
