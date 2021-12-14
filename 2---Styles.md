@@ -69,7 +69,7 @@ When designing for phone, use a **Figma artboard size width of 320px**, with a *
 # Type - _Preview_
 
 ### 4A - Augment & Add
-Headings and Body text details were augmented with missing line heights, and a new "display" type face was **added**.
+Headings and Body text details were imported from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **augmented** with missing line heights, and a new "display" typeface was **added**.
 
 [Research Doc - Type](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A014_Type.docx?d=wca18bdfa299640a78f12b547247a5215&csf=1&web=1&e=V97U6r)
 
