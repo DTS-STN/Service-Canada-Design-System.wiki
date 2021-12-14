@@ -19,11 +19,10 @@ We imported the heading 1 from the [GC Design Library](https://www.figma.com/fil
 ### Anatomy
 The full list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=2%3A206)
 
-Heading 1 is the only heading to contain a red ruler underline. There is also a variation with an institutional byline added below it
 ![H1 Anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1%20Anatomy%20w%20byline.PNG)
 
 ### Usage 
-Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
+Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). Heading 1 always contains  a red ruler underline. An institutional byline can be added below the red ruler underline if needed. 
 
 **It is important that Headings follow the heading hierarchy, in order from H1 (most important) to H6 (least important). Skipping a heading level should be avoided, and there can only be one "Heading 1" per page.** For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structure/headings/)
 
