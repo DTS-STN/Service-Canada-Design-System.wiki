@@ -84,21 +84,18 @@ There are two type sets: one for desktop and tablet and one for small devices.
 
 When designing for desktop and tablet use the type sizing and line height below.  
 
-![Display face](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Display%20-%20desktop.PNG)
-![H1, H2](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1%2C%20H2.PNG)
-![H3, H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H3%2C%20H4.PNG)
-![H5, H6](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H5%2C%20H6.PNG)
-![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body.PNG)
+
+![Display and headings](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Desktop%20display%20and%20headings.PNG)
+
+![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body%20Updated.PNG)
 
 **Small devices**
 
 When designing for small devices use the type sizing and line height below. 
 
-![mobile display face](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Display%20-%20mobile.PNG)
-![Small Device H1 H2 ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H1%2C%20H2%20updated.PNG)
-![Small device H3 H4](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H3%2CH4.PNG)
-![Small device H4 H5](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Small%20device-%20H5%2CH6.PNG)
-![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body.PNG)
+![mobile display face and headings](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Mobile%20display%20and%20headings.PNG)
+
+![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body%20Updated.PNG)
 
 ### Details
 
