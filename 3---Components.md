@@ -11,7 +11,7 @@ Provide links to references, research, and libraries where possible
 
 
 ***
-# Headings (H1-H6) - _Preview_
+# Heading 1 - _Preview_
 
 ### 4A - Augment
 We imported the heading 1 from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76)into the [DECD Extended Figma library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then augmented them with missing line heights. 
