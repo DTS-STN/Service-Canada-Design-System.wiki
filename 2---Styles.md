@@ -9,6 +9,22 @@ Provide links to references, research, and libraries where possible
 
 ***
 # Brand - _Draft_
+### The final decision is to proceed with Option 1 - Canada.ca/Service 
+
+Based on feedback from stakeholders and subject matter experts: 
+* The Service Canada logo will **NOT** be used as there was a prior decision to phase it out. It will only be done at the in person centers when other renovations are being completed 
+* The Design System will work to leverage the existing Canada.ca Design System, including components, templates and guidelines and look for opportunities to… 
+> 1. Alter the designs if required by device support, usability test results or to improve inclusivity 
+> 2. Augment the designs when a Digital Centre requirement or Design System best practice demands 
+> 3. Add new components and templates as required 
+
+In all cases, the DECD Design System team will work closely with the Canada.ca Design System stakeholders and caretakers to integrate work back for the benefit of all GoC department. 
+
+* We will continue to develop Figma and React/Tailwind component libraries for the benefit of DECD experience designers and developers, while working to harmonize the Canada.ca and My Service Canada Account user experiences.
+
+* We will look for opportunities to build upon the existing Canada.ca Design System documentation (in the open) and to share our code as open-source 
+
+* We will work with the cross-departmental group looking to develop a GoC Design System based on the Canada.ca foundation 
 
 ***
 # Colour - _Preview_
