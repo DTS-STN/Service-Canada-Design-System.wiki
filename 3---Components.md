@@ -84,7 +84,7 @@ Do not use a divider to:
 We imported the buttons from the GC Design Core Library and **altered** them by removing borders and shadows and increasing the font size of all button types (except for the Superbutton) to match the standard 20px body font size. We also **altered** the focus states of all buttons to make them more visible. Lastly, we **augmented** them by adding variations for each button style with an icon. 
 
 ### Anatomy
-![Button anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Anatomy.PNG)
+![Button anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Anatomy%20Updated.PNG)
 
 ### Usage
 
