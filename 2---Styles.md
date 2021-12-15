@@ -25,6 +25,17 @@ In all cases, the DECD Design System team will work closely with the Canada.ca D
 
 * We will work with the cross-departmental group looking to develop a GoC Design System based on the Canada.ca foundation 
 
+The benefits of this approach, include:
+* Comprehensive documentation on existing components
+* Extensive usage on Canada.ca and many other GoC websites and experiences 
+* Reuse of prior work will reduce effort and schedule  
+* Reduced impact of concurrent design 
+* Existing design components adhere to governing standards 
+* Users moving to and from Canada.ca and other GOC sites using the components should have a very uniform experience 
+* Government of Canda brand is easy to understand 
+* Already used by CDTS for .Net and Java development components 
+* Opportunity to contribute new components back to Canada.ca/GDS for the greater good 
+
 **Of particular note:** The Service Canada logo will **NOT** be used as there was a prior decision to phase it out. It will only be done at the in person centers when other renovations are being completed 
 
 ***
