@@ -41,11 +41,11 @@ It is important that Headings follow the heading hierarchy, in order from H1 (m
 # Dividers - _Draft_
 
 ### 4A - Add
-Added dividers, as they did not exist in the GC Design Library. Component can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=380%3A269). 
+We added line dividers, as they did not exist in the Canada.ca Design system or the GC Design Library. This component can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=380%3A269). 
 
 ### Anatomy 
-* Dividers come in three states:  regular, prominent, and muted.
-* The divider can be orientated horizontally or vertically. 
+* Dividers come in three visibility variations depending on your design needs: regular, prominent, and muted
+* There are also two direction variations: horizontal and vertical 
 
 ![Horizontal dividers regular, prominent, muted states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Horizontal%20dividers.PNG)
 
