@@ -36,8 +36,6 @@ The benefits of this approach, include:
 * Already used by CDTS for .Net and Java development components 
 * Opportunity to contribute new components back to Canada.ca/GDS for the greater good 
 
-**Of particular note:** The Service Canada logo will **NOT** be used as there was a prior decision to phase it out. It will only be done at the in person centers when other renovations are being completed 
-
 ***
 # Colour - _Preview_
 
