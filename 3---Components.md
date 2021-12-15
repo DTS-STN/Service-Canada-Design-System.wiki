@@ -63,7 +63,7 @@ Do not use a divider to:
 * create a border around content or an object 
 * group content together
 
-### Examples
+### Example
 
 ![Horizontal divider example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Horizontal%20divider%20example.PNG)
 
