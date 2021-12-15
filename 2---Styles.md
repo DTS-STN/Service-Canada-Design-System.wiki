@@ -8,7 +8,7 @@ When documenting styles, the following sections should be included:
 Provide links to references, research, and libraries where possible
 
 ***
-# Brand - _Draft_
+# Brand - _Preview_
 
 Based on feedback from stakeholders and subject matter experts, the DECD Design System will have minimal divergence from the existing Canada.ca Design System. 
 
