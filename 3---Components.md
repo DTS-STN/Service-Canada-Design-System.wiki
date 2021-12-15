@@ -98,8 +98,8 @@ Check out the [Icons style section](https://github.com/DTS-STN/DECD-Design-Syste
 
 ### Samples 
 
-![Button types](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Types.PNG)
-![Button types with icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Types%20w%20Icons.PNG)
+![Button types](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Buttons.png)
+
 
 # Images (IMG) - _Draft_
 
