@@ -78,3 +78,5 @@ The official page includes the following:
 > * Write descriptive links
 > * Make sure that links work
 > * Linking to non-government content
+
+A more comprehensive Content Management Toolkit is being developed, and is expected to be shared in mid-January 2022. If you have questions, please contact Isabelle Waltzing.
