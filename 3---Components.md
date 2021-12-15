@@ -81,7 +81,7 @@ Do not use a divider to:
 # Buttons - _Draft_
 
 ### 4A - Alter & Augment
-We imported the buttons from the GC Design Core Library and **altered** them by removing borders and shadows and increasing the font size of all button types (except for the Superbutton) to match the standard 20px body font size. We also **altered** the focus states of all buttons to make them more visible. Lastly, we **augmented** them by adding variations for each button style with an icon. 
+We imported the buttons from the GC Design Core Library and **altered** them by removing borders and shadows and increasing the font size of all button types (except for the Superbutton) to match the standard 20px body font size. We also **altered** the focus states of all buttons to make them more visible. Lastly, we **augmented** them by adding variations for each button style with an icon. The updated buttons can be found in the [DECD Extended Figma.](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=431%3A379)
 
 ### Anatomy
 ![Button anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Anatomy%20Updated.PNG)
