@@ -81,24 +81,20 @@ Do not use a divider to:
 # Buttons - _Draft_
 
 ### 4A - Alter & Augment
-We **altered** the canada.ca buttons by removing borders and shadows and changing the text style. We **augmented** by adding a focus state for the buttons. 
+We **altered** the buttons from the Canada.ca Design system by removing borders and shadows and increasing the font size of all button types (except for the Superbutton) to match the standard 20px body font size. We also **altered** the focus states of all buttons to make them more visible. Lastly, we **augmented** by adding variations for each button style with an icon. 
 
 ### Anatomy
 ![Button anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Anatomy.PNG)
 
 ### Usage
 
-Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/buttons.html) guidance on when to use supertask, primary, secondary, danger and link buttons. 
+Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/buttons.html) for guidance on when to use supertask, primary, secondary, danger and link buttons. 
 
-
-**Focus State**
-
-When to use:
-Use the focus state when the end user has selected the button with their keyboard or mouse. 
 
 **Buttons with icons**
 
 Check out the [Icons style section](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#icons---draft) for guidance about when and how to use icons.   
+
 
 ### Samples 
 
