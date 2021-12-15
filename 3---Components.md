@@ -18,7 +18,7 @@ We imported the Heading 1 with red ruler component from the [GC Design Library](
 
 ### Anatomy
 
-![H1 Anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/H1%20Anatomy%20w%20byline.PNG)
+![H1 Anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Heading%201%20Anatomy.PNG)
 
 ### Usage 
 Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
