@@ -37,7 +37,9 @@ The official page includes the following:
 > * Check the reading level of the content
 
 3. [Tone](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc7)
-> * Write directly to the person
+> * Write directly to the person - Use an informal tone, and speak directly to people by using the second person ("you," "your"). Examples of statements that use the second person
+> > * Send your application to…
+> > * To get this benefit you must…
 > * Use "we" to refer to the Government of Canada
 > > * Important considerations on when to use **WE / OUR** vs **Government of Canada** vs **Service Canada**
 > * Expressing an obligation or a recommendation
