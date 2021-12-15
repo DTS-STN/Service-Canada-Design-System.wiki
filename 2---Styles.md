@@ -104,7 +104,7 @@ Start by checking out the general pattern and style guidance on "how and when to
 
 **It is important that Headings follow the heading hierarchy, in order from H1 (most important) to H6 (least important). Skipping a heading level should be avoided, and there can only be one "Heading 1" per page.** For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structure/headings/)
 
-**Note that Heading 1 always contains a red ruler underline. This is a component in our library and the documentation can be found [here] ()** 
+**Note that Heading 1 always contains a red ruler underline. This is a component in our library and the documentation can be found [here.](https://github.com/DTS-STN/DECD-Design-System/wiki/3---Components#heading-1---preview)** 
 
 There are two type sets: one for desktop and tablet and one for small devices. 
 
