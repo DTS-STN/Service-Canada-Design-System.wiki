@@ -110,22 +110,14 @@ The current (IMG) implementation for canada.ca was imported into the DECD Extend
 
 ### Anatomy
 
-**Square**
-
-![Image with squared corners example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG-squared.PNG)
-
-**Rounded**
-
-![Rounded corner image example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG-rounded.PNG)
-
-For images with a rounded corners use a radius of 4px. 
+![Image anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG%20-%20anatomy.PNG)
 
 
 ### Usage
 
 **Shape**
-* Do not mix shapes. 
-* Use shapes consistently across a product or site.
+* Do not mix shapes on a page. 
+* For images with a rounded corners use a radius of 4px. 
 
 **Size**
 
@@ -155,6 +147,14 @@ For the mobile version, designers have two options: use the same image or create
 Option 1: If a designer chooses to use the same image for desktop and mobile the image will shrink as the screen size decreases. Depending on the content of the image it may be difficult to decipher the contents of the image when at a smaller size. 
 
 Option 2: A designer can supply a different image file for the mobile version that is cropped appropriately for the smaller screen. This will ensure that contents and details of the image are easily viewable on a smaller screen.  
+
+Original desktop image: 
+
+![Desktop image example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20example-%20desktop.png)
+
+Cropped version of the original image for smaller screens: 
+
+![Mobile cropped image example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20example-%20mobile.png)
 
 **Alt text**
 
