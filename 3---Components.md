@@ -75,7 +75,46 @@ Do not use a divider to:
 
 ### Anatomy
 
+![Link anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Link%20anatomy.PNG)
+
 ### Usage
+
+There are 5 types of links. 
+
+![Link usage](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Link%20Usage.PNG)
+
+**When to use:**
+
+Use **Regular links** for the following types of links: 
+* Inline links (within text) 
+* Download links 
+* Subway navigation 
+* Contributors 
+* "Most requested" content
+* More information for 
+* All content under "what we are doing" sections
+* Expand collapse accordions 
+* "On this page" table of contents 
+* Download links 
+ 
+Use **Regular links emphasis** for the following types of links: 
+* Inline links (within text) 
+* Institutional byline 
+* What we are doing headings 
+* As needed for any options that fall under the "regular link"
+ 
+Use **Title links** for the following types of links:
+* Services & info titles 
+* Featured links
+* "Context-specific features" +" latest news" titles 
+ 
+Use **Small links** for the following types of links:
+* Breadcrumbs 
+* Language toggle 
+ 
+Use **Footer links** for the following types of links 
+* Links nested in the footer
+
 
 ***
 # Buttons - _Draft_
