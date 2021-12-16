@@ -117,7 +117,7 @@ The current (IMG) implementation for canada.ca was imported into the DECD Extend
 
 **Shape**
 * Do not mix shapes on a page. 
-* For images with a rounded corners use a radius of 4px. 
+* For images with rounded corners use a radius of 4px. 
 
 **Size**
 
@@ -136,7 +136,7 @@ Choose an image loading technique based on the goal and location of the image.
 
 **Source**
  
-Image content can be stored locally or linked. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) and [Illustrations ](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#illustrations---current) for libraries and best practices. 
+Image content can be stored locally or linked directly. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) and [Illustrations ](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#illustrations---current) for libraries and best practices. 
 
 **Responsive** 
 
