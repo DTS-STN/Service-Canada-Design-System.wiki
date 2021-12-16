@@ -152,7 +152,7 @@ Check out the [Icons style section](https://github.com/DTS-STN/DECD-Design-Syste
 
 ### 4A- Augmented
 
-The current (IMG) implementation for canada.ca was imported into the DECD Extended Figma library and additional shapes and guidance were added. 
+We imported the current (IMG) implementation from canada.ca into the DECD Extended Figma library and augment by adding additional shapes and guidance. 
 
 ### Anatomy
 
