@@ -110,8 +110,8 @@ The current (IMG) implementation for canada.ca was imported into the DECD Extend
 
 ### Anatomy
 
-![Image anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG%20-%20anatomy.PNG)
-
+![Image anatomy squared](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20squared%20anatomy.PNG)
+![Image anatomy rounded](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20rounded%20anatomy.PNG)
 
 ### Usage
 
