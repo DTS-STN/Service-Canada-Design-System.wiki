@@ -73,6 +73,8 @@ Do not use a divider to:
 
 ### 4A 
 
+We imported the links from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76) into the [DECD Extended Figma library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then altered by . 
+
 ### Anatomy
 
 ![Link anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Link%20anatomy.PNG)
@@ -115,6 +117,11 @@ Use **Small links** for the following types of links:
 Use **Footer links** for the following types of links 
 * Links nested in the footer
 
+**How to use:**
+
+Colour
+Regular links, regular links emphasis, title links and small links should be **blue 70b.**
+Footer links located in the blue footer should be **white.** If the footer link is on white background use **blue 70b.**
 
 ***
 # Buttons - _Draft_
