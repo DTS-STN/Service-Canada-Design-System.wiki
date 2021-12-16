@@ -148,7 +148,13 @@ Image content can be stored locally or linked. See [Images](https://github.com/D
 
 **Responsive** 
 
-Ensure all image components include the responsive tag.  
+For responsive design there are two versions of each image: a desktop version and mobile version. 
+
+For the mobile version, designers have two options: use the same image or create a cropped image for the smaller screen size.  
+
+Option 1: If a designer chooses to use the same image for desktop and mobile the image will shrink as the screen size decreases. Depending on the content of the image it may be difficult to decipher the contents of the image when at a smaller size. 
+
+Option 2: A designer can supply a different image file for the mobile version that is cropped appropriately for the smaller screen. This will ensure that contents and details of the image are easily viewable on a smaller screen.  
 
 **Alt text**
 
