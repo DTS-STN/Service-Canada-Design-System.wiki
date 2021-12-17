@@ -69,11 +69,11 @@ Do not use a divider to:
 
 
 ***
-# Text Link - _Draft_
+# Links - _Draft_
 
 ### 4A 
 
-We imported the links from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76) into the [DECD Extended Figma library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then augment the links by regrouping them into 5 types and augmented them by adjusting weight and size. 
+We assessed all link types used across Canada.ca and augmented them by grouping them into 5 link types which can be found in the [DECD Extended Figma library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1). We altered some line heights and font styles to create better consistency. 
 
 ### Anatomy
 
