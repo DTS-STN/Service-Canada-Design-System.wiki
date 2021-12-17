@@ -80,7 +80,7 @@ We assessed all link types used across Canada.ca and augmented them by grouping 
 ![Link anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Link%20anatomy.PNG)
 
 ### Usage
-``
+
 There are 5 types of links. 
 
 ![Link usage](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Link%20Usage.PNG)
