@@ -152,16 +152,16 @@ Check out the [Icons style section](https://github.com/DTS-STN/DECD-Design-Syste
 
 ## 4A- Augmented
 
-We **augmented** the documentation on images from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/images.html) in the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=622%3A334) by adding additional guidance on using images within the grid system and designing images for responsiveness. 
+We **augmented** the documentation about images from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/images.html) in the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=622%3A334) by adding additional guidance on using images within the grid system and designing images for responsiveness. 
 
-### Anatomy
+## Anatomy
 
 ![Image anatomy squared](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20squared%20anatomy.PNG)
 ![Image anatomy rounded](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20rounded%20anatomy.PNG)
 
-### Usage
+## Usage
 
-**Shape**
+### Shape
 * Do not mix shapes on a page. 
 * For images with rounded corners use a radius of 4px. 
 
