@@ -171,7 +171,7 @@ Use the grids below to help size images for desktop and mobile. **Image height i
 
 ### Responsive 
 
-When selecting images, make sure to design for mobile devices as well by checking how the image looks when resized to fit the mobile grids. If at a mobile size the image is difficult to see, consider creating an alternative version of the image for mobile use. This includes a combination of enlarging and re-cropping the image to ensure that the focal point is easily visible. Refer to [Nielson Norman's article] (https://www.nngroup.com/articles/big-pictures-small-screens/) to learn more.
+When selecting images, make sure to design responsively by checking how the image looks when resized to fit the mobile grids. If the image is difficult to see after resizing it, **consider creating an alternative version of the image for mobile use. This includes a combination of enlarging and re-cropping the image to ensure that the focal point is easily visible.** Refer to [Nielson Norman's article](https://www.nngroup.com/articles/big-pictures-small-screens/) to learn more.
 
 For the mobile version, designers have two options: use the same image or create a cropped image for the smaller screen size.  
 
