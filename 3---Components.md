@@ -171,13 +171,13 @@ Use the grids below to help size images for desktop and mobile. **Image height i
 
 ### Responsive 
 
-When selecting images, make sure to design responsively by checking how the image looks when resized to fit the mobile grids. If the image is difficult to see after resizing it, **consider creating an alternative version of the image for mobile use. This includes a combination of enlarging and re-cropping the image to ensure that the focal point is easily visible.** Refer to [Nielson Norman's article](https://www.nngroup.com/articles/big-pictures-small-screens/) to learn more.
+When selecting images, make sure to design responsively by checking how the image looks when resized to fit both desktop and mobile grids. 
+For the mobile version, designers have two options: use the same image or create an alternative, cropped image for the smaller screen size.  
 
-For the mobile version, designers have two options: use the same image or create a cropped image for the smaller screen size.  
+Option 1: Use the same image for desktop and mobile. The image will shrink as the screen size decreases. Depending on the content of the image it may be difficult to decipher the contents of the image when at a smaller size. If the image is difficult to see after resizing it, use option 2. 
 
-Option 1: If a designer chooses to use the same image for desktop and mobile the image will shrink as the screen size decreases. Depending on the content of the image it may be difficult to decipher the contents of the image when at a smaller size. 
+Option 2: Create an alternative version of the image for mobile use that is cropped appropriately for the smaller screen. This includes a combination of enlarging and re-cropping the image to ensure that the focal point is easily viable on small screens. ** Refer to [Nielson Norman's article](https://www.nngroup.com/articles/big-pictures-small-screens/) to learn more. 
 
-Option 2: A designer can supply a different image file for the mobile version that is cropped appropriately for the smaller screen. This will ensure that contents and details of the image are easily viewable on a smaller screen.  
 
 Original desktop image: 
 
