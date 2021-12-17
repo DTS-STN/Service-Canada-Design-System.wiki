@@ -90,32 +90,32 @@ There are 5 types of links.
 Use **Regular links** for the following types of links: 
 * Inline links (within text) 
 * Download links 
-* Subway navigation 
-* Contributors 
-* "Most requested" content
-* More information for 
-* All content under "what we are doing" sections
-* Expand collapse accordions 
-* "On this page" table of contents 
-* Download links 
+* Subway navigation links
+* 'Contributors' links
+* 'Most requested' links
+* 'More information for' links 
+* 'What we are doing' links
+* 'Expand and collapse accordion' links 
+* 'On this page' table of contents links 
  
 Use **Regular links emphasis** for the following types of links: 
 * Inline links (within text) 
-* Institutional byline 
-* What we are doing headings 
-* As needed for any options that fall under the "regular link"
+* Institutional byline links
+* 'All related...' links under lists of 'What we are doing' sections 
+* As needed for any options that fall under 'Regular link'
  
 Use **Title links** for the following types of links:
-* Services & info titles 
-* Featured links
-* "Context-specific features" +" latest news" titles 
+* 'Services & information' title links 
+* 'Featured link' title links  
+* 'Context-specific features' title links
+* 'Latest news' title links 
  
 Use **Small links** for the following types of links:
 * Breadcrumbs 
 * Language toggle 
  
 Use **Footer links** for the following types of links 
-* Links nested in the footer
+* Links in the footer
 
 **How to use:**
 
