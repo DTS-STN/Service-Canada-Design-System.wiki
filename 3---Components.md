@@ -165,14 +165,14 @@ We **augmented** the documentation about images from the [Canada.ca design syste
 * Do not mix shapes on a page. 
 * For images with rounded corners use a radius of 4px. 
 
-**Size**
+### Size
 
 Use the grids below to help size images for desktop and mobile. 
 
 ![Desktop sizing grid](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG%20Sizing%20Desktop%20Grid.PNG)
 ![IMG mobile sizing grid](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG-%20mobile%20grid.PNG)
 
-**Loading**
+### Loading
 
 Choose an image loading technique based on the goal and location of the image. 
 
@@ -180,11 +180,11 @@ Choose an image loading technique based on the goal and location of the image.
 * Load progressive images: best for images when content relies on the related image. 
 * Preload images: only if lazy loading and progressive loading is not an option. 
 
-**Source**
+### Source
  
 Image content can be stored locally or linked directly. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) and [Illustrations ](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#illustrations---current) for libraries and best practices. 
 
-**Responsive** 
+### Responsive 
 
 For responsive design there are two versions of each image: a desktop version and mobile version. 
 
@@ -202,7 +202,7 @@ Cropped version of the original image for smaller screens:
 
 ![Mobile cropped image example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20example-%20mobile.png)
 
-**Alt text**
+### Alt text
 
 Always include alt text for inclusivity and accessibility purposes. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) for best practices around writing alt text.  
 
