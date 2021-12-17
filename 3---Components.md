@@ -152,7 +152,7 @@ Check out the [Icons style section](https://github.com/DTS-STN/DECD-Design-Syste
 
 ## 4A- Augmented
 
-We **augmented** the documentation about images from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/images.html) in the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=622%3A334) by adding additional guidance on using images within the grid system and designing images for responsiveness. 
+We **augmented** the documentation about images from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/images.html) in the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=622%3A334) with additional guidance on using images within the grid system and designing images for responsiveness. 
 
 ## Anatomy
 
