@@ -176,7 +176,7 @@ For the mobile version, designers have two options: use the same image or create
 
 **Option 1: Use the same image for desktop and mobile.** The image will shrink as the screen size decreases. Depending on the content of the image, it may be difficult to decipher the details of the image when at a smaller size. If the image is difficult to see after resizing it, use option 2. 
 
-**Option 2: Create an alternative version of the image for mobile use that is cropped appropriately** for smaller screens. This includes a combination of enlarging and re-cropping the image to ensure that the focal point is easily viewable on small screens. ** Refer to [Nielson Norman's article](https://www.nngroup.com/articles/big-pictures-small-screens/) to learn more. 
+**Option 2: Create an alternative version of the image for mobile use that is cropped appropriately** for smaller screens. This includes a combination of enlarging and re-cropping the image to ensure that the focal point is easily viewable on small screens. Refer to [Nielson Norman's article](https://www.nngroup.com/articles/big-pictures-small-screens/) to learn more. 
 
 
 Original desktop image: 
