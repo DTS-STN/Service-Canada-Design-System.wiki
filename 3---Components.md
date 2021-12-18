@@ -137,7 +137,7 @@ We imported the buttons from the GC Design Core Library and **altered** them by 
 Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/buttons.html) for guidance on when to use supertask, primary, secondary, danger and link buttons. 
 
 
-**Buttons with icons**
+### Buttons with icons
 
 Check out the [Icons style section](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#icons---draft) for guidance about when and how to use icons.   
 
