@@ -174,9 +174,9 @@ Use the grids below to help size images for desktop and mobile. **Image height i
 When selecting images, make sure to design responsively by checking how the image looks when resized to fit both desktop and mobile grids. 
 For the mobile version, designers have two options: use the same image or create an alternative, cropped image for the smaller screen size.  
 
-**Option 1: Use the same image for desktop and mobile.** The image will shrink as the screen size decreases. Depending on the content of the image it may be difficult to decipher the contents of the image when at a smaller size. If the image is difficult to see after resizing it, use option 2. 
+**Option 1: Use the same image for desktop and mobile.** The image will shrink as the screen size decreases. Depending on the content of the image, it may be difficult to decipher the details of the image when at a smaller size. If the image is difficult to see after resizing it, use option 2. 
 
-**Option 2: Create an alternative version of the image for mobile use that is cropped appropriately** for the smaller screen. This includes a combination of enlarging and re-cropping the image to ensure that the focal point is easily viewable on small screens. ** Refer to [Nielson Norman's article](https://www.nngroup.com/articles/big-pictures-small-screens/) to learn more. 
+**Option 2: Create an alternative version of the image for mobile use that is cropped appropriately** for smaller screens. This includes a combination of enlarging and re-cropping the image to ensure that the focal point is easily viewable on small screens. ** Refer to [Nielson Norman's article](https://www.nngroup.com/articles/big-pictures-small-screens/) to learn more. 
 
 
 Original desktop image: 
@@ -187,7 +187,7 @@ Cropped version of the original image for smaller screens:
 
 ![Mobile cropped image example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20example-%20mobile.png)
 
-### Loading
+### Loading images on the web
 
 Choose an image loading technique based on the goal and location of the image. 
 
@@ -195,9 +195,9 @@ Choose an image loading technique based on the goal and location of the image.
 * Load progressive images: best for images when content relies on the related image. 
 * Preload images: only if lazy loading and progressive loading is not an option. 
 
-### Source
+### Image source (location)
  
-Image content can be stored locally or linked directly. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) and [Illustrations ](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#illustrations---current) for libraries and best practices. 
+Images can be stored locally or linked directly. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) and [Illustrations ](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#illustrations---current) for libraries and best practices. 
 
 
 ### Alt text
