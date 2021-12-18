@@ -115,7 +115,7 @@ When designing for desktop and tablet use the type sizing and line height be
 
 > ![Display and headings](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Desktop%20display%20and%20headings.PNG)
 
-![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body%20Updated.PNG)
+> ![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body%20Updated.PNG)
 
 ### Small devices
 
