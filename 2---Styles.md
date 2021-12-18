@@ -39,17 +39,17 @@ The benefits of this approach, include:
 ***
 # Colour - _Preview_
 
-### 4A - Alter & Augment
+## 4A - Alter & Augment
 We imported the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) colours into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **altered** them by replacing the "functional names" with generic colour names. We also **augmented** the existing colours by including new shades. The full list of colours were grouped under multi- vs specific-use scenarios, which provides flexibility to future product designers.
 
 [Research Doc - Colour](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A013_Colour.docx?d=w5db1060b30e0481ca05d5fe771507e08&csf=1&web=1&e=IK5e4X)
 
-### Usage
+## Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/colours.html) guidance on using colours. 
 There are two colour palettes in the Extended Figma: a multi-use colour palette and specific-use only colour palette. **Multi-use colours can be used for components or styles that have flexible colour guidelines (e.g., a background colour). Specific-use only colours can only be used in the component highlighted in the colour mapping below (e.g., red 50 can only be used for a danger button in its default state).** 
 
 
-### Details
+## Details
 The full colours list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
 
 Below is a mapping of the new generic colour names that are used in the Extended Figma to the functional names in the GC Design Library Core Figma. **For specific-use only colours the Design system core name (third label for each colour) in the mapping is the use case for each colour.**
@@ -61,14 +61,14 @@ Below is a mapping of the new generic colour names that are used in the Extended
 ***
 # Grids / Responsive Breakpoints - _Preview_
 
-### 4A - Augment
+## 4A - Augment
 We **augmented** the Canada.ca design system [existing layout guidance](https://design.canada.ca/styles/layouts.html) with grids for tablets and phones, as well as additional details around column sizes. All grid layouts use Bootstrap 3 grids (same as the GCDS).
 
-### Usage
+## Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/layouts.html) for guidance on layouts. 
 The full grid layouts (including the additional tablet and phone layouts) can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480).
 
-### Details
+## Details
 
 * Gutter: 15px on each side of a column (so 30px between columns).
 * Column: Guides what the content aligns to.
@@ -94,12 +94,12 @@ When designing for phone, use a **Figma artboard size width of 320px**, with a *
 ***
 # Typography - _Preview_
 
-### 4A - Augment & Add
+## 4A - Augment & Add
 We imported headings and body text details from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **augmented** the styles with missing line heights, and **added** a new "display" typeface.
 
 [Research Doc - Type](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A014_Type.docx?d=wca18bdfa299640a78f12b547247a5215&csf=1&web=1&e=V97U6r)
 
-### Usage
+## Usage
 Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
 
 **It is important that Headings follow the heading hierarchy, in order from H1 (most important) to H6 (least important). Skipping a heading level should be avoided, and there can only be one "Heading 1" per page.** For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structure/headings/)
@@ -125,14 +125,14 @@ When designing for small devices use the type sizing and line height below. 
 
 ![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body%20Updated.PNG)
 
-### Details
+## Details
 
 The full typography list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1)
 
 ***
 # Images - _Current_
 
-### 4A - Augment
+## 4A - Augment
 We **augmented** the existing guidance with details on where to find images, and how to better select for diversity, inclusion, and accessibility. 
 
 [Research Doc - Images](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A027_Images.docx?d=w6219cdee75eb4c9c9a8bc5b0f6e15a06&csf=1&web=1&e=LZh9q0)
@@ -236,12 +236,12 @@ Guidance on selecting images for Diversity, Inclusion, and Accessibility can be 
 ***
 # Icons - _Draft_
 
-### 4A - Augment
+## 4A - Augment
 We **augmented** the Canada.ca Design System with best practices for icons and imported icons from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1). We also **augmented** these icons by including a set of general use icons that are ready to be used in buttons, forms, etc.
 
 [Research Doc - Icons](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A028_Icons.docx?d=w0aad02e417d44409b0ba0fa5a1e41918&csf=1&web=1&e=PZakRh)
 
-### Usage
+## Usage
 Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and refer to the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=111%3A10) for more information on icons.
 
 When **formatting** an icon: 
@@ -254,7 +254,7 @@ When **sizing** an icon:
 * **Alert Icons** - Scales icon frames to 26px X 26px for alert icons.
 * **Social Media** - Scale Social Media icon frames to 32px X 32px for "share this page" buttons and scale Social Media icon frames to 44px X 44px for social media feeds. 
 
-### Details
+## Details
 For inclusivity purposes:
 * ensure icons are always accompanied by a visible text label.
 * avoid using icons with conflicting meanings.
@@ -262,12 +262,12 @@ For inclusivity purposes:
 ***
 # Illustrations - _Current_
 
-### 4A - Augment
+## 4A - Augment
 We **augmented** the Canada.ca Design System and Style Guide with best practices for illustrations, and a list of libraries to find stock illustrations.
 
 [Research Doc - Illustrations](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A026_Illustrations.docx?d=weaa3e837a6294701a4c33908443bd838&csf=1&web=1&e=80suT2)
 
-### Libraries
+## Libraries
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock illustrations. Please contact Sidra Mahmood to access the premium content.  
 
 > Additionally, the following libraries provide more inclusive illustration sets with free, creative commons licenses:
