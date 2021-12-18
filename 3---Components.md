@@ -169,14 +169,14 @@ Use the grids below to help size images for desktop and mobile. **Image height i
 ![Desktop sizing grid](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG%20Sizing%20Desktop%20Grid.PNG)
 ![IMG mobile sizing grid](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG-%20mobile%20grid.PNG)
 
-### Responsive 
+### Creating responsive images
 
 When selecting images, make sure to design responsively by checking how the image looks when resized to fit both desktop and mobile grids. 
 For the mobile version, designers have two options: use the same image or create an alternative, cropped image for the smaller screen size.  
 
-Option 1: Use the same image for desktop and mobile. The image will shrink as the screen size decreases. Depending on the content of the image it may be difficult to decipher the contents of the image when at a smaller size. If the image is difficult to see after resizing it, use option 2. 
+**Option 1: Use the same image for desktop and mobile.** The image will shrink as the screen size decreases. Depending on the content of the image it may be difficult to decipher the contents of the image when at a smaller size. If the image is difficult to see after resizing it, use option 2. 
 
-Option 2: Create an alternative version of the image for mobile use that is cropped appropriately for the smaller screen. This includes a combination of enlarging and re-cropping the image to ensure that the focal point is easily viable on small screens. ** Refer to [Nielson Norman's article](https://www.nngroup.com/articles/big-pictures-small-screens/) to learn more. 
+**Option 2: Create an alternative version of the image for mobile use that is cropped appropriately** for the smaller screen. This includes a combination of enlarging and re-cropping the image to ensure that the focal point is easily viewable on small screens. ** Refer to [Nielson Norman's article](https://www.nngroup.com/articles/big-pictures-small-screens/) to learn more. 
 
 
 Original desktop image: 
