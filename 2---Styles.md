@@ -108,22 +108,22 @@ Start by checking out the general pattern and style guidance on "how and when to
 
 There are two type sets: one for desktop and tablet and one for small devices. 
 
-**Desktop and tablet**
+### Desktop and tablet
 
 When designing for desktop and tablet use the type sizing and line height below.  
 
 
-![Display and headings](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Desktop%20display%20and%20headings.PNG)
+> ![Display and headings](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Desktop%20display%20and%20headings.PNG)
 
 ![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body%20Updated.PNG)
 
-**Small devices**
+### Small devices
 
 When designing for small devices use the type sizing and line height below. 
 
-![mobile display face and headings](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Mobile%20display%20and%20headings.PNG)
+> ![mobile display face and headings](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Mobile%20display%20and%20headings.PNG)
 
-![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body%20Updated.PNG)
+> ![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body%20Updated.PNG)
 
 ## Details
 
