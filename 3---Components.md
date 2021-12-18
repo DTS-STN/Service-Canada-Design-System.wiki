@@ -13,14 +13,14 @@ Provide links to references, research, and libraries where possible
 ***
 # Heading 1 - _Preview_
 
-### 4A - Augment
+## 4A - Augment
 We imported the Heading 1 component from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76) into the [DECD Extended Figma library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then augmented it with a mobile version. 
 
-### Anatomy
+## Anatomy
 
 ![H1 Anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Heading%201%20Anatomy.PNG)
 
-### Usage 
+## Usage 
 Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
 
 **Note that Heading 1 always contains the red ruler underline. An institutional byline can be added below the red ruler underline if needed, and is a variation of this component in our library.** 
@@ -31,19 +31,19 @@ It is important that Headings follow the heading hierarchy, in order from H1 (m
 ***
 # Section (DIV) - _Draft_
 
-### 4A 
+## 4A 
 
-### Anatomy
+## Anatomy
 
-### Usage
+## Usage
 
 ***
 # Dividers - _Draft_
 
-### 4A - Add
+## 4A - Add
 We added line dividers, as they did not exist in the Canada.ca Design system or the GC Design Library. This component can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=380%3A269). 
 
-### Anatomy 
+## Anatomy 
 * Dividers come in three visibility variations depending on your design needs: regular, prominent, and muted
 * There are also two direction variations: horizontal and vertical 
 
@@ -51,7 +51,7 @@ We added line dividers, as they did not exist in the Canada.ca Design system or 
 
 ![Vertical divider states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Vertical%20dividers.PNG)
 
-### Usage
+## Usage
 Dividers are used to divide content when using whitespace isn't enough. 
 
 Dividers can be used to separate content in a: 
@@ -71,15 +71,15 @@ Do not use a divider to:
 ***
 # Links - _Draft_
 
-### 4A 
+## 4A 
 
 We assessed all link types used across Canada.ca and augmented them by grouping them into 5 link types which can be found in the [DECD Extended Figma library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1). We altered some line heights and font styles to create better consistency. 
 
-### Anatomy
+## Anatomy
 
 ![Link anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Link%20anatomy.PNG)
 
-### Usage
+## Usage
 
 There are 5 types of links. 
 
@@ -126,13 +126,13 @@ Footer links located in the blue footer should be **white.** If the footer link 
 ***
 # Buttons - _Draft_
 
-### 4A - Alter & Augment
+## 4A - Alter & Augment
 We imported the buttons from the GC Design Core Library and **altered** them by removing borders and shadows and increasing the font size of all button types (except for the Superbutton) to match the standard 20px body font size. We also **altered** the focus states of all buttons to make them more visible. Lastly, we **augmented** the buttons by adding a variation for each button style with an icon. The updated buttons can be found in the [DECD Extended Figma.](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=431%3A379)
 
-### Anatomy
+## Anatomy
 ![Button anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Anatomy%20Updated.PNG)
 
-### Usage
+## Usage
 
 Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/buttons.html) for guidance on when to use supertask, primary, secondary, danger and link buttons. 
 
