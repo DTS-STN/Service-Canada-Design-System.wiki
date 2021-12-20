@@ -46,13 +46,13 @@ We imported the [Core GC Design Library](https://www.figma.com/file/TodbPq5LF1G6
 
 ## Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/colours.html) guidance on using colours. 
-There are two colour palettes in the Extended Figma: a multi-use colour palette and specific-use only colour palette. **Multi-use colours can be used for components or styles that have flexible colour guidelines (e.g., a background colour). Specific-use only colours can only be used in the component highlighted in the colour mapping below (e.g., red 50 can only be used for a danger button in its default state).** 
+There are two colour palettes in the Extended GC Design Library - DECD: a multi-use colour palette and specific-use only colour palette. **Multi-use colours can be used for components or styles that have flexible colour guidelines (e.g., a background colour). Specific-use only colours can only be used in the component highlighted in the colour mapping below (e.g., red 50 can only be used for a danger button in its default state).** 
 
 
 ## Details
 The full colours list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=284%3A41)
 
-Below is a mapping of the new generic colour names that are used in the Extended Figma to the functional names in the GC Design Library Core Figma. **For specific-use only colours the Design system core name (third label for each colour) in the mapping is the use case for each colour.**
+Below is a mapping of the new generic colour names that are used in the Extended GC Design Library - DECD to the functional names in the Core GC Design Library. **For specific-use only colours the Design system core name (third label for each colour) in the mapping is the use case for each colour.**
 
 > ![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20Anatomy-%20Updated.PNG)
 > ![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping-%20cropped.png)
@@ -66,7 +66,7 @@ We **augmented** the Canada.ca design system [existing layout guidance](https://
 
 ## Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/layouts.html) for guidance on layouts. 
-The full grid layouts (including the additional tablet and phone layouts) can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480).
+The full grid layouts (including the additional tablet and phone layouts) can be found in the [Extended GC Design Library - DECD.] (https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480).
 
 ## Details
 
@@ -244,7 +244,7 @@ We **augmented** the Canada.ca Design System with best practices for icons and i
 [Research Doc - Icons](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A028_Icons.docx?d=w0aad02e417d44409b0ba0fa5a1e41918&csf=1&web=1&e=PZakRh)
 
 ## Usage
-Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and refer to the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=111%3A10) for more information on icons.
+Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and refer to the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=111%3A10) for more information on icons.
 
 When **formatting** an icon: 
 * place the icon in line with its associated text label and center align icons. 
