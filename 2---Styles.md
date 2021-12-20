@@ -1,7 +1,7 @@
 # Documentation
 When documenting styles, the following sections should be included:
 
-1. **4A Assessment** - Provide an overview of what exists in the Canada.ca Design System and GC Figma Design Library, and what the DECD Design System proposes to accept, alter, augment, or add. Include a link to our research document in SharePoint, if applicable.
+1. **4A Assessment** - Provide an overview of what exists in the Canada.ca Design System and Core GC Design Library, and what the DECD Design System proposes to accept, alter, augment, or add. Include a link to our research document in SharePoint, if applicable.
 2. **Usage** - Provide instruction on "when to use", "how to use", and "what to avoid" (if exists on Canada.ca, make a reference and provide a link)
 3. **Details** - When altering, augmenting, or adding, provide a visual example via screenshot
 
@@ -40,7 +40,7 @@ The benefits of this approach, include:
 # Colour - _Preview_
 
 ## 4A - Alter & Augment
-We imported the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) colours into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **altered** them by replacing the "functional names" with generic colour names. We also **augmented** the existing colours by including new shades. The full list of colours were grouped under multi- vs specific-use scenarios, which provides flexibility to future product designers.
+We imported the [Core GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) colours into the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **altered** them by replacing the "functional names" with generic colour names. We also **augmented** the existing colours by including new shades. The full list of colours were grouped under multi- vs specific-use scenarios, which provides flexibility to future product designers.
 
 [Research Doc - Colour](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A013_Colour.docx?d=w5db1060b30e0481ca05d5fe771507e08&csf=1&web=1&e=IK5e4X)
 
@@ -95,7 +95,7 @@ When designing for phone, use a **Figma artboard size width of 320px**, with a *
 # Typography - _Preview_
 
 ## 4A - Augment & Add
-We imported headings and body text details from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) into the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **augmented** the styles with missing line heights, and **added** a new "display" typeface.
+We imported headings and body text details from the [Core GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) into the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **augmented** the styles with missing line heights, and **added** a new "display" typeface.
 
 [Research Doc - Type](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A014_Type.docx?d=wca18bdfa299640a78f12b547247a5215&csf=1&web=1&e=V97U6r)
 
@@ -239,7 +239,7 @@ Guidance on selecting images for Diversity, Inclusion, and Accessibility can be 
 # Icons - _Draft_
 
 ## 4A - Augment
-We **augmented** the Canada.ca Design System with best practices for icons and imported icons from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1). We also **augmented** these icons by including a set of general use icons that are ready to be used in buttons, forms, etc.
+We **augmented** the Canada.ca Design System with best practices for icons and imported icons from the [Core GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1). We also **augmented** these icons by including a set of general use icons that are ready to be used in buttons, forms, etc.
 
 [Research Doc - Icons](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A028_Icons.docx?d=w0aad02e417d44409b0ba0fa5a1e41918&csf=1&web=1&e=PZakRh)
 
