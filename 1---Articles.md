@@ -1,7 +1,7 @@
 # Documentation
 When documenting articles, the following sections should be included:
 
-1. **4A Assessment** - Provide an overview of what exists in the Canada.ca Design System and GC Figma Design Library, and what the DECD Design System proposes to accept, alter, augment, or add.
+1. **4A Assessment** - Provide an overview of what exists in the Canada.ca Design System and Core GC Design Library, and what the DECD Design System proposes to accept, alter, augment, or add.
 2. **Details** - When accepting, provide links to the resources and brief description of the contents. When altering, augmenting, or adding, provide a visual example via screenshot (if possible)
 
 ***
