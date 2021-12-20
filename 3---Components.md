@@ -157,8 +157,14 @@ We **augmented** the documentation about images from the [Canada.ca design syste
 ## Anatomy
 
 There are 2 image shapes: a rectangle, and a rounded rectangle with a border radius of 4px.
-![Image anatomy squared](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20squared%20anatomy.PNG)
-![Image anatomy rounded](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20rounded%20anatomy.PNG)
+
+Rectangle: 
+
+![Image anatomy squared](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20example-%20desktop.png)
+
+Rounded rectangle with a border radius of 4px:
+
+![Image anatomy rounded](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20example-%20rounded%20corner.png)
 
 ## Usage
 
