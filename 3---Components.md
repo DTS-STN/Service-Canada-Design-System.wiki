@@ -187,19 +187,6 @@ Cropped version of the original image for smaller screens:
 
 ![Mobile cropped image example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Image%20example-%20mobile.png)
 
-### Loading images on the web
-
-Choose an image loading technique based on the goal and location of the image. 
-
-* Lazy-load images: best for non-essential images. 
-* Load progressive images: best for images when content relies on the related image. 
-* Preload images: only if lazy loading and progressive loading is not an option. 
-
-### Image source (location)
- 
-Images can be stored locally or linked directly. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) and [Illustrations ](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#illustrations---current) for libraries and best practices. 
-
-
 ### Alt text
 
 Always include alt text for inclusivity and accessibility purposes. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) for best practices around writing alt text.  
