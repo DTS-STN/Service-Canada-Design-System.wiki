@@ -14,7 +14,7 @@ Provide links to references, research, and libraries where possible
 # Heading 1 - _Preview_
 
 ## 4A - Augment
-We imported the Heading 1 component from the [GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76) into the [DECD Extended Figma library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then augmented it with a mobile version. 
+We imported the Heading 1 component from the [Core GC Design Library ](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76) into the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then augmented it with a mobile version. 
 
 ## Anatomy
 
@@ -41,7 +41,7 @@ It is important that Headings follow the heading hierarchy, in order from H1 (m
 # Dividers - _Draft_
 
 ## 4A - Add
-We added line dividers, as they did not exist in the Canada.ca Design system or the GC Design Library. This component can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=380%3A269). 
+We added line dividers, as they did not exist in the Canada.ca Design system or the Core GC Design Library. This component can be found in the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=380%3A269). 
 
 ## Anatomy 
 * Dividers come in three visibility variations depending on your design needs: regular, prominent, and muted
@@ -73,7 +73,7 @@ Do not use a divider to:
 
 ## 4A 
 
-We assessed all link types used across Canada.ca and augmented them by grouping them into 5 link types which can be found in the [DECD Extended Figma library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1). We altered some line heights and font styles to create better consistency. 
+We assessed all link types used across Canada.ca and augmented them by grouping them into 5 link types which can be found in the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1). We altered some line heights and font styles to create better consistency. 
 
 ## Anatomy
 
@@ -124,10 +124,10 @@ Regular links, regular links emphasis, title links and small links should be **b
 Footer links located in the blue footer should be **white.** If the footer link is on white background use **blue 70b.**
 
 ***
-# Buttons - _Draft_
+# Buttons - Preview
 
 ## 4A - Alter & Augment
-We imported the buttons from the GC Design Core Library and **altered** them by removing borders and shadows and increasing the font size of all button types (except for the Superbutton) to match the standard 20px body font size. We also **altered** the focus states of all buttons to make them more visible. Lastly, we **augmented** the buttons by adding a variation for each button style with an icon. The updated buttons can be found in the [DECD Extended Figma.](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=431%3A379)
+We imported the buttons from the Core GC Design Library and **altered** them by removing borders and shadows and increasing the font size of all button types (except for the Superbutton) to match the standard 20px body font size. We also **altered** the focus states of all buttons to make them more visible. Lastly, we **augmented** the buttons by adding a variation for each button style with an icon. The updated buttons can be found in the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=431%3A379)
 
 ## Anatomy
 ![Button anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Button%20Anatomy%20Updated.PNG)
@@ -152,7 +152,7 @@ Check out the [Icons style section](https://github.com/DTS-STN/DECD-Design-Syste
 
 ## 4A- Augmented
 
-We **augmented** the documentation about images from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/images.html) in the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=622%3A334) with additional guidance on using images within the grid system and designing images for responsiveness. 
+We **augmented** the documentation about images from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/images.html) in the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=622%3A334) with additional guidance on using images within the grid system and designing images for responsiveness. 
 
 ## Anatomy
 
