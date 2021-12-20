@@ -262,8 +262,11 @@ For inclusivity purposes:
 * avoid using icons with conflicting meanings.
 
 **Samples**
+
 ![General Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/General%20icons.png)
+
 ![Alert Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Alert%20icons.png)
+
 ![Social Media Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Scocial%20media%20icons.png)
 
 
