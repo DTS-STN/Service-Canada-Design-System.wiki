@@ -256,18 +256,26 @@ When **sizing** an icon:
 * **Alert Icons** - Scales icon frames to 26px X 26px for alert icons.
 * **Social Media** - Scale Social Media icon frames to 32px X 32px for "share this page" buttons and scale Social Media icon frames to 44px X 44px for social media feeds. 
 
+General icons: 
+
+![General Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/General%20Icons-%20no%20title.png)
+
+Alert icons:
+
+![Alert Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Alert%20icons-%20no%20title.png)
+
+Social media icons: 
+
+![Social Media Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Social%20media%20icons-%20no%20title.png)
+
+
+
 ## Details
 For inclusivity purposes:
 * ensure icons are always accompanied by a visible text label.
 * avoid using icons with conflicting meanings.
 
-**Samples**
 
-![General Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/General%20icons.png)
-
-![Alert Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Alert%20icons.png)
-
-![Social Media Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Scocial%20media%20icons.png)
 
 
 ***
