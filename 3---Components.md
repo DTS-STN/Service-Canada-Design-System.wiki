@@ -11,7 +11,7 @@ Provide links to references, research, and libraries where possible
 
 
 ***
-# Heading 1 - _Preview_
+# Heading 1 - _Current_
 
 ## 4A - Augment
 We imported the Heading 1 component from the [Core GC Design Library ](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76) into the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then augmented it with a mobile version. 
@@ -38,7 +38,7 @@ It is important that Headings follow the heading hierarchy, in order from H1 (m
 ## Usage
 
 ***
-# Dividers - _Draft_
+# Dividers - _Current_
 
 ## 4A - Add
 We added line dividers, as they did not exist in the Canada.ca Design system or the Core GC Design Library. This component can be found in the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=380%3A269). 
@@ -69,7 +69,7 @@ Do not use a divider to:
 
 
 ***
-# Links - _Draft_
+# Links - _Current_
 
 ## 4A 
 
@@ -124,7 +124,7 @@ Regular links, regular links emphasis, title links and small links should be **b
 Footer links located in the blue footer should be **white.** If the footer link is on white background use **blue 70b.**
 
 ***
-# Buttons - Preview
+# Buttons - _Draft_
 
 ## 4A - Alter & Augment
 We imported the buttons from the Core GC Design Library and **altered** them by removing borders and shadows and increasing the font size of all button types (except for the Superbutton) to match the standard 20px body font size. We also **altered** the focus states of all buttons to make them more visible. Lastly, we **augmented** the buttons by adding a variation for each button style with an icon. The updated buttons can be found in the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=431%3A379)
@@ -147,7 +147,7 @@ Check out the [Icons style section](https://github.com/DTS-STN/DECD-Design-Syste
 ![Button types](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Buttons.png)
 
 
-# Images (IMG) - _Draft_
+# Images (IMG) - _Current_
 
 
 ## 4A- Augmented
