@@ -8,7 +8,7 @@ When documenting styles, the following sections should be included:
 Provide links to references, research, and libraries where possible
 
 ***
-# Brand - _Preview_
+# Brand - _Current_
 
 Based on feedback from stakeholders and subject matter experts, the DECD Design System will have minimal divergence from the existing Canada.ca Design System. 
 
@@ -37,7 +37,7 @@ The benefits of this approach, include:
 * Opportunity to contribute new components back to Canada.ca/GDS for the greater good 
 
 ***
-# Colour - _Preview_
+# Colour - _Current_
 
 ## 4A - Alter & Augment
 We imported the [Core GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) colours into the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **altered** them by replacing the "functional names" with generic colour names. We also **augmented** the existing colours by including new shades. The full list of colours were grouped under multi- vs specific-use scenarios, which provides flexibility to future product designers.
@@ -59,7 +59,7 @@ Below is a mapping of the new generic colour names that are used in the Extended
 
 
 ***
-# Grids / Responsive Breakpoints - _Preview_
+# Grids / Responsive Breakpoints - _Current_
 
 ## 4A - Augment
 We **augmented** the Canada.ca design system [existing layout guidance](https://design.canada.ca/styles/layouts.html) with grids for tablets and phones, as well as additional details around column sizes. All grid layouts use Bootstrap 3 grids (same as the GCDS).
