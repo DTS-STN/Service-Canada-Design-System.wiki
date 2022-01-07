@@ -87,7 +87,12 @@ A more comprehensive Content Management Toolkit is being developed, and is expec
 
 ### 4A - Pending
 
-While Canada.ca does not specify which devices are and are not supported, it does provide [guidance on how to design for web and mobile](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/federal-identity-program/technical-specifications/web-mobile-presence.html).
+While Canada.ca does not define specific devices to be supported, but has general guidance in terms mobile usage under their [Standard on Optimizing Websites and Applications for Mobile Devices](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=27088#appD)
+
+In Appendix B: Project requirements, it states that:
+>  Managers, functional specialists, and equivalents are responsible for ensuring the following for device-based mobile application projects... Support at a maximum the mobile operating systems that have at least 5 per cent of either the world or Canadian mobile market share
+
+Additionally, Canada.ca provides [guidance on how to design for web and mobile](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/federal-identity-program/technical-specifications/web-mobile-presence.html).
 
 In the Introduction, they state: 
 > This document is a companion to the [Standard on Web Usability](http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227) and to the [Standard on Optimizing Websites and Applications for Mobile Devices](http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=27088). It describes how to optimize websites and Web applications for mobile devices, as well as the layout and design specifications for websites, Web applications and device-based mobile applications. This ensures that Government of Canada websites, Web applications and device-based mobile applications are recognizable, easy to use and optimized for a wide variety of devices, such as smart phones (small device screens), tablets (medium device screens) and desktop computers (large device screens).
