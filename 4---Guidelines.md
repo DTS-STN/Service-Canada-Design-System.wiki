@@ -8,7 +8,7 @@ Provide links to references, research, and libraries where possible
 
 ***
 
-# Content Guide - Draft
+# Content Guide - _Current_
 
 ### 4A - Accept (unless additional language on Service Canada is required)
 
@@ -80,3 +80,38 @@ The official page includes the following:
 > * Linking to non-government content
 
 A more comprehensive Content Management Toolkit is being developed, and is expected to be shared in mid-January 2022. If you have questions, please contact Isabelle Waltzing.
+
+***
+
+# Device Support - _Draft_
+
+### 4A - Pending
+
+While Canada.ca does not specify which devices are and are not supported, it does provide [guidance on how to design for web and mobile](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/federal-identity-program/technical-specifications/web-mobile-presence.html).
+
+In the Introduction, they state: 
+> This document is a companion to the [Standard on Web Usability](http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=24227) and to the [Standard on Optimizing Websites and Applications for Mobile Devices](http://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=27088). It describes how to optimize websites and Web applications for mobile devices, as well as the layout and design specifications for websites, Web applications and device-based mobile applications. This ensures that Government of Canada websites, Web applications and device-based mobile applications are recognizable, easy to use and optimized for a wide variety of devices, such as smart phones (small device screens), tablets (medium device screens) and desktop computers (large device screens).
+
+Terms used in this document:
+* Device screen refers to the physical screen of a device used to view a page/screen.
+* Page/screen refers to the entire canvas upon which the elements of the site/application are laid out.
+* Viewport refers to the window through which the page/screen is viewed.
+
+How to use this document:
+If designing a website or a Web application, implement all of the following specifications:
+* Optimizing websites and Web applications for mobile devices.
+* Layout and design specifications for small device screens.
+* Layout and design specifications for medium device screens.
+* Layout and design specifications for large device screens.
+* Layout and design specifications for print.
+* Design specifications for archived content.
+
+If designing a device-based mobile application, implement all of the following specifications:
+* One or more of the following screen specifications:
+* Layout and design specifications for small device screens.
+* Layout and design specifications for medium device screens.
+* Design specifications for application icons for device-based mobile applications.
+* Design specifications for application launch screens for device-based mobile applications.
+* Design specifications for the launch sequence of device-based mobile applications.
+
+For more details, see the [Technical specifications for the Web and mobile presence](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/federal-identity-program/technical-specifications/web-mobile-presence.html)
