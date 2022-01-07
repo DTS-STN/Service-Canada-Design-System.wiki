@@ -92,6 +92,8 @@ While Canada.ca does not define specific devices to be supported, but has genera
 In Appendix B: Project requirements, it states that:
 >  Managers, functional specialists, and equivalents are responsible for ensuring the following for device-based mobile application projects... Support at a maximum the mobile operating systems that have at least 5 per cent of either the world or Canadian mobile market share
 
+INSERT REFERENCE TO MOBILE DEVICE MARKET SHARE NUMBERS
+
 Additionally, Canada.ca provides [guidance on how to design for web and mobile](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/federal-identity-program/technical-specifications/web-mobile-presence.html).
 
 In the Introduction, they state: 
