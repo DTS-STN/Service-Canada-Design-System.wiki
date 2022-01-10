@@ -90,9 +90,13 @@ A more comprehensive Content Management Toolkit is being developed, and is expec
 While Canada.ca does not define specific devices to be supported, but has general guidance in terms mobile usage under their [Standard on Optimizing Websites and Applications for Mobile Devices](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=27088#appD)
 
 In Appendix B: Project requirements, it states that:
->  Managers, functional specialists, and equivalents are responsible for ensuring the following for device-based mobile application projects... Support at a maximum the mobile operating systems that have at least 5 per cent of either the world or Canadian mobile market share
+>  Managers, functional specialists, and equivalents are responsible for ensuring the following for device-based mobile application projects: Support at a maximum the mobile operating systems that have at least 5 per cent of either the world or Canadian mobile market share
 
-INSERT REFERENCE TO MOBILE DEVICE MARKET SHARE NUMBERS
+A quick Google search reveals the following statistical ranges in **Canada** as of December 2021 (via gs.statcounter.com):
+* Device: Desktop (55-59%); Mobile (35-40%); Tablet (4.85-5.69%)
+* Resolution: 1920x1080 (20-23%); 1366x768 (18-21%); 1536x864 (9-10%); 1440x900 (6-7%); 1280x720 (5.1-5.8%)
+* Vendor: Apple (52-55%); Samsung (27-29%); Huawei (7-9%)
+* Browser: Chrome (63-65%); Safari (18-20%); 
 
 Additionally, Canada.ca provides [guidance on how to design for web and mobile](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/federal-identity-program/technical-specifications/web-mobile-presence.html).
 
