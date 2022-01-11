@@ -36,11 +36,11 @@ Supported browsers are the latest browser versions that are tested against Desig
 ## Non-supported Browser
 Design System does not support any version of IE, including IE 11.
 ***
-# Device Support - _Draft_
+# Device Support - _Preview_
 
-### 4A - Pending
+### 4A - Augment
 
-While Canada.ca does not define specific devices to be supported, but has general guidance in terms mobile usage under their [Standard on Optimizing Websites and Applications for Mobile Devices](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=27088#appD)
+While Canada.ca does not define specific devices to be supported, but has general guidance in terms mobile usage under their [Standard on Optimizing Websites and Applications for Mobile Devices](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=27088#appD). The following guidance is provided for DECD use.
 
 In Appendix B: Project requirements, it states that:
 >  Managers, functional specialists, and equivalents are responsible for ensuring the following for device-based mobile application projects: Support at a maximum the mobile operating systems that have at least 5 per cent of either the world or Canadian mobile market share
