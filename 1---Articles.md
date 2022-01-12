@@ -37,7 +37,7 @@ Supported browsers are the latest browser versions that are tested against Desig
 Design System does not support any version of IE, including IE 11. Tailwind CSS is design and tested for the latest stable versions of Chrome, Firefox, Safari and Edge. There is no support for Internet Explorer browsers including IE 11. More information regarding supported browsers regarding Tailwind can be found at https://tailwindcss.com/docs/browser-support.
 
 ***
-# Device Support - _Preview_
+# Device Support - _Current_
 
 ### 4A - Augment
 
