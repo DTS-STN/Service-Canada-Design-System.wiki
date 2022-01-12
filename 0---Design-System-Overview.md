@@ -81,7 +81,7 @@ Add any other context about the problem here.`
 
 
 
-# DECD DESIGN SYSTEM Discussions
+# DECD Design System Discussions
 
 1. Go to Discussions tab on Github Repo 
-2. Start New Discussion 
+2. Click Start New Discussion 
