@@ -19,4 +19,4 @@ For more information about these errors, please visit [this link about error cod
 
 
 ## Details
-The [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=1126%3A215)contains error page templates for each of these error types in French, English, Bilingual, and for desktop and mobile, and for the authenticated and non-authenticated spaces. The bilingual error pages are used when the website cannot determine the user's language preferences, and so the header and footer are removed from these pages. 
+The [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=1126%3A215) contains error page templates for each of these error types in French, English, Bilingual, for desktop and mobile, and for the authenticated and non-authenticated spaces. The bilingual error pages are used when the website cannot determine the user's language preferences, and so the header and footer are removed from these pages. 
