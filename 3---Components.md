@@ -52,7 +52,7 @@ We added line dividers, as they did not exist in the Canada.ca Design system or 
 ![Vertical divider states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Vertical%20dividers.PNG)
 
 ## Usage
-Dividers are used to divide content when using whitespace isn't enough. 
+Dividers are used to divide content when using whitespace isn't enough. Extend the length of dividers to meet your needs. 
 
 Dividers can be used to separate content in a: 
 * card
