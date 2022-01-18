@@ -106,7 +106,7 @@ Start by checking out the general pattern and style guidance on "how and when to
 
 **Note that Heading 1 always contains a red ruler underline. This is a component in our library and the documentation can be found [here.](https://github.com/DTS-STN/DECD-Design-System/wiki/3---Components#heading-1---preview)** 
 
-**Headings and body text should use the colour style Grey100, which is our darkest grey. **
+**Headings and body text should use the colour style Grey100, which is our darkest grey.**
 
 There are two type sets: one for desktop and tablet and one for small devices. 
 
