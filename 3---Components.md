@@ -203,19 +203,16 @@ Always include alt text for inclusivity and accessibility purposes. See [Images]
 
 # Alerts - _Current_
 
-## 4A - Alter
-We imported the 4 alert components from the [Core GC Design Library ](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76) into the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then altered them by adding 3px borders around them to help them stand out from the rest of the content on a page, as well as increasing the font style from HH5 to H3, to be consistent with Canada.ca. it with a mobile version. 
+## 4A - Alter and augment
+We imported the 4 alert components from the [Core GC Design Library ](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76) into the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then altered them by adding 3px borders around them to help them stand out from the rest of the content on a page, as well as increasing the font style from H5 to H3, to be consistent with Canada.ca. We also augmented the alerts by creating mobile versions of each. 
 
 ## Anatomy
 
-![H1 Anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Heading%201%20Anatomy.PNG)
+NEED TO ADD PIC
 
 ## Usage 
-Start by checking out the general pattern and style guidance on "how and when to use page titles and headings" from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
+Check out the [Contextual alerts pattern](https://design.canada.ca/common-design-patterns/contextual-alerts.html#wb-cont) from the Canada.ca Design System to determine when to use each alert style.
 
-**Note that Heading 1 always contains the red ruler underline. An institutional byline can be added below the red ruler underline if needed, and is a variation of this component in our library.** 
-
-It is important that Headings follow the heading hierarchy, in order from H1 (most important) to H6 (least important). Skipping a heading level should be avoided, and there can only be one "Heading 1" per page. For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structure/headings/) and see the [Typography section](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#typography---current) of this documentation.
 
 
 
