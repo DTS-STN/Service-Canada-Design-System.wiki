@@ -25,7 +25,7 @@ Start by checking out the general pattern and style guidance on "how and when to
 
 **Note that Heading 1 always contains the red ruler underline. An institutional byline can be added below the red ruler underline if needed, and is a variation of this component in our library.** 
 
-It is important that Headings follow the heading hierarchy, in order from H1 (most important) to H6 (least important). Skipping a heading level should be avoided, and there can only be one "Heading 1" per page. For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structure/headings/) and see the [Typography section] (https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#typography---current) of this documentation.
+It is important that Headings follow the heading hierarchy, in order from H1 (most important) to H6 (least important). Skipping a heading level should be avoided, and there can only be one "Heading 1" per page. For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structure/headings/) and see the [Typography section](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#typography---current) of this documentation.
 
 
 ***
