@@ -208,7 +208,7 @@ We imported the 4 alert components from the [Core GC Design Library ](https://ww
 
 ## Anatomy
 
-NEED TO ADD PIC
+![H1 Alerts](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/alerts1.PNG)
 
 ## Usage 
 Check out the [Contextual alerts pattern](https://design.canada.ca/common-design-patterns/contextual-alerts.html#wb-cont) from the Canada.ca Design System to determine when to use each alert style.
