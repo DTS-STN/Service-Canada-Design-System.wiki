@@ -204,7 +204,7 @@ Always include alt text for inclusivity and accessibility purposes. See [Images]
 # Alerts - _Current_
 
 ## 4A - Alter and augment
-We imported the 4 alert components from the [Core GC Design Library ](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76) into the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then altered them by adding 3px borders around them to help them stand out from the rest of the content on a page, as well as increasing the font style from H5 to H3, to be consistent with Canada.ca. We also augmented the alerts by creating mobile versions of each. 
+We imported the 4 alert components from the [Core GC Design Library ](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76) into the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then altered them by adding 3px borders around them to help them stand out from other content on a page. We also increased the Heading style from H5 to H3, to be consistent with Canada.ca and for better visual hierarchy. Lastly, we augmented the alerts by creating mobile versions for all 4 components. 
 
 ## Anatomy
 
