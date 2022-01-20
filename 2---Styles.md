@@ -357,10 +357,6 @@ Start by checking out the general [pattern for images](https://design.canada.ca/
 
 ### Best Practices
 Here are some best practices when selecting or creating illustrations:
-* Reusable Assets
-* Colours
-* Accessibility
-* Charts and Graphs
 
 **1. Reusable Assets**
 
