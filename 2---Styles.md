@@ -209,7 +209,7 @@ Guidance on selecting images for Diversity, Inclusion, and Accessibility can be 
 
 > <a href="https://www.freepik.com/photos/business">Business photo created by yanalya - www.freepik.com</a>
 
-**3. Text size, placement, and contrast **
+**3. Text size, placement, and contrast**
 
 > If you feel it is necessary to include text on top of images, ensure compliance with WCAG guidelines by adjusting the size, placement, and contrast. Simple tools can be used to test for visibility (e.g. http://www.brandwood.com/a11y/)   
 
