@@ -1,6 +1,6 @@
 Accordion
 
-Alerts 
+[Alerts](https://github.com/DTS-STN/DECD-Design-System/wiki/Alerts) 
 
 Authenticated Header
 
