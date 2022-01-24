@@ -2,11 +2,11 @@
 
 [Alerts](https://github.com/DTS-STN/DECD-Design-System/wiki/Alerts) 
 
-Authenticated Header
+[Authenticated Header](https://github.com/DTS-STN/DECD-Design-System/wiki/Authenticated-Header)
 
 Banner 
 
-Buttons  
+[Buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Buttons)  
 
 Callout 
 
