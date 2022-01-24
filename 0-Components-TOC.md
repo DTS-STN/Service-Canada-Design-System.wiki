@@ -4,11 +4,11 @@
 
 [Authenticated Header](https://github.com/DTS-STN/DECD-Design-System/wiki/Authenticated-Header)
 
-Banner 
+[Banner](https://github.com/DTS-STN/DECD-Design-System/wiki/Banner) 
 
 [Buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Buttons)  
 
-Callout 
+[Callout](https://github.com/DTS-STN/DECD-Design-System/wiki/Callout) 
 
-Caption 
+[Caption](https://github.com/DTS-STN/DECD-Design-System/wiki/Caption) 
 
