@@ -1,3 +1,35 @@
+# Articles 
+
+(Browser Support)
+
+(Device Support)
+
+(Governing Standards)
+
+What's New
+
+Providing Feedback
+
+Using the Design System
+
+About the Design System
+
+# Styles 
+
+[Brand](https://github.com/DTS-STN/DECD-Design-System/wiki/Brand)
+
+[Colour](https://github.com/DTS-STN/DECD-Design-System/wiki/Colour)
+
+[Grids/ Responsive Breakpoints](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints)
+
+[Icons](https://github.com/DTS-STN/DECD-Design-System/wiki/Icons)
+
+[Illustrations](https://github.com/DTS-STN/DECD-Design-System/wiki/Illustrations)
+
+[Images](https://github.com/DTS-STN/DECD-Design-System/wiki/Images)
+
+[Typography](https://github.com/DTS-STN/DECD-Design-System/wiki/Typography)
+
 # Components
 
 [Accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Accordion)
@@ -82,18 +114,3 @@
 
 [Upload File](https://github.com/DTS-STN/DECD-Design-System/wiki/Upload-File)
 
-# Styles 
-
-[Brand](https://github.com/DTS-STN/DECD-Design-System/wiki/Brand)
-
-[Colour](https://github.com/DTS-STN/DECD-Design-System/wiki/Colour)
-
-[Grids/ Responsive Breakpoints](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints)
-
-[Icons](https://github.com/DTS-STN/DECD-Design-System/wiki/Icons)
-
-[Illustrations](https://github.com/DTS-STN/DECD-Design-System/wiki/Illustrations)
-
-[Images](https://github.com/DTS-STN/DECD-Design-System/wiki/Images)
-
-[Typography](https://github.com/DTS-STN/DECD-Design-System/wiki/Typography)
