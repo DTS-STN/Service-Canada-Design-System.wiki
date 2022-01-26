@@ -117,7 +117,7 @@ When designing for desktop and tablet use the type sizing and line height be
 
 > ![Display and headings](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Desktop%20display%20and%20headings.PNG)
 
-> ![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body%20Updated.PNG)
+> ![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Body%20Updated.PNG)
 
 
 
@@ -125,9 +125,9 @@ When designing for desktop and tablet use the type sizing and line height be
 
 When designing for small devices use the type sizing and line height below. 
 
-> ![mobile display face and headings](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Mobile%20display%20and%20headings.PNG)
+> ![mobile display face and headings](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Mobile%20display%20and%20headings.PNG)
 
-> ![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Body%20Updated.PNG)
+> ![Body Text](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Body%20Updated.PNG)
 
 ## Details
 
@@ -256,15 +256,15 @@ When **formatting** an icon:
 When **sizing** an icon:
 * **General Use Icons** - Scale icon frames to be 20px X 20px to use for buttons, form fields, external or email links, and links to non-HTML files. 
 
-![General Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/General%20Icons-%20no%20title.png)
+![General Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/General%20Icons-%20no%20title.png)
 
 * **Alert Icons** - Scales icon frames to 26px X 26px for alert icons.
 
-![Alert Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Alert%20icons-%20no%20title.png)
+![Alert Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Alert%20icons-%20no%20title.png)
 
 * **Social Media** - Scale Social Media icon frames to 32px X 32px for "share this page" buttons and scale Social Media icon frames to 44px X 44px for social media feeds. 
 
-![Social Media Icons](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Social%20media%20icons-%20no%20title.png)
+![Social Media Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Social%20media%20icons-%20no%20title.png)
 
 ## Details
 For inclusivity purposes:
