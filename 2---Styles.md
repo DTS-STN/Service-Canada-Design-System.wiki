@@ -54,8 +54,8 @@ The full colours list can be found in the [DECD Design System Extended Figma Lib
 
 Below is a mapping of the new generic colour names that are used in the Extended GC Design Library - DECD to the functional names in the Core GC Design Library. **For specific-use only colours the Design system core name (third label for each colour) in the mapping is the use case for each colour.**
 
-> ![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colour%20Anatomy-%20Updated.PNG)
-> ![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Colours%20v3%20Mapping-%20cropped.png)
+> ![Colour mapping anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Colour%20Anatomy-%20Updated.PNG)
+> ![Colour mapping ](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Colours%20v3%20Mapping-%20cropped.png)
 
 
 ***
