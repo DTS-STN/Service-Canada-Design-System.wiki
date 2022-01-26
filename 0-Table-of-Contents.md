@@ -84,15 +84,16 @@
 
 # Styles 
 
-[Brand]
+[Brand](https://github.com/DTS-STN/DECD-Design-System/wiki/Brand)
 
-[Colour]
+[Colour](https://github.com/DTS-STN/DECD-Design-System/wiki/Colour)
 
-[Grids/ Responsive Breakpoints]
+[Grids/ Responsive Breakpoints](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints)
 
-[Icons]
+[Icons](https://github.com/DTS-STN/DECD-Design-System/wiki/Icons)
 
-[Illustrations]
+[Illustrations](https://github.com/DTS-STN/DECD-Design-System/wiki/Illustrations)
 
-[Typography]
-[Images]
+[Images](https://github.com/DTS-STN/DECD-Design-System/wiki/Images)
+
+[Typography](https://github.com/DTS-STN/DECD-Design-System/wiki/Typography)
