@@ -114,3 +114,9 @@
 
 [Upload File](https://github.com/DTS-STN/DECD-Design-System/wiki/Upload-File)
 
+# Templates
+
+[Generic screen Page](https://github.com/DTS-STN/DECD-Design-System/wiki/Generic-Screen-Page)
+
+[HTTP Error Pages](https://github.com/DTS-STN/DECD-Design-System/wiki/HTTP-Error-Pages)
+
