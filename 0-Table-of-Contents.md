@@ -1,18 +1,18 @@
 # Articles 
 
-(Browser Support)[https://github.com/DTS-STN/DECD-Design-System/wiki/Browser-Support]
+[Browser Support](https://github.com/DTS-STN/DECD-Design-System/wiki/Browser-Support)
 
-(Device Support)[https://github.com/DTS-STN/DECD-Design-System/wiki/Device-Support]
+[Device Support](https://github.com/DTS-STN/DECD-Design-System/wiki/Device-Support)
 
-(Governing Standards)[https://github.com/DTS-STN/DECD-Design-System/wiki/Governing-Standards]
+[Governing Standards](https://github.com/DTS-STN/DECD-Design-System/wiki/Governing-Standards)
 
-(What's New)[https://github.com/DTS-STN/DECD-Design-System/wiki/What's-New]
+[What's New](https://github.com/DTS-STN/DECD-Design-System/wiki/What's-New)
 
-(Providing Feedback)[https://github.com/DTS-STN/DECD-Design-System/wiki/Providing-feedback]
+[Providing Feedback](https://github.com/DTS-STN/DECD-Design-System/wiki/Providing-feedback)
 
-(Using the Design System)[https://github.com/DTS-STN/DECD-Design-System/wiki/Using-the-design-system]
+[Using the Design System](https://github.com/DTS-STN/DECD-Design-System/wiki/Using-the-design-system)
 
-(About the Design System)[https://github.com/DTS-STN/DECD-Design-System/wiki/About-the-design-system]
+[About the Design System](https://github.com/DTS-STN/DECD-Design-System/wiki/About-the-design-system)
 
 # Styles 
 
