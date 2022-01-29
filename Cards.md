@@ -1,6 +1,14 @@
 Cards present a short summary of a much larger and more complex topic within an interactive container. Clicking on a card takes you to a new page that provides the full details on the topic.
 
 ## Anatomy
+There are 2 types of cards for both desktop and mobile:
+1. Cards that contain a title link
+* The entire card is clickable
+* There is still the option of adding 1 or 2 action links that would be clickable as well and link to separate pages than that of the main card
+
+2. Cards that do not contain a title link
+* The entire card is NOT clickable; only the action link(s) are
+
 INSERT IMAGE
 
 ## Usage
