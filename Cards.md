@@ -35,7 +35,7 @@ INSERT IMAGE
 * For cards with no title link, use either the divider line or an image/illustration, not both
 
 ## Examples
-These examples use real information from existing Service Canada and DECD content and show variations of how cards can be used within our [grid system](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints). 
+These examples use real content from Service Canada and DECD to show variations of how cards can be used within our [grid system](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints). 
 ### Desktop – Cards with title link
 
 ### Desktop – Cards with no title link
