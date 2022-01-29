@@ -1,6 +1,6 @@
 Cards present a short summary of a much larger and more complex topic within an interactive container. Clicking on a card takes you to a new page that provides the full details on the topic.
 
-## Anatomy
+# Anatomy
 There are **2 types of cards** for both desktop and mobile:
 
 **1. Cards that contain a title link** 
@@ -14,22 +14,24 @@ There are **2 types of cards** for both desktop and mobile:
 
 INSERT IMAGE
 
-## Usage
-### When to use
+# Usage
+## When to use
 * To present a summary and link to additional details and information
 * When you have multiples of the same content – an individual card is typically a member of a collection of similar cards, not a single card in isolation.
 
-### When NOT to use
+## When NOT to use
 * When you need to emphasize the order of the content (tables organize and order content better)
 * When you have more than two action links
 * When you have inline links (i.e., links within description text)
 * For the sole purpose of styling a single block of content
 
-### How to use
+## How to use
 * Each card should only relate to one concept/idea
 * Card description should be short (2-3 sentences) as it is meant to be a summary of information
 
-**Customizing cards**
+### Customizing cards
 * The card content can be customized to your needs by removing sections that are not needed (e.g., if you don't need a label, remove the label layer in the component)
 * When adding a label with a long character count, ensure you have at least 24px of white space between the left side of the label and the left edge of the card by breaking the text into 2 lines.
 * For cards with no title link, use either the divider line or an image/illustration, not both
+
+## Examples
