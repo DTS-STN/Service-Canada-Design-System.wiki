@@ -27,3 +27,8 @@ INSERT IMAGE
 ### How to use
 * Each card should only relate to one concept/idea
 * Card description should be short (2-3 sentences) as it is meant to be a summary of information
+
+**Customizing cards
+* The card content can be customized to your needs by removing sections that are not needed (e.g., if you don't need a label, remove the label layer in the component)
+* For cards with no title link, use either the divider line or an image/illustration, not both
+* When adding a label with a long character count, ensure you have at least 24px of white space on the left side of the label. If your text is longer, hit enter to break it into 2 lines.
