@@ -6,6 +6,7 @@ INSERT IMAGE
 ## Usage
 ### When to use
 * To present a summary and link to additional details and information
+* When you have multiples of the same content – an individual card is typically a member of a collection of similar cards, not a single card in isolation.
 
 ### When NOT to use
 * When you need to emphasize the order of the content (tables organize and order content better)
@@ -13,3 +14,6 @@ INSERT IMAGE
 * When you have inline links (i.e., links within description text)
 * For the sole purpose of styling a single block of content
 
+### How to use
+* Each card should only relate to one concept/idea
+* Card description should be short (2-3 sentences) as it is meant to be a summary of information
