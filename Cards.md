@@ -10,6 +10,7 @@ There are **2 types of cards** for both desktop and mobile:
 
 **2. Cards that do not contain a title link**
 * The entire card is NOT clickable; only the action link(s) are
+* There is a divider included in this version to better separate the content – remove the divider if you are keeping the image section in the card, as both are not needed
 
 INSERT IMAGE
 
@@ -30,5 +31,5 @@ INSERT IMAGE
 
 **Customizing cards
 * The card content can be customized to your needs by removing sections that are not needed (e.g., if you don't need a label, remove the label layer in the component)
+* When adding a label with a long character count, ensure you have at least 24px of white space between the left side of the label and the left edge of the card. If your text is longer, hit enter to break it into 2 lines.
 * For cards with no title link, use either the divider line or an image/illustration, not both
-* When adding a label with a long character count, ensure you have at least 24px of white space on the left side of the label. If your text is longer, hit enter to break it into 2 lines.
