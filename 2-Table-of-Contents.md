@@ -6,6 +6,9 @@
 
 [Governing Standards](https://github.com/DTS-STN/DECD-Design-System/wiki/Governing-Standards)
 
+# Guidelines 
+
+[Content Guide](https://github.com/DTS-STN/DECD-Design-System/wiki/Content-Guide---Current) 
 
 # Styles 
 
