@@ -1,16 +1,5 @@
-# Documentation
-When documenting styles, the following sections should be included:
 
-1. **4A Assessment** - Provide an overview of what exists in the Canada.ca Design System and GC Figma Design Library, and what the DECD Design System proposes to accept, alter, augment, or add.
-2. **Details** -
-
-Provide links to references, research, and libraries where possible
-
-***
-
-# Content Guide - _Current_
-
-### 4A - Accept (unless additional language on Service Canada is required)
+# 4A - Accept (unless additional language on Service Canada is required)
 
 The existing [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html) contain comprehensive rules for creating web content that can be easily found, understood, and used. 
 
