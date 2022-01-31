@@ -1,11 +1,9 @@
-# Buttons - Current
-
 Buttons are clickable objects intended to encourage a person to take action.
 
-## Anatomy
+# Anatomy
 ![Button anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Button%20Anatomy%20Updated.PNG)
 
-## Usage
+# Usage
 
 Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/buttons.html) to learn when to use buttons and how to implement each type of button. 
 
@@ -15,10 +13,6 @@ Check out the [Canada.ca design system](https://design.canada.ca/common-design-p
 
 ## Related components
 Use text [links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links) to link to another page in the site. 
-
-## Accessibility
-All buttons must meet WCAG colour contrast level AA. 
-
 
 ## Samples 
 
