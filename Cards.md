@@ -46,4 +46,4 @@ These examples use real content from Service Canada and DECD to show variations 
 
 ### Mobile – Cards with regular link (no title link)
 
-How we created this component - 4A Assessment
+## How we created this component - 4A Assessment
