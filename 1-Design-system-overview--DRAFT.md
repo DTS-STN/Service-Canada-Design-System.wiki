@@ -28,7 +28,7 @@ How to use it: All component documentation follows a similar pattern that is des
 Content that supports the Design System. Examples include: About page, Using the DS, Support Devices, etc.
 
 ***
-Styles
+**Styles**
 [Back of Lego Box]
 Content that describes the look & feel of the design system; providing rules, resources and visual standards that support the development of the Design System and using the components. Examples include: Type, Colour, Grid, Responsive Breakpoints, Images, Icons, etc.
 
