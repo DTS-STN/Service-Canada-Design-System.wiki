@@ -5,7 +5,7 @@ Heading 1 is the page title.
 ![H1 Anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Heading%201%20Anatomy.PNG)
 
 # Usage 
-Start by checking out the general pattern and style guidance on how and when to use page titles and headings from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
+Start by checking out the general pattern and style guidance on when to use page titles and headings from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
 
 ## How to use
 * Heading 1 always contains the red ruler underline. 
