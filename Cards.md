@@ -8,6 +8,8 @@ There are **2 types of cards** for both desktop and mobile:
 * There is still the option of adding 1 or 2 action links that would be clickable as well and link to separate pages than that of the main card
 * The recommended card option, as the greater tap target increases accessibility
 
+INSERT IMAGE
+
 **2. Cards that do not contain a title link**
 * The entire card is NOT clickable; only the action link(s) are
 * There is a divider included in this version to better separate the content – remove the divider if you are keeping the image section in the card, as both are not needed
