@@ -19,8 +19,8 @@ Rounded rectangle with a border radius of 4px:
 
 Use the grids below to help size images for desktop and mobile. **Image height is a flexible decision** to be made by the designer, but **make sure the width of an image always fits within the grid columns** as shown below. When designing for mobile, images will always span the full width of the content area.
 
-![Desktop sizing grid](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG%20Sizing%20Desktop%20Grid.PNG)
-![IMG mobile sizing grid](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/IMG-%20mobile%20grid.PNG)
+![Desktop sizing grid](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/IMG%20Sizing%20Desktop%20Grid.PNG)
+![IMG mobile sizing grid](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/IMG-%20mobile%20grid.PNG)
 
 ### Creating responsive images
 
