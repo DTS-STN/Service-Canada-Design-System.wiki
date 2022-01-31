@@ -11,20 +11,14 @@ Dividers are used to divide content when using whitespace isn't enough.
 # Usage
 
 ## When to use
-Dividers are used to divide content when using whitespace isn't enough. 
-
-Dividers can be used to separate content in a: 
-* card
-* table 
-* content area
+* When you need to divide content and using whitespace isn't enough. 
 
 ## When not to use:
-
-Do not use a divider to: 
-* create a border around content or an object 
-* group content together
+* When you need to create a border around content or an object. 
+* When you want to group content together.
 
 ## How to use
+* Dividers can be used to separate content in a card, table and or content area.
 * Extend the length of dividers to meet your needs. 
 
 # Example
