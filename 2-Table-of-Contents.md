@@ -45,15 +45,6 @@
 
 [Links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links)
 
-[Menu](https://github.com/DTS-STN/DECD-Design-System/wiki/Menu)
-
-[Modal (Pop up)](https://github.com/DTS-STN/DECD-Design-System/wiki/Modal-(Pop-up))
-
-[Multi step navigation](https://github.com/DTS-STN/DECD-Design-System/wiki/Multi-step-navigation)
-
-[Non Authenticated Header](https://github.com/DTS-STN/DECD-Design-System/wiki/Non-Authenticated-Header)
-
-[Pagination](https://github.com/DTS-STN/DECD-Design-System/wiki/Pagination)
 
 [Quote](https://github.com/DTS-STN/DECD-Design-System/wiki/Quote)
 
