@@ -12,7 +12,7 @@ Start by checking out the general pattern and style guidance on when to use page
 * An institutional byline can be added below the red ruler underline if needed.
 * Follow the heading hierarchy, in order from H1 (most important) to H6 (least important). 
 * There can only be one "Heading 1" per page.
-* Skipping a heading level should be avoided
+* Skipping a heading level should be avoided.
 
 For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structure/headings/)
 
