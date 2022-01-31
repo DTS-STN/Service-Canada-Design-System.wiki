@@ -7,7 +7,7 @@ Buttons are clickable objects intended to encourage a person to take action.
 
 Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/buttons.html) to learn when to use buttons and how to implement each type of button. 
 
-### Customizing buttons
+## Customizing buttons
 * Button text and icons can be customized to meet your needs.
 * Button colours cannot be changed. Please use the colour that is built into the component. 
 
