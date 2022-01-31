@@ -7,7 +7,7 @@ Heading 1 is the page title.
 # Usage 
 Start by checking out the general pattern and style guidance on how and when to use page titles and headings from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
 
-## How to use: 
+## How to use
 * Heading 1 always contains the red ruler underline. 
 * An institutional byline can be added below the red ruler underline if needed.
 * Follow the heading hierarchy, in order from H1 (most important) to H6 (least important). 
