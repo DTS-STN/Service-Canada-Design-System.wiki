@@ -17,7 +17,7 @@ Check out the [Canada.ca design system](https://design.canada.ca/common-design-p
 Use text [links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links) to link to another page in the site. 
 
 ## Accessibility
-All buttons must be WCAG colour contrast level AA. 
+All buttons must meet WCAG colour contrast level AA. 
 
 
 ## Samples 
