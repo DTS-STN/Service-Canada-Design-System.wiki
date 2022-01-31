@@ -6,12 +6,6 @@
 
 [Governing Standards](https://github.com/DTS-STN/DECD-Design-System/wiki/Governing-Standards)
 
-[What's New](https://github.com/DTS-STN/DECD-Design-System/wiki/What's-New)
-
-[Providing Feedback](https://github.com/DTS-STN/DECD-Design-System/wiki/Providing-feedback)
-
-[Using the Design System](https://github.com/DTS-STN/DECD-Design-System/wiki/Using-the-design-system)
-
 
 # Styles 
 
@@ -49,8 +43,6 @@
 
 
 # Templates
-
-[Generic screen Page](https://github.com/DTS-STN/DECD-Design-System/wiki/Generic-Screen-Page)
 
 [HTTP Error Pages](https://github.com/DTS-STN/DECD-Design-System/wiki/HTTP-Error-Pages)
 
