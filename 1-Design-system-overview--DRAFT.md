@@ -17,11 +17,9 @@ To get started:
 
 ### Documentation
 
-**How to find it**
-Each component, style, template, guideline and article can be searched in the right hand side menu or found from the [table of contents.](https://github.com/DTS-STN/DECD-Design-System/wiki/2-Table-of-Contents)
+How to find it: Each component, style, template, guideline and article can be found by searching in the right hand side menu or directly from the [table of contents.](https://github.com/DTS-STN/DECD-Design-System/wiki/2-Table-of-Contents)
 
-**How to use it **
-All component documentation follows a similar pattern that is designed to help you quickly and efficiently understand how to use the component, any variations, and limitations. See the [documentation template](https://github.com/DTS-STN/DECD-Design-System/wiki/2-Documentation-Template) to learn more. 
+How to use it: All component documentation follows a similar pattern that is designed to help you quickly and efficiently understand how to use the component, any variations, limitations, and customizations. See the [documentation template](https://github.com/DTS-STN/DECD-Design-System/wiki/2-Documentation-Template) to learn more. 
 
 
 ### Types of patterns in our Design System: 
