@@ -1,9 +1,6 @@
 # Images (IMG) - _Current_
 
 
-## 4A- Augmented
-
-We **augmented** the documentation about images from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/images.html) with additional guidance on using images within the grid system and designing images for responsiveness. 
 
 ## Anatomy
 
@@ -46,4 +43,9 @@ Cropped version of the original image for smaller screens:
 
 ### Alt text
 
-Always include alt text for inclusivity and accessibility purposes. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) for best practices around writing alt text.  
+Always include alt text for inclusivity and accessibility purposes. See [Images](https://github.com/DTS-STN/DECD-Design-System/wiki/2---Styles#images---current) for best practices around writing alt text. 
+
+# How we created this component
+
+We **augmented** the documentation about images from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/images.html) with additional guidance on using images within the grid system and designing images for responsiveness. 
+ 
