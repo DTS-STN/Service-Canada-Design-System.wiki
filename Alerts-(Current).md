@@ -1,11 +1,11 @@
 Alerts are notices for important new information that needs to appear on a page.
 
-## Anatomy
+# Anatomy
 
 ![Browser Alerts](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/alertBrowser.png)
 ![Mobile Alerts](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/alertMobile.png)
 
-## Usage 
+# Usage 
 Check out the [Contextual alerts pattern](https://design.canada.ca/common-design-patterns/contextual-alerts.html#wb-cont) from the Canada.ca Design System to determine when to use each alert style.
 
 # How we created this component
