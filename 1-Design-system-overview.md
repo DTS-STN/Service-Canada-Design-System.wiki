@@ -1,3 +1,60 @@
+# How to use the design system 
+Welcome to the design system wiki! 
+
+The design system was created to enable designs across the Digital Center to create cohesive designs while following the Canada.ca style as required. 
+
+The design system is made of main parts: 
+1. The Figma component library 
+2. Design system documentation 
+3. React components/ development resources
+
+##  **Designers**
+
+To get started: 
+1. Download the Figma starter kit to copy the template that includes the header and footer. 
+2. Enable the "Extended Figma library" in you Figma file. 
+3. Review the documentation set up below. When using a component review the documentation provided in the wiki.
+
+### Documentation
+
+Each component, style, template, guideline and article can be searched in the right hand side menu or found from the [table of contents.](https://github.com/DTS-STN/DECD-Design-System/wiki/0-Table-of-Contents) 
+
+All component documentation follows a similar pattern that is designed to help you quickly and efficiently understand how to use the component, any variations, and limitations. 
+
+Below is a sample of the documentation to help Design System users where to find specification information. 
+
+# Component name- status of component 
+Summary of the purpose of the component. 
+
+## Anatomy 
+This section highlights all the elements that make up the component. 
+
+## Usage
+This section contains information on: 
+* when to use the component. 
+* when NOT to use the component. 
+* how to use the component.
+* if you can change the colour of the component. 
+
+If the component follows the guidance of the Canada.ca design pattern than a link will be provided for you to view.
+
+## Related components 
+
+In this section you will find links to any components that are closely related to help you decide which one to use. 
+
+## Accessibility
+
+Any accessibility requirements will be highlighted in this section.
+
+## Samples
+
+This section displays samples of the component in use. 
+
+## How we created this component
+
+This section explains the results of our 4A assessment and explains any design changes we made to alter, augment or add. 
+
+### Types of patterns in our Design System: 
 # [Articles](https://github.com/DTS-STN/DECD-Design-System/wiki/1---Articles)
 **[Front of Lego Box]**
 Content that supports the Design System. Examples include: About page, Using the DS, Support Devices, etc.
