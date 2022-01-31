@@ -4,9 +4,9 @@ Dividers are used to divide content when using whitespace isn't enough.
 * Dividers come in three visibility variations depending on your design needs: regular, prominent, and muted
 * There are also two direction variations: horizontal and vertical 
 
-![Horizontal dividers regular, prominent, muted states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Horizontal%20dividers.PNG)
+![Horizontal dividers regular, prominent, muted states](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Horizontal%20dividers.PNG)
 
-![Vertical divider states](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Vertical%20dividers.PNG)
+![Vertical divider states](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Vertical%20dividers.PNG)
 
 # Usage
 
