@@ -39,8 +39,8 @@ INSERT IMAGE
 These examples use real content from Service Canada and DECD to show variations of how cards can be used within our [grid system](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints). 
 ### Desktop – Cards with title link
 
-### Desktop – Cards with no title link
+### Desktop – Cards with regular link (no title link)
 
 ### Mobile – Cards with title link
 
-### Mobile – Cards with no title link
+### Mobile – Cards with regular link (no title link)
