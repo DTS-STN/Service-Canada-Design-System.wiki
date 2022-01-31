@@ -45,8 +45,9 @@ Use **Footer links** for the following types of links
 ## How to use
 
 Colour
-Regular links, regular links emphasis, title links and small links should be **blue 70b.**
-Footer links located in the blue footer should be **white.** If the footer link is on white background use **blue 70b.**
+* Regular links, regular links emphasis, title links and small links should be **blue 70b.**
+* Footer links located in the blue footer should be **white.** 
+* If the footer link is on white background use **blue 70b.**
 
 # How we created this component 
 
