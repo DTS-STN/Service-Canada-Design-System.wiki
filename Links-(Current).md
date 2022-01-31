@@ -1,20 +1,16 @@
-# Links - _Current_
+Links are used to help users navigate to other pages. 
 
-## 4A 
+# Anatomy
 
-We assessed all link types used across Canada.ca and augmented them by grouping them into 5 link types which can be found in the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1). We altered some line heights and font styles to create better consistency. 
+![Link anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Link%20anatomy.PNG)
 
-## Anatomy
-
-![Link anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Link%20anatomy.PNG)
-
-## Usage
+# Usage
 
 There are 5 types of links. 
 
-![Link usage](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Link%20Usage.PNG)
+![Link usage](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Link%20Usage.PNG)
 
-**When to use:**
+## When to use
 
 Use **Regular links** for the following types of links: 
 * Inline links (within text) 
@@ -46,8 +42,12 @@ Use **Small links** for the following types of links:
 Use **Footer links** for the following types of links 
 * Links in the footer
 
-**How to use:**
+## How to use
 
 Colour
 Regular links, regular links emphasis, title links and small links should be **blue 70b.**
 Footer links located in the blue footer should be **white.** If the footer link is on white background use **blue 70b.**
+
+# How we created this component 
+
+We assessed all link types used across Canada.ca and augmented them by grouping them into 5 link types which can be found in the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1). We altered some line heights and font styles to create better consistency. 
