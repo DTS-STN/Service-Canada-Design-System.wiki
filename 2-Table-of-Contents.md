@@ -12,7 +12,6 @@
 
 [Using the Design System](https://github.com/DTS-STN/DECD-Design-System/wiki/Using-the-design-system)
 
-[About the Design System](https://github.com/DTS-STN/DECD-Design-System/wiki/About-the-design-system)
 
 # Styles 
 
@@ -32,25 +31,11 @@
 
 # Components
 
-[Accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Accordion)
-
-[Alerts](https://github.com/DTS-STN/DECD-Design-System/wiki/Alerts) 
-
-[Authenticated Header](https://github.com/DTS-STN/DECD-Design-System/wiki/Authenticated-Header)
-
-[Banner](https://github.com/DTS-STN/DECD-Design-System/wiki/Banner) 
+[Alerts](https://github.com/DTS-STN/DECD-Design-System/wiki/Alerts)  
 
 [Buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Buttons)  
 
-[Callout](https://github.com/DTS-STN/DECD-Design-System/wiki/Callout) 
-
-[Caption](https://github.com/DTS-STN/DECD-Design-System/wiki/Caption) 
-
 [Cards](https://github.com/DTS-STN/DECD-Design-System/wiki/Cards)
-
-[Carousels](https://github.com/DTS-STN/DECD-Design-System/wiki/Carousels)
-
-[Code](https://github.com/DTS-STN/DECD-Design-System/wiki/Code)
 
 [Collection (Message file folder)](https://github.com/DTS-STN/DECD-Design-System/wiki/Collection-(Message-file-folder))
 
