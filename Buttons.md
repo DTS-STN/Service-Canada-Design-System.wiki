@@ -19,7 +19,7 @@ Use text [links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links) to li
 All buttons must be WCAG colour contrast level AA. 
 
 
-### Samples 
+## Samples 
 
 ![Button types](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Buttons.png)
 
