@@ -10,8 +10,7 @@ This section highlights all the elements that make up the component.
 This section contains information on: 
 * when to use the component. 
 * when NOT to use the component. 
-* how to use the component.
-* if you can change the colour of the component. 
+* how to use the component (including customizations available) 
 
 If the component follows the guidance of the Canada.ca design pattern than a link will be provided for you to view.
 
