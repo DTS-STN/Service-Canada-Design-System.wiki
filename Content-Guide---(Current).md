@@ -1,5 +1,6 @@
 
-# 4A - Accept (unless additional language on Service Canada is required)
+# 4A - Accept 
+* unless additional language on Service Canada is required
 
 The existing [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html) contain comprehensive rules for creating web content that can be easily found, understood, and used. 
 
