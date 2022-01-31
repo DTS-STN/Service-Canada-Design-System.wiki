@@ -13,7 +13,7 @@ Dividers are used to divide content when using whitespace isn't enough.
 ## When to use
 * When you need to divide content and using whitespace isn't enough. 
 
-## When not to use:
+## When NOT to use
 * When you need to create a border around content or an object. 
 * When you want to group content together.
 
