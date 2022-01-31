@@ -42,8 +42,6 @@
 
 [Links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links)
 
-[Section (DIV)](https://github.com/DTS-STN/DECD-Design-System/wiki/Section-(DIV))
-
 
 # Templates
 
