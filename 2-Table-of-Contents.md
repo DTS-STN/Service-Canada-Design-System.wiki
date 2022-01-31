@@ -45,26 +45,8 @@
 
 [Links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links)
 
-
-[Quote](https://github.com/DTS-STN/DECD-Design-System/wiki/Quote)
-
-[Right Hand Navigation](https://github.com/DTS-STN/DECD-Design-System/wiki/Right-Hand-Navigation)
-
 [Section (DIV)](https://github.com/DTS-STN/DECD-Design-System/wiki/Section-(DIV))
 
-[Slider](https://github.com/DTS-STN/DECD-Design-System/wiki/Slider)
-
-[Tables](https://github.com/DTS-STN/DECD-Design-System/wiki/Tables)
-
-[Tabs](https://github.com/DTS-STN/DECD-Design-System/wiki/Tabs)
-
-[Tag/Chip](https://github.com/DTS-STN/DECD-Design-System/wiki/Tag--Chip)
-
-[Toggle](https://github.com/DTS-STN/DECD-Design-System/wiki/Toggle)
-
-[Top Navigation](https://github.com/DTS-STN/DECD-Design-System/wiki/Top-Navigation)
-
-[Upload File](https://github.com/DTS-STN/DECD-Design-System/wiki/Upload-File)
 
 # Templates
 
