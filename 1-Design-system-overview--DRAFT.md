@@ -10,22 +10,26 @@ The design system system provides a framework and set of tools to help designer
 It supports product teams to deliver a consistent experience for all digital service users in line with the Digital Service Standard.
 
 The design system is made of three main parts: 
+* Figma libraries (Starter kit, Extended GC Design Library- DECD, and GC Design system (CORE)
 * Design system documentation & guidance
 * React components in a GitHub Repo
-* The Figma starter kit and component libraries: 
 
-1. The starter kit
+
+### Figma 
+**Starter Kit**
+
 The Figma Starter kit file was designed to kick-start your product team's Figma designs for prototyping. It has the two key GC design systems 
 component libraries enabled: 
+
 * GC Design Library (Core): These are the approved Canada.ca components 
 * Extended GC Design Library- DECD: These are the proposed components that have not been approved but are good for prototyping and user 
 testing. 
 
 By using a copy of the starter kit these two libraries you will automatically receive updates to the component libraries. 
      
-     2. The [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=0%3A1) Figma
+**The [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=0%3A1) Figma**
     
-     3. The GC design system (Core)
+**The GC design system (Core)**
 
 ## How to use the Design system
 ### Designers   
