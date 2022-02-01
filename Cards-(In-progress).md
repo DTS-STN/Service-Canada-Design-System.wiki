@@ -1,9 +1,9 @@
 Cards present a short summary of a much larger and more complex topic within an interactive container. Clicking on a card takes you to a new page that provides the full details on the topic.
 
 # Anatomy
-There are **2 types of cards** for both desktop and mobile:
+There are **2 types of cards** for both desktop and mobile.
 
-**1. Cards that contain a title link** 
+### 1. Cards that contain a title link 
 * The entire card is clickable
 * There is still the option of adding 1 or 2 action links that would be clickable as well and link to separate pages than that of the main card
 * The recommended card option, as the greater tap target increases accessibility
@@ -16,7 +16,7 @@ There are **2 types of cards** for both desktop and mobile:
 
 ![property title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Property%201%3D.Mobile%20card%20with%20title%20link.png)
 
-**2. Cards that do not contain a title link**
+### 2. Cards that do not contain a title link
 * The entire card is NOT clickable; only the action link(s) are
 * There is a divider included in this version to better separate the content – remove the divider if you are keeping the image section in the card, as both are not needed
 
