@@ -10,7 +10,7 @@ The design system system provides a framework and set of tools to help designer
 It supports product teams to deliver a consistent experience for all digital service users in line with the Digital Service Standard.
 
 The design system is made of three main parts: 
-* Figma libraries (Starter kit, Extended GC Design Library- DECD, and GC Design system (CORE)
+* Figma libraries (Starter kit, Extended GC Design Library- DECD, and GC Design system (CORE))
 * Design system documentation & guidance
 * React components in a GitHub Repo
 
