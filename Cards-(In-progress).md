@@ -33,6 +33,8 @@ There are **2 types of cards** for both desktop and mobile:
 
 ## How to use
 * Each card should only relate to one concept/idea
+* For cards that contain a title link, you must include at the minimum the title and the description section
+* For cards that do not contain a title link, you must include at the minimum the title, the description section, and 1 action link
 * Card title should be a maximum of 40 characters long
 * Card description should be short (2-3 sentences) as it is meant to be a summary of information
 
