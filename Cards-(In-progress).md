@@ -34,9 +34,9 @@ INSERT IMAGE
 ### Customizing cards
 * The card content can be customized to your needs by removing sections that are not needed (e.g., if you don't need a label, remove the label layer in the component)
 * Card width can be customized to your needs by dragging the component in or out to increase or decrease the width
-* * Ensure you are using the [grid system](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints) to size your cards
-* * Use a maximum of 4 cards per row for desktop designs
-* * See the below examples for more information 
+  * Ensure you are using the [grid system](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints) to size your cards
+  * Use a maximum of 3 cards per row for desktop designs
+  * See the below examples for more information 
 * The colours used in the card component should not be changed 
 * When adding a label with a long character count, ensure you have at least 24px of white space between the left side of the label and the left edge of the card by breaking the text into 2 lines.
 * For cards with no title link, use either the divider line or an image/illustration, not both
