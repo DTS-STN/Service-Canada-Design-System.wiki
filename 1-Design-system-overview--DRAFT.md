@@ -14,7 +14,7 @@ The design system is made of three main parts:
 * React components in a GitHub Repo
 * The Figma starter kit and component libraries: 
      1. **The starter kit**
-          The Figma Starter kit file was designed to kick-start your product teams's Figma designs for prototyping. It has the two key GC design systems 
+          The Figma Starter kit file was designed to kick-start your product team's Figma designs for prototyping. It has the two key GC design systems 
           component libraries enabled: 
               * GC Design Library (Core): These are the approved Canada.ca components 
               * Extended GC Design Library- DECD: These are the proposed components that have not been approved but are good for prototyping and user 
