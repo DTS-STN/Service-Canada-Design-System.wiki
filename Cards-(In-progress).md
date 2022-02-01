@@ -29,6 +29,7 @@ INSERT IMAGE
 
 ## How to use
 * Each card should only relate to one concept/idea
+* Card title should be a maximum of 40 characters long
 * Card description should be short (2-3 sentences) as it is meant to be a summary of information
 
 ### Customizing cards
