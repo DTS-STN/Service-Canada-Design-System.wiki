@@ -32,7 +32,7 @@ INSERT IMAGE
 * Card title should be a maximum of 40 characters long
 * Card description should be short (2-3 sentences) as it is meant to be a summary of information
 
-### Customizing cards
+## Customizing cards
 **Content/sections**
 * The card content can be customized to your needs by removing sections that are not needed (e.g., if you don't need a label, remove the label layer in the component)
 * For cards with no title link, use either the divider line or an image/illustration, not both
