@@ -14,7 +14,7 @@ There are **2 types of cards** for both desktop and mobile:
 * The entire card is NOT clickable; only the action link(s) are
 * There is a divider included in this version to better separate the content – remove the divider if you are keeping the image section in the card, as both are not needed
 
-![type no title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DNo%20Title-link.png)![property no title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Property%201%3D.Mobile%20no-title%20link%20card.png)
+![type no title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DNo%20Title-link.png)  ![property no title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Property%201%3D.Mobile%20no-title%20link%20card.png)
 
 # Usage
 ## When to use
