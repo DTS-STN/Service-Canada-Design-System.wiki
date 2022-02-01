@@ -8,16 +8,18 @@ This section highlights all the elements that make up the component.
 
 # Usage
 ## When to use the component
- 
+Guidance on when to use the component or if the pattern follows the Canada.ca pattern guidance a link will be provided.  
+
 ## When NOT to use the component 
+Guidance on when NOT to use the component or if the pattern follows the Canada.ca pattern guidance a link will be provided.  
 
 ## How to use the component 
+Guidance on how to use the component or if the pattern follows the Canada.ca pattern guidance a link will be provided.  
 
 ## Customizing the component
 
-If the pattern follows the Canada.ca pattern guidance a link will be provided. 
+This section highlights the customizations that can be made and/or any limitations to customizing the component.  
 
-If the component follows the guidance of the Canada.ca design pattern than a link will be provided for you to view.
 
 # Related components 
 
