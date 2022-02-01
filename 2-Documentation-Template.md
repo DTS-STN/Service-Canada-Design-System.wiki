@@ -33,6 +33,6 @@ Any accessibility requirements will be highlighted in this section.
 
 This section displays samples of the component in use. 
 
-# How we created this component
+# How we created this component- 4A Assessment
 
 This section explains the results of our 4A assessment and explains any design changes we made to alter, augment or add. 
