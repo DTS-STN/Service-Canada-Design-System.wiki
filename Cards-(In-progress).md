@@ -33,7 +33,9 @@ INSERT IMAGE
 * Card description should be short (2-3 sentences) as it is meant to be a summary of information
 
 ### Customizing cards
+**Content/sections**
 * The card content can be customized to your needs by removing sections that are not needed (e.g., if you don't need a label, remove the label layer in the component)
+**Card width**
 * Card width can be customized to your needs by dragging the component in or out to increase or decrease the width
   * Ensure you are using the [grid system](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints) to size your cards
   * Use a maximum of 3 cards per row for desktop designs
