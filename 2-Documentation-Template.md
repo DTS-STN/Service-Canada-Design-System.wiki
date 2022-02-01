@@ -1,6 +1,6 @@
 Below is a sample of the documentation to help Design System users where to find specification information. 
 
-# Component name- status of component 
+# Component name
 Summary of the purpose of the component. 
 
 # Anatomy 
