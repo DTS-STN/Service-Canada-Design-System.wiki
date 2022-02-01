@@ -56,7 +56,7 @@ These examples use real content from Service Canada and DECD to show variations 
 
 ![Cards with title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Desktop%20examples%20-%20Cards%20with%20title%20link.png)
 
-### Desktop – Cards with regular link (no title link)
+### Desktop – Cards with regular title (no title link)
 
 ![card with regular link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Desktop%20examples%20-%20Cards%20with%20regular%20title.png)
 
@@ -64,7 +64,7 @@ These examples use real content from Service Canada and DECD to show variations 
 
 ![mobile card with title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Mobile%20examples%20-%20Cards%20with%20title%20link.png)
 
-### Mobile – Cards with regular link (no title link)
+### Mobile – Cards with regular title (no title link)
 
 ![mobile cards with regular link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Mobile%20examples%20-%20Cards%20with%20regular%20title.png)
 
