@@ -4,7 +4,7 @@ Welcome to the design system wiki!
 The design system was created to enable designs across the Digital Center to create cohesive designs while following the Canada.ca style as required. 
 
 The design system is made of main parts: 
-1. The Figma component library 
+1. The [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=0%3A1) Figma
 2. Design system documentation 
 3. React components/ development resources
 
