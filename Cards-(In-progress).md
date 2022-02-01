@@ -9,9 +9,11 @@ There are **2 types of cards** for both desktop and mobile:
 * The recommended card option, as the greater tap target increases accessibility
 
 **Desktop card**
+
 ![type title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DTitle%20link.png)
 
 **Mobile card**
+
 ![property title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Property%201%3D.Mobile%20card%20with%20title%20link.png)
 
 **2. Cards that do not contain a title link**
@@ -19,9 +21,11 @@ There are **2 types of cards** for both desktop and mobile:
 * There is a divider included in this version to better separate the content – remove the divider if you are keeping the image section in the card, as both are not needed
 
 **Desktop card**
+
 ![type no title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DNo%20Title-link.png)
 
 **Mobile card**
+
 ![property no title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Property%201%3D.Mobile%20no-title%20link%20card.png)
 
 # Usage
