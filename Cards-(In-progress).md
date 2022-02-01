@@ -8,16 +8,20 @@ There are **2 types of cards** for both desktop and mobile:
 * There is still the option of adding 1 or 2 action links that would be clickable as well and link to separate pages than that of the main card
 * The recommended card option, as the greater tap target increases accessibility
 
+**Desktop card**
 ![type title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DTitle%20link.png)
 
+**Mobile card**
 ![property title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Property%201%3D.Mobile%20card%20with%20title%20link.png)
 
 **2. Cards that do not contain a title link**
 * The entire card is NOT clickable; only the action link(s) are
 * There is a divider included in this version to better separate the content – remove the divider if you are keeping the image section in the card, as both are not needed
 
+**Desktop card**
 ![type no title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DNo%20Title-link.png)
 
+**Mobile card**
 ![property no title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Property%201%3D.Mobile%20no-title%20link%20card.png)
 
 # Usage
@@ -35,8 +39,8 @@ There are **2 types of cards** for both desktop and mobile:
 * Each card should only relate to one concept/idea
 * For cards that contain a title link, you must include at the minimum the title and the description section
 * For cards that do not contain a title link, you must include at the minimum the title, the description section, and 1 action link
-* Card title should be a maximum of 40 characters long
-* Card description should be short (2-3 sentences) as it is meant to be a summary of information
+* Card titles should be a maximum of 40 characters long
+* Card descriptions should be short (2-3 sentences) as it is meant to be a summary of information
 
 ## Customizing cards
 ### Content/sections
