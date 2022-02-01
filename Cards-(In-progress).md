@@ -56,4 +56,7 @@ These examples use real content from Service Canada and DECD to show variations 
 
 ![mobile cards with regular link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Mobile%20examples%20-%20Cards%20with%20regular%20title.png)
 
+## Accessibility
+When developing a page that uses cards, update the heading level based on the content of your page to make sure card headings are in the correct order. For more information on Headings, see the 
+
 ## How we created this component - 4A Assessment
