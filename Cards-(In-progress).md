@@ -8,7 +8,12 @@ There are **2 types of cards** for both desktop and mobile:
 * There is still the option of adding 1 or 2 action links that would be clickable as well and link to separate pages than that of the main card
 * The recommended card option, as the greater tap target increases accessibility
 
-<img src="https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Property%201%3D.Mobile%20card%20with%20title%20link.png"/><img src="https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DTitle%20link.png"/>
+<div>
+<img src="https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Property%201%3D.Mobile%20card%20with%20title%20link.png"/>
+<img src="https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DTitle%20link.png"/>
+</div>
+
+
 
 
 
