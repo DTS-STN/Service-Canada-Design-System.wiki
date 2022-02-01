@@ -7,10 +7,15 @@ Summary of the purpose of the component.
 This section highlights all the elements that make up the component. 
 
 # Usage
-This section contains information on: 
-* when to use the component. 
-* when NOT to use the component. 
-* how to use the component (including customizations available) 
+## When to use the component
+ 
+## When NOT to use the component 
+
+## How to use the component 
+
+## Customizing the component
+
+If the pattern follows the Canada.ca pattern guidance a link will be provided. 
 
 If the component follows the guidance of the Canada.ca design pattern than a link will be provided for you to view.
 
