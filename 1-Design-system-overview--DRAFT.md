@@ -13,7 +13,7 @@ The design system is made of main parts:
 To get started: 
 1. Download the Figma starter kit to copy the template that includes the header and footer. 
 2. Enable the "Extended Figma library" in you Figma file. 
-3. Review the [documentation template](https://github.com/DTS-STN/DECD-Design-System/wiki/Documentation-Template)
+3. Review the [documentation template.](https://github.com/DTS-STN/DECD-Design-System/wiki/Documentation-Template)
 
 ### Documentation
 
