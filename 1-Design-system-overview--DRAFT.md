@@ -1,19 +1,48 @@
 # How to use the design system - DRAFT
 Welcome to the design system wiki! 
 
-The design system was created to enable designs across the Digital Center to create cohesive designs while following the Canada.ca style as required. 
+## What is the design system?
 
-The design system is made of main parts: 
-1. The [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=0%3A1) Figma
-2. Design system documentation 
-3. React components/ development resources
+The design system was created to unite teams in creating consistent digital services through inclusive design, open-source code and shared insights.
 
-##  **Designers**
+The design system system provides a framework and set of tools to help designers and developers build digital services more easily. 
 
-To get started: 
-1. Download the Figma starter kit to copy the template that includes the header and footer. 
-2. Enable the "Extended Figma library" in you Figma file. 
-3. Review the [documentation template.](https://github.com/DTS-STN/DECD-Design-System/wiki/Documentation-Template)
+It supports product teams to deliver a consistent experience for all digital service users in line with the Digital Service Standard.
+
+The design system is made of three main parts: 
+* Design system documentation & guidance
+* React components in a GitHub Repo
+* The Figma starter kit and component libraries: 
+     1. **The starter kit**
+          The Figma Starter kit file was designed to kick-start your product teams's Figma designs for prototyping. It has the two key GC design systems 
+          component libraries enabled: 
+              * GC Design Library (Core): These are the approved Canada.ca components 
+              * Extended GC Design Library- DECD: These are the proposed components that have not been approved but are good for prototyping and user 
+                testing. 
+
+               By using a copy of the starter kit these two libraries you will automatically receive updates to the component libraries. 
+     
+     2. The [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=0%3A1) Figma
+    
+     3. The GC design system (Core)
+
+## How to use the Design system
+### Designers   
+
+
+To use the Starter Kit: 
+1. Copy this file 
+
+2. Rename the file **Do not work in this original file**
+
+3. Enable the 2 libraries: 
+      a. Go to the "Assets" panel on the left and click the book icon at the top and a pop-up will display.
+      b. Under "Libraries used in this file" switch both toggles to ON 
+      c. Switch the DECD "Adriana's team" library to OFF
+ 
+4. 
+
+
 
 ### Documentation
 
