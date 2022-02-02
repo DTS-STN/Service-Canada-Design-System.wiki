@@ -38,7 +38,7 @@ All component documentation follows a similar pattern that is designed to help y
 
 Please see the [Dev Resources](https://github.com/DTS-STN/DECD-Design-System/wiki/0-Dev-Resources) page for more information and the Github Repo for the components. 
 
-# How to use the Design system
+# How to use the design system
 ## Designers
 
 Download the Starter Kit: 
