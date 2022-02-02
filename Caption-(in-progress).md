@@ -12,4 +12,12 @@ There are 3 caption styles available
 * To provide further context or attribution to an image/illustration, video, table, or chart
 * As secondary text, as seen in the [cards component](https://github.com/DTS-STN/DECD-Design-System/wiki/Cards-(In-progress))
 
+## How to use
+* Use whichever of the 3 caption styles makes sense for your designs
+* The colour 'Multi-use/Neutrals/grey85a' is recommended for captions
+* Keep caption text to a few sentences maximum
+
+## Customizing captions
+* Colour for captions can be changed if required; however, ensure that you are meeting WCAG AA requirements (text and background need a colour contrast ratio of 4.5:1)
+
 ## How we created this component - 4A Assessment
