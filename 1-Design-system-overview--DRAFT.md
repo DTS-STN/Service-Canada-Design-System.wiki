@@ -18,7 +18,7 @@ The design system is made of three main parts:
 ### Starter Kit
 
 The Figma Starter kit file was designed to kick-start your product team's Figma designs for prototyping. It has the two key GC design systems 
-component libraries enabled: GC Design Library (Core) and the Extended GC Design Library- DECD. 
+component libraries enabled: GC Design Library (Core) and the Extended GC Design Library- DECD. Check out the starter kit [here](https://www.figma.com/file/5fFU4nLH24E0wRdOk3amPS/DECD-Design---Starter-Figma-File?node-id=4%3A9). 
 
 ### GC Design Library (Core)
 
@@ -42,7 +42,7 @@ Please see the [Dev Resources](https://github.com/DTS-STN/DECD-Design-System/wik
 ## Designers- getting started
 
 Download the Starter Kit: 
-1. Copy this file 
+1. Copy [this file](https://www.figma.com/file/5fFU4nLH24E0wRdOk3amPS/DECD-Design---Starter-Figma-File?node-id=4%3A9).
 
 2. Rename the file. **Do not work in this original file.**
 
