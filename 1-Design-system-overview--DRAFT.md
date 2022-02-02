@@ -28,6 +28,15 @@ This library contains the approved Canada.ca components. Check out the library [
 
 This library contains the proposed components that have not been approved but are good for prototyping and user testing. Any components that have been alters, augments, or added can be found in this library. Check out the library [here](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=0%3A1). 
 
+## Documentation 
+
+Each component, style, template, guideline and article can be found by searching in the right hand side menu or directly from the [table of contents.](https://github.com/DTS-STN/DECD-Design-System/wiki/2-Table-of-Contents)
+
+All component documentation follows a similar pattern that is designed to help you quickly and efficiently understand how to use the component, any variations, limitations, and customizations. See the [documentation template](https://github.com/DTS-STN/DECD-Design-System/wiki/2-Documentation-Template) to learn more. 
+
+## React Components
+
+Please see the [Dev Resources](https://github.com/DTS-STN/DECD-Design-System/wiki/0-Dev-Resources) page for more information and the Github Repo for the components. 
 
 # How to use the Design system
 ## Designers
@@ -37,21 +46,20 @@ Download the Starter Kit:
 
 2. Rename the file **Do not work in this original file**
 
-3. Enable the 2 libraries: 
+3. Enable the 2 libraries:
+ 
       a. Go to the "Assets" panel on the left and click the book icon at the top and a pop-up will display.
+
       b. Under "Libraries used in this file" switch both toggles to ON. By using a copy of the starter kit these two libraries you will automatically receive updates to the component libraries.  
+
       c. Switch the DECD "Adriana's team" library to OFF
  
-4. 
-
-
-
-### Documentation
-
-How to find it: Each component, style, template, guideline and article can be found by searching in the right hand side menu or directly from the [table of contents.](https://github.com/DTS-STN/DECD-Design-System/wiki/2-Table-of-Contents)
-
-How to use it: All component documentation follows a similar pattern that is designed to help you quickly and efficiently understand how to use the component, any variations, limitations, and customizations. See the [documentation template](https://github.com/DTS-STN/DECD-Design-System/wiki/2-Documentation-Template) to learn more. 
-
+After you have enabled the libraries: 
+* Components from both libraries can be found in the assets panel on the left. 
+* Styles can be selected from the right panel under the 4-dots icons beside each respective label.
+* Use components and styles from the Extended GC Design Library- DECD first. Only use components and styles from the GC Design Library (Core) if you cannot find what you need in the DECD library. 
+* This starter kit file contains basic screen templates (in both languages and both authenticated and non-authenticated) to provide a starting point for your designs. 
+ 
 
 ### Types of patterns in our Design System: 
 **Articles**
