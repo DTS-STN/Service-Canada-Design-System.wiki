@@ -44,7 +44,7 @@ Please see the [Dev Resources](https://github.com/DTS-STN/DECD-Design-System/wik
 Download the Starter Kit: 
 1. Copy this file 
 
-2. Rename the file **Do not work in this original file**
+2. Rename the file. **Do not work in this original file.**
 
 3. Enable the 2 libraries:
  
@@ -52,7 +52,7 @@ Download the Starter Kit:
 
       b. Under "Libraries used in this file" switch both toggles to ON. By using a copy of the starter kit these two libraries you will automatically receive updates to the component libraries.  
 
-      c. Switch the DECD "Adriana's team" library to OFF
+      c. Switch the DECD "Adriana's team" library to OFF.
  
 After you have enabled the libraries: 
 * Components from both libraries can be found in the assets panel on the left. 
