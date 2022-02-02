@@ -4,9 +4,15 @@ Captions are used for very short explanations in images/illustrations, forms, or
 There are 3 caption styles available
 1. Large - 18px
 
+![large caption](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Caption%20-%20large%20(1).png)
+
 2. Regular - 16px
 
+![regular caption](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Caption%20-%20regular%20(1).png)
+
 3. Small - 14px
+
+![small caption](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Caption%20-%20small%20(1).png)
 
 ## When to use
 * To provide further context or attribution to an image/illustration, video, table, or chart
