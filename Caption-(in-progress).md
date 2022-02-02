@@ -12,6 +12,11 @@ There are 3 caption styles available
 * To provide further context or attribution to an image/illustration, video, table, or chart
 * As secondary text, as seen in the [cards component](https://github.com/DTS-STN/DECD-Design-System/wiki/Cards-(In-progress))
 
+## When NOT to use
+* As a subtitle to a heading
+* For important text that should be easily visible
+* For long text blocks (i.e., more than 2-3 sentences)
+
 ## How to use
 * Use whichever of the 3 caption styles makes sense for your designs
 * The colour 'Multi-use/Neutrals/grey85a' is recommended for captions
