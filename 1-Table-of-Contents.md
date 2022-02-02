@@ -14,6 +14,8 @@
 
 [Brand](https://github.com/DTS-STN/DECD-Design-System/wiki/Brand)
 
+[Captions](https://github.com/DTS-STN/DECD-Design-System/wiki/Caption-(in-progress))
+
 [Colour](https://github.com/DTS-STN/DECD-Design-System/wiki/Colour)
 
 [Grids/ Responsive Breakpoints](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints)
