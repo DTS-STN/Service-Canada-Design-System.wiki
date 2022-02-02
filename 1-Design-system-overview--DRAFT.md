@@ -62,7 +62,7 @@ After you have enabled the libraries:
 * Refer to the documentation provided when implementing a component. 
  
 
-# Types of patterns in our Design System: 
+# Types of patterns in our design system: 
 **Articles**
 [Front of Lego Box]
 Content that supports the Design System. Examples include: About page, Using the DS, Support Devices, etc.
