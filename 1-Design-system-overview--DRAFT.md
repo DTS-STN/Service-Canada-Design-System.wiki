@@ -1,7 +1,6 @@
-# How to use the design system - DRAFT
 Welcome to the design system wiki! 
 
-## What is the design system?
+# What is the design system?
 
 The design system was created to unite teams in creating consistent digital services through inclusive design, open-source code and shared insights.
 
@@ -15,34 +14,32 @@ The design system is made of three main parts:
 * React components in a GitHub Repo
 
 
-### Figma 
-**Starter Kit**
+## Figma libraries
+### Starter Kit
 
 The Figma Starter kit file was designed to kick-start your product team's Figma designs for prototyping. It has the two key GC design systems 
-component libraries enabled: 
+component libraries enabled: GC Design Library (Core) and the Extended GC Design Library- DECD. 
 
-* GC Design Library (Core): These are the approved Canada.ca components 
-* Extended GC Design Library- DECD: These are the proposed components that have not been approved but are good for prototyping and user 
-testing. 
+### GC Design Library (Core)
 
-By using a copy of the starter kit these two libraries you will automatically receive updates to the component libraries. 
-     
-**The [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=0%3A1) Figma**
-    
-**The GC design system (Core)**
+This library contains the approved Canada.ca components. Check out the library [here](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library). 
+ 
+### Extended GC Design Library- DECD
 
-## How to use the Design system
-### Designers   
+This library contains the proposed components that have not been approved but are good for prototyping and user testing. Any components that have been alters, augments, or added can be found in this library. Check out the library [here](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=0%3A1). 
 
 
-To use the Starter Kit: 
+# How to use the Design system
+## Designers
+
+Download the Starter Kit: 
 1. Copy this file 
 
 2. Rename the file **Do not work in this original file**
 
 3. Enable the 2 libraries: 
       a. Go to the "Assets" panel on the left and click the book icon at the top and a pop-up will display.
-      b. Under "Libraries used in this file" switch both toggles to ON 
+      b. Under "Libraries used in this file" switch both toggles to ON. By using a copy of the starter kit these two libraries you will automatically receive updates to the component libraries.  
       c. Switch the DECD "Adriana's team" library to OFF
  
 4. 
