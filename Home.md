@@ -2,16 +2,16 @@ Welcome to the design system wiki!
 
 # What is the design system?
 
-The design system was created to unite teams in creating consistent digital services through inclusive design, open-source code and shared insights.
+* Tools to unite teams in creating consistent digital services through inclusive design, open-source code, and shared insights
 
-The design system system provides a framework and set of tools to help designers and developers build digital services more easily. 
+* Provides a framework and set of tools to help designers and developers build digital services more easily
 
-It supports product teams to deliver a consistent experience for all digital service users in line with the Digital Service Standard.
+* Supports product teams to deliver a consistent experience for all digital service users in line with the Digital Service Standard
 
-The design system is made of three main parts: 
-* Figma libraries (Starter kit, Extended GC Design Library- DECD, and GC Design system (CORE))
-* Design system documentation & guidance
-* React components in a GitHub Repo
+The design system is made up of three main parts: 
+* Figma libraries (Starter kit, Extended GC Design Library - DECD, and GC Design system (CORE))
+* Design system documentation & guidance (this Wiki)
+* React components in a GitHub Repo **(QUESTION: SHOULD WE ADD STORYBOOK?)**
 
 
 ## Figma libraries
