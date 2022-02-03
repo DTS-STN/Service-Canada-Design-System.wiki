@@ -2,7 +2,7 @@ Welcome to the design system wiki!
 
 # What is the design system?
 
-* Tools to unite teams in creating consistent digital services through inclusive design, open-source code, and shared insights
+* Set of tools to unite teams in creating consistent digital services through inclusive design, open-source code, and shared insights
 
 * Provides a framework and set of tools to help designers and developers build digital services more easily
 
