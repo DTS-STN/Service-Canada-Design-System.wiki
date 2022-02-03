@@ -11,13 +11,13 @@ Welcome to the design system wiki!
 **The design system is made up of three main parts:**
 * Figma libraries (Starter kit, Extended GC Design Library - DECD, and GC Design system (CORE))
 * Design system documentation & guidance (this Wiki)
-* React components in a GitHub Repo **(QUESTION: SHOULD WE ADD STORYBOOK?)**
+* React components in a GitHub Repo 
 
 
 ## Figma libraries
 ### Starter Kit
 
-The Figma Starter kit file was designed to kick-start your product team's Figma designs for prototyping. It has templates that include our proposed Service Canada header, and has the two key GC design systems 
+The Figma Starter kit file was designed to kick-start your product team's Figma designs for prototyping. It has templates that include our proposed Service Canada header and has the two key GC design systems 
 component libraries enabled: GC Design Library (Core) and the Extended GC Design Library- DECD. Check out the starter kit [here](https://www.figma.com/file/5fFU4nLH24E0wRdOk3amPS/DECD-Design---Starter-Figma-File?node-id=4%3A9). 
 
 ### GC Design Library (Core)
@@ -39,9 +39,9 @@ All component documentation follows a similar pattern that is designed to help y
 Please see the [Dev Resources](https://github.com/DTS-STN/DECD-Design-System/wiki/0-Dev-Resources) page for more information and the Github Repo for the components. 
 
 # How to use the design system
-## Designers - getting started
+## Designers - Getting Started
 
-Download the Starter Kit: 
+**Download the Starter Kit:**
 1. Copy [this file](https://www.figma.com/file/5fFU4nLH24E0wRdOk3amPS/DECD-Design---Starter-Figma-File?node-id=4%3A9) or copy and paste the page templates from this file into your own file. Follow further instructions outlined in the 'Read me' page of the Figma, or as outlined in steps 2 and 3 below. 
 
 2. If you choose to make a copy of the whole Figma file, rename the file. **Do not work in this original file.**
@@ -54,7 +54,7 @@ Download the Starter Kit:
 
       c. Switch the DECD "Adriana's team" library to OFF.
  
-After you have enabled the libraries: 
+**After you have enabled the libraries:** 
 * Components from both libraries can be found in the assets panel on the left. 
 * Styles can be selected from the right panel under the 4-dots icons beside each respective label.
 * Use components and styles from the Extended GC Design Library- DECD first. Only use components and styles from the GC Design Library (Core) if you cannot find what you need in the DECD library. 
