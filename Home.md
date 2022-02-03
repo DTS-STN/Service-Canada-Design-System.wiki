@@ -50,7 +50,7 @@ Download the Starter Kit:
  
       a. Go to the "Assets" panel on the left and click the book icon at the top and a pop-up will display.
 
-      b. Under "Libraries used in this file" switch both toggles to ON. By using a copy of the starter kit these two libraries you will automatically receive updates to the component libraries.  
+      b. Under "Libraries used in this file" switch both toggles to ON. You will automatically receive update notifications in your Figma file when changes are made to either component library.  
 
       c. Switch the DECD "Adriana's team" library to OFF.
  
