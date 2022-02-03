@@ -34,7 +34,7 @@
 
 [Buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Buttons)  
 
-[Cards](https://github.com/DTS-STN/DECD-Design-System/wiki/Cards)
+[Cards](https://github.com/DTS-STN/DECD-Design-System/wiki/Cards-(In-progress))
 
 [Dividers](https://github.com/DTS-STN/DECD-Design-System/wiki/Dividers)
 
