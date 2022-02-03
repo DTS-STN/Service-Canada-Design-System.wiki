@@ -44,9 +44,9 @@ Please see the [Dev Resources](https://github.com/DTS-STN/DECD-Design-System/wik
 Download the Starter Kit: 
 1. Copy [this file](https://www.figma.com/file/5fFU4nLH24E0wRdOk3amPS/DECD-Design---Starter-Figma-File?node-id=4%3A9) or copy and paste the page templates from this file into your own file. Follow further instructions outlined in the 'Read me' page of the Figma, or as outlined in steps 2 and 3 below. 
 
-2. Rename the file. **Do not work in this original file.**
+2. If you choose to make a copy of the whole Figma file, rename the file. **Do not work in this original file.**
 
-3. Enable the 2 libraries:
+3. Enable the 2 libraries in your working Figma file:
  
       a. Go to the "Assets" panel on the left and click the book icon at the top and a pop-up will display.
 
