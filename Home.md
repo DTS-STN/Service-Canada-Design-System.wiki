@@ -30,7 +30,7 @@ This library contains the proposed components that have not been approved but ar
 
 ## Documentation 
 
-Each component, style, template, guideline and article can be found by searching in the right hand side menu or directly from the [table of contents.](https://github.com/DTS-STN/DECD-Design-System/wiki/2-Table-of-Contents)
+Each component, style, template, guideline, and article can be found by searching in the right-hand side menu or directly from the [table of contents.](https://github.com/DTS-STN/DECD-Design-System/wiki/2-Table-of-Contents)
 
 All component documentation follows a similar pattern that is designed to help you quickly and efficiently understand how to use the component, any variations, limitations, and customizations. See the [documentation template](https://github.com/DTS-STN/DECD-Design-System/wiki/2-Documentation-Template) to learn more. 
 
@@ -39,10 +39,10 @@ All component documentation follows a similar pattern that is designed to help y
 Please see the [Dev Resources](https://github.com/DTS-STN/DECD-Design-System/wiki/0-Dev-Resources) page for more information and the Github Repo for the components. 
 
 # How to use the design system
-## Designers- getting started
+## Designers - getting started
 
 Download the Starter Kit: 
-1. Copy [this file](https://www.figma.com/file/5fFU4nLH24E0wRdOk3amPS/DECD-Design---Starter-Figma-File?node-id=4%3A9).
+1. Copy [this file](https://www.figma.com/file/5fFU4nLH24E0wRdOk3amPS/DECD-Design---Starter-Figma-File?node-id=4%3A9) or copy and paste the page templates from this file into your own file. Follow further instructions outlined in the 'Read me' page of the Figma, or as outlined in steps 2 and 3 below. 
 
 2. Rename the file. **Do not work in this original file.**
 
