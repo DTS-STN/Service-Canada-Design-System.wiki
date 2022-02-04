@@ -4,7 +4,7 @@ Below is a sample of the documentation to help Design System users where to find
 Summary of the purpose of the component. 
 
 # Anatomy 
-This section highlights all the elements that make up the component and any other variations or states.  
+This section highlights the different variations and states of each component.  
 
 # Usage
 ## When to use the component
