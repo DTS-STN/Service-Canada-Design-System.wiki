@@ -1,10 +1,7 @@
 Below is a sample of the documentation to help Design System users where to find specification information. 
 
 # Component name
-Summary of the purpose of the component. 
-
-# Anatomy 
-This section highlights the different variations and states of each component.  
+Summary of the purpose of the component and images of the different variations and states of each component.  
 
 # Usage
 ## When to use the component
