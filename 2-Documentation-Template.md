@@ -41,6 +41,8 @@ Below is **styles** documentation template.
 # Styles 
 
 # Details
+
+## Usage
 ## When to use the component
 Guidance on when to use the component or if the pattern follows the Canada.ca pattern guidance a link will be provided.  
 
