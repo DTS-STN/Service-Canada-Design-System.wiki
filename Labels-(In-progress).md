@@ -2,7 +2,7 @@ Labels are visual indicators that assign a tag to items such as events, products
 
 # Overview
 
-IMAGE
+![Label types](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Labels.png)
 
 # Usage 
 
