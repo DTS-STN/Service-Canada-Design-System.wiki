@@ -42,6 +42,8 @@
 
 [Image (IMG)](https://github.com/DTS-STN/DECD-Design-System/wiki/Image-(IMG))
 
+[Labels](https://github.com/DTS-STN/DECD-Design-System/wiki/Labels)
+
 [Links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links)
 
 
