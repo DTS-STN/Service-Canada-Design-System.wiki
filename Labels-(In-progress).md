@@ -6,7 +6,7 @@ Labels are visual indicators that assign a tag to items such as events, products
 
 # Usage 
 
-Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/labels.html)to learn when to use and how to implement labels.
+Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/labels.html) to learn when to use and how to implement labels.
 
 # How we created this component- 4A assessment 
 
