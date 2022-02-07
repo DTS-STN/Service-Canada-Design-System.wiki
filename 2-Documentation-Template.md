@@ -1,4 +1,4 @@
-Below is a sample of the documentation to help Design System users where to find specification information. 
+Below is a sample of the **component** documentation to help Design System users where to find specification information. 
 
 # Component name
 Summary of the purpose of the component.
@@ -17,7 +17,6 @@ Guidance on when NOT to use the component or if the pattern follows the Canada.c
 Guidance on how to use the component or if the pattern follows the Canada.ca pattern guidance a link will be provided.  
 
 ## Customizing the component
-
 This section highlights the customizations that can be made and/or any limitations to customizing the component.  
 
 
@@ -36,3 +35,28 @@ This section displays samples of the component in use.
 # How we created this component- 4A Assessment
 
 This section explains the results of our [4A Assessment](https://github.com/DTS-STN/DECD-Design-System/wiki/3-4A-Assessment) and explains any design changes we made to alter, augment or add. 
+
+Below is **styles** documentation template. 
+
+# Styles 
+
+# Details
+## When to use the component
+Guidance on when to use the component or if the pattern follows the Canada.ca pattern guidance a link will be provided.  
+
+## When NOT to use the component 
+Guidance on when NOT to use the component or if the pattern follows the Canada.ca pattern guidance a link will be provided.  
+
+## How to use the component 
+Guidance on how to use the component or if the pattern follows the Canada.ca pattern guidance a link will be provided.  
+
+## Customizing the component
+This section highlights the customizations that can be made and/or any limitations to customizing the component.
+
+# How we created this component- 4A Assessment
+
+This section explains the results of our [4A Assessment](https://github.com/DTS-STN/DECD-Design-System/wiki/3-4A-Assessment) and explains any design changes we made to alter, augment or add. 
+
+ 
+
+
