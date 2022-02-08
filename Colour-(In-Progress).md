@@ -2,7 +2,7 @@
 
 The Design System has two colour palettes: mutli use vs specific use colours. 
 
-IMAGE
+![Design system colours](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Colours.png)
 
 # Usage 
 
