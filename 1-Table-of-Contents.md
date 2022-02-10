@@ -14,7 +14,7 @@
 
 [Brand](https://github.com/DTS-STN/DECD-Design-System/wiki/Brand)
 
-[Captions](https://github.com/DTS-STN/DECD-Design-System/wiki/Caption-(in-progress))
+[Caption](https://github.com/DTS-STN/DECD-Design-System/wiki/Caption)
 
 [Colour](https://github.com/DTS-STN/DECD-Design-System/wiki/Colour)
 
