@@ -1,11 +1,11 @@
 # Images - _Current_
 
-## 4A - Augment
-We **augmented** the existing guidance with details on where to find images, and how to better select for diversity, inclusion, and accessibility. 
+Images are visual content that complements or enhances text, including photographs, graphics, drawings, or diagrams.
 
-[Research Doc - Images](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A027_Images.docx?d=w6219cdee75eb4c9c9a8bc5b0f6e15a06&csf=1&web=1&e=LZh9q0)
+# Details 
 
 ### Libraries
+
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
 
 Additionally, the following libraries provide more inclusive photo sets with free, creative commons licenses:
@@ -14,10 +14,10 @@ Additionally, the following libraries provide more inclusive photo sets with fre
 * [Vice - Gender Photos](https://genderphotos.vice.com/ )
 * [Jopwell Collection](https://jopwell.pixieset.com/thejopwellcollection/ )
 
-### Usage 
+# Usage 
 Guidance on [patterns](https://design.canada.ca/common-design-patterns/images.html) and [styles](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10), including how and when to use images can be found in the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html).
 
-### Details
+## How to use
 Guidance on selecting images for Diversity, Inclusion, and Accessibility can be found below:
 
 > **Connection**
@@ -100,3 +100,8 @@ Guidance on selecting images for Diversity, Inclusion, and Accessibility can be 
 > ![Group of friends meeting after work](https://image.freepik.com/free-photo/group-friends-meeting-after-work_53876-146044.jpg)
 
 > <a href="https://www.freepik.com/photos/people">People photo created by rawpixel.com - www.freepik.com</a>
+
+# 4A Assessment 
+We **augmented** the existing guidance with details on where to find images, and how to better select for diversity, inclusion, and accessibility.
+
+[Research Doc - Images](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A027_Images.docx?d=w6219cdee75eb4c9c9a8bc5b0f6e15a06&csf=1&web=1&e=LZh9q0) 
