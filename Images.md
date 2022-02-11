@@ -1,10 +1,8 @@
-# Images - _Current_
-
 Images are visual content that complements or enhances text, including photographs, graphics, drawings, or diagrams.
 
 # Details 
 
-### Libraries
+## Libraries
 
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock images. Please contact Sidra Mahmood to access the premium content.  
 
