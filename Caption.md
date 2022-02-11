@@ -33,5 +33,5 @@ There are 3 caption styles available
 ## Customizing captions
 * Colour for captions can be changed if required; however, ensure that you are meeting WCAG AA requirements (text and background need a colour contrast ratio of 4.5:1)
 
-# How we created this pattern - 4A Assessment
+# 4A Assessment
 Captions did not exist in the Canada.ca design system, so we added them to our Extended GC Design Library - DECD using best practices from other design systems.
