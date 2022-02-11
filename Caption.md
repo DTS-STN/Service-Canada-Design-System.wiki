@@ -1,6 +1,6 @@
 Captions are used for very short explanations in images/illustrations, forms, or as secondary text, such as in the cards component. 
 
-## Details
+# Details
 There are 3 caption styles available
 1. Large - 18px
 
@@ -13,6 +13,8 @@ There are 3 caption styles available
 3. Small - 14px
 
 ![small caption](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Caption%20-%20small%20(1).png)
+
+# Usage 
 
 ## When to use
 * To provide further context or attribution to an image/illustration, video, table, or chart
@@ -31,5 +33,5 @@ There are 3 caption styles available
 ## Customizing captions
 * Colour for captions can be changed if required; however, ensure that you are meeting WCAG AA requirements (text and background need a colour contrast ratio of 4.5:1)
 
-## How we created this component - 4A Assessment
+# How we created this component - 4A Assessment
 Captions did not exist in the Canada.ca design system, so we added them to our Extended GC Design Library - DECD using best practices from other design systems.
