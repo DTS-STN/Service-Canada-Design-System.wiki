@@ -40,6 +40,6 @@ When designing for small devices use the type sizing and line height below. 
 The full typography list can be found in the [DECD Design System Extended Figma Library](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1)
 
 ## Line length 
-Constrain text line length to 65 characters (not including spaces). This ensures that no lines extend beyond a comfortable reading length.
+Constrain text line length to 8 columns. This ensures that no lines extend beyond a comfortable reading length.
 
-Page layouts may be wider than 65 characters. The line length restriction applies only to lines of text.
+Page layouts may be wider than 8 columns. The line length restriction applies only to lines of text.
