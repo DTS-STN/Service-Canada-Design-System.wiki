@@ -7,7 +7,7 @@ The Design System has two colour palettes: mutli use vs specific use colours.
 # Usage 
 
 ## When to use
-Specific-use only colours are used sparingly in a limited number of components (e.g., alerts) 
+Specific-use only colours are used sparingly in a limited number of components (e.g., alerts). 
  
 Multi-use colours can be used to style components that have flexible colour guidelines (e.g., a background colour). 
 
