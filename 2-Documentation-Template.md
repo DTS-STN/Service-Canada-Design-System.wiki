@@ -55,6 +55,9 @@ Guidance on how to use the component or if the pattern follows the Canada.ca pat
 ## Customizing the component
 This section highlights the customizations that can be made and/or any limitations to customizing the component.
 
+# Accessibility
+Any accessibility requirements will be highlighted in this section.
+
 # 4A Assessment
 
 This section explains the results of our [4A Assessment](https://github.com/DTS-STN/DECD-Design-System/wiki/3-4A-Assessment) and explains any design changes we made to alter, augment or add. 
