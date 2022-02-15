@@ -1,6 +1,6 @@
 Captions are used for very short explanations in images/illustrations, forms, or as secondary text, such as in the cards component. 
 
-# Details
+# Overview
 There are 3 caption styles available
 1. Large - 18px
 
