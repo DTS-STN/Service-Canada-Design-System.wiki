@@ -1,6 +1,6 @@
 Dividers are used to divide content when using whitespace isn't enough.
 
-# Anatomy 
+# Overview 
 * Dividers come in three visibility variations depending on your design needs: regular, prominent, and muted
 * There are also two direction variations: horizontal and vertical 
 
