@@ -36,11 +36,14 @@ This section displays samples of the component in use.
 
 This section explains the results of our [4A Assessment](https://github.com/DTS-STN/DECD-Design-System/wiki/3-4A-Assessment) and explains any design changes we made to alter, augment or add. 
 
+
+
+
 Below is **styles** documentation template. 
 
 # Styles 
 
-# Details
+# Overview
 
 # Usage
 ## When to use the component
