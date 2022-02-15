@@ -1,6 +1,6 @@
 Alerts are notices for important new information that needs to appear on a page.
 
-# Anatomy
+# Overview
 
 ![Browser Alerts](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/alertBrowser.png)
 ![Mobile Alerts](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/alertMobile.png)
