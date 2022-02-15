@@ -41,7 +41,7 @@ This section explains the results of our [4A Assessment](https://github.com/DTS-
 ***
 
 
-Below is **styles** documentation template. 
+Below is the **styles** documentation template. 
 
 # Styles 
 
