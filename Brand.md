@@ -1,4 +1,4 @@
-# Brand - _Current_
+# Details
 
 Based on feedback from stakeholders and subject matter experts, the DECD Design System will have minimal divergence from the existing Canada.ca Design System. 
 
