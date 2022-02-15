@@ -1,14 +1,12 @@
 Links are used to help users navigate to other pages. 
 
-# Anatomy
-
-![Link anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Link%20anatomy.PNG)
-
-# Usage
+# Overview
 
 There are 5 types of links. 
 
 ![Link usage](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Link%20Usage.PNG)
+
+# Usage
 
 ## When to use
 
