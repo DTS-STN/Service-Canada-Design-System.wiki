@@ -1,7 +1,6 @@
 The (IMG) tag is used to embed images, icons and other types of illustrations. 
 
-# Anatomy
-
+# Overview
 There are 2 image shapes: a rectangle, and a rounded rectangle with a border radius of 4px.
 
 Rectangle: 
