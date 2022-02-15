@@ -77,7 +77,7 @@ Here are some best practices when selecting or creating illustrations:
 
 **1. Reusable Assets**
 
-> It is a good practice to make or use reusable assets especially if you intend that there will many illustrations that you will be using over your site. This will allow the building of a library so that as you have/create more illustrations, they are easier to maintain or create new ones based on the assets you have. 
+It is a good practice to make or use reusable assets especially if you intend that there will many illustrations that you will be using over your site. This will allow the building of a library so that as you have/create more illustrations, they are easier to maintain or create new ones based on the assets you have. 
 
 **2. Colours**
 
