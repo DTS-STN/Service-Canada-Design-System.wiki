@@ -1,4 +1,4 @@
-# Details 
+# Overview
 
 The Design System has two colour palettes: mutli use vs specific use colours. 
 
