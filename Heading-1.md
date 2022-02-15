@@ -17,7 +17,7 @@ Start by checking out the general pattern and style guidance on when to use page
 For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structure/headings/)
 
 ### Customizing Heading 1 
-* The colour of the red rule underline cannot be changed. Please use the colour built into the component. 
+The colour of the red rule underline cannot be changed. Please use the colour built into the component. 
 
 # How we created this component- 4A Assessment
 We imported the Heading 1 component from the [Core GC Design Library ](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=22%3A76) into the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1), then augmented it with a mobile version. 
