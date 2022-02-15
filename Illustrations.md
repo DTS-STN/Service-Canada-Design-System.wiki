@@ -92,11 +92,7 @@ There are some best practices for how to use colours in illustrations
 
 <a href="https://www.freepik.com/search?dates=any&demographic=any-people&format=search&page=1&query=Colour%20wheel&sort=popular">Colour wheel vectors created by macrovector- www.freepik.com</a>
 
-**3. Accessibility**
-
-Ensure that colours (mentioned above), fonts and aspects of the illustration meet the accessibility requirements set. Illustrations should have valid colour contrasts, colour combinations and font sizes at a minimum. Your message may not be conveyed if your illustrations are for more than decoration and are not consumable by some of the users.
-
-**4. Charts and Graphs**
+**3. Charts and Graphs**
 
 Colours
 * Use different colours to convey different data items (not just shades of the same colour)
@@ -111,6 +107,9 @@ Fonts
 Axis
 * Use regular intervals
 * Use separate charts if there's a wide range for data points
+
+# Accessibility 
+Ensure that colours (mentioned above), fonts and aspects of the illustration meet the accessibility requirements set. Illustrations should have valid colour contrasts, colour combinations and font sizes at a minimum. Your message may not be conveyed if your illustrations are for more than decoration and are not consumable by some of the users.
 
 # 4A Assessment 
 We **augmented** the Canada.ca Design System and Style Guide with best practices for illustrations, and a list of libraries to find stock illustrations.
