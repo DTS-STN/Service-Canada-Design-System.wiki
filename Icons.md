@@ -1,8 +1,21 @@
-# Icons - Current
+# Overview 
+General icons
 
-## Usage
+![General Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/General%20Icons-%20no%20title.png)
+
+Alert icons
+
+![Alert Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Alert%20icons-%20no%20title.png)
+
+Social media icons
+
+![Social Media Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Social%20media%20icons-%20no%20title.png)
+
+# Usage
+## When to use
 Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and refer to the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=111%3A10) for more information on icons.
 
+## How to use
 When **formatting** an icon: 
 * place the icon in line with its associated text label and center align icons. 
 * match the icon colour to the text it is next to. 
@@ -10,18 +23,9 @@ When **formatting** an icon:
 
 When **sizing** an icon:
 * **General Use Icons** - Scale icon frames to be 20px X 20px to use for buttons, form fields, external or email links, and links to non-HTML files. 
-
-![General Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/General%20Icons-%20no%20title.png)
-
 * **Alert Icons** - Scales icon frames to 26px X 26px for alert icons.
-
-![Alert Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Alert%20icons-%20no%20title.png)
-
 * **Social Media** - Scale Social Media icon frames to 32px X 32px for "share this page" buttons and scale Social Media icon frames to 44px X 44px for social media feeds. 
 
-![Social Media Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Social%20media%20icons-%20no%20title.png)
-
-## Details
 For inclusivity purposes:
 * ensure icons are always accompanied by a visible text label.
 * avoid using icons with conflicting meanings.
