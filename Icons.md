@@ -1,13 +1,13 @@
 # Overview 
-General icons
+General icons:
 
 ![General Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/General%20Icons-%20no%20title.png)
 
-Alert icons
+Alert icons:
 
 ![Alert Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Alert%20icons-%20no%20title.png)
 
-Social media icons
+Social media icons:
 
 ![Social Media Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Social%20media%20icons-%20no%20title.png)
 
