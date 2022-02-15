@@ -1,9 +1,4 @@
-# Illustrations - _Current_
-
-## 4A - Augment
-We **augmented** the Canada.ca Design System and Style Guide with best practices for illustrations, and a list of libraries to find stock illustrations.
-
-[Research Doc - Illustrations](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A026_Illustrations.docx?d=weaa3e837a6294701a4c33908443bd838&csf=1&web=1&e=80suT2)
+# Overview
 
 ## Libraries
 DECD has an account with [Freepik](https://www.freepik.com/) to access stock illustrations. Please contact Sidra Mahmood to access the premium content.  
@@ -17,9 +12,10 @@ DECD has an account with [Freepik](https://www.freepik.com/) to access stock ill
 > * [Humaaans](https://www.humaaans.com/)
 > * [UnDraw](https://undraw.co/illustrations)
 
-### Usage
+# Usage
 Start by checking out the general [pattern for images](https://design.canada.ca/common-design-patterns/images.html) and [style](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc10) guidance from the [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html).  
 
+## When to use
 **Illustrations Over Images**
 
 > In many instances, Illustrations should be used over images in certain circumstances:
@@ -30,8 +26,6 @@ Start by checking out the general [pattern for images](https://design.canada.ca/
 > There are also certain cases, where it is not advisable to use illustrations:
 > * Authenticity
 > * Endorsement
-
-### When To Use
 
 **1. Visual Context**
 
@@ -62,7 +56,7 @@ Start by checking out the general [pattern for images](https://design.canada.ca/
 
 > The above charts are two examples of data depicting money spent over the year and where it was spent. This helps identify to the user that this person/company's spending habits over the year.
 
-### When not to use
+## When not to use
 
 **1. Authenticity and Endorsement**
 
@@ -78,7 +72,7 @@ Start by checking out the general [pattern for images](https://design.canada.ca/
 
 > Although both of these images have people drinking, the first one conveys a sense of authenticity and endorsement for the drink that the woman is holding. This is because one can relate to the realism of the photo. The second one, although does provide two people drinking, does not convey the same level of realism or endorsement. If the goal is to tell a story that the people are drinking then the second one works well. If the goal is to sell the water bottle or the drink, then the first image would work better for the product.
 
-### Best Practices
+## How to use
 Here are some best practices when selecting or creating illustrations:
 
 **1. Reusable Assets**
@@ -117,3 +111,8 @@ Here are some best practices when selecting or creating illustrations:
 > Axis
 > * Use regular intervals
 > * Use separate charts if there's a wide range for data points
+
+# 4A Assessment 
+We **augmented** the Canada.ca Design System and Style Guide with best practices for illustrations, and a list of libraries to find stock illustrations.
+
+[Research Doc - Illustrations](https://014gc.sharepoint.com/:w:/r/sites/DECD/DFFA%20Document%20Library/Design%20System/Design%20System%20Doc/A026_Illustrations.docx?d=weaa3e837a6294701a4c33908443bd838&csf=1&web=1&e=80suT2)
