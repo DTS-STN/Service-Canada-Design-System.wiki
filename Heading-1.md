@@ -2,7 +2,7 @@ Heading 1 is the page title.
 
 # Anatomy
 
-![H1 Anatomy](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Heading%201%20Anatomy.PNG)
+![H1 Options](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Heading%201%20final.png)
 
 # Usage 
 Start by checking out the general pattern and style guidance on when to use page titles and headings from the [Canada.ca Content Style Guide](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#wp5-1). 
