@@ -8,7 +8,7 @@
 
 # Guidelines 
 
-[Content Guide](https://github.com/DTS-STN/DECD-Design-System/wiki/Content-Guide---Current) 
+[Content Guide](https://github.com/DTS-STN/DECD-Design-System/wiki/Content-Guide) 
 
 # Styles 
 
@@ -18,7 +18,7 @@
 
 [Colour](https://github.com/DTS-STN/DECD-Design-System/wiki/Colour)
 
-[Grids/ Responsive Breakpoints](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints)
+[Grids/ Responsive Breakpoints](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids-and--responsive-breakpoints)
 
 [Icons](https://github.com/DTS-STN/DECD-Design-System/wiki/Icons)
 
@@ -34,7 +34,7 @@
 
 [Buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Buttons)  
 
-[Cards](https://github.com/DTS-STN/DECD-Design-System/wiki/Cards-(In-progress))
+[Cards](https://github.com/DTS-STN/DECD-Design-System/wiki/Cards)
 
 [Dividers](https://github.com/DTS-STN/DECD-Design-System/wiki/Dividers)
 
