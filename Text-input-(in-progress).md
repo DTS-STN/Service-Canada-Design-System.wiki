@@ -88,22 +88,11 @@ There are 2 types of input fields.
 
 
 ## Examples
-These examples use real content from Service Canada and DECD to show variations of how cards can be used within our [grid system](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints). 
-### Desktop – Cards with title link
 
-![Cards with title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Desktop%20examples%20-%20Cards%20with%20title%20link.png)
+### Desktop
 
-### Desktop – Cards with regular title (no title link)
+### Mobile
 
-![card with regular link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Desktop%20examples%20-%20Cards%20with%20regular%20title.png)
-
-### Mobile – Cards with title link
-
-![mobile card with title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Mobile%20examples%20-%20Cards%20with%20title%20link.png)
-
-### Mobile – Cards with regular title (no title link)
-
-![mobile cards with regular link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Mobile%20examples%20-%20Cards%20with%20regular%20title.png)
 
 ## Accessibility
 When developing a page that uses cards, update the heading level based on the content of your page to make sure card headings are in the correct order. For more information on Headings, view the [typography section](https://github.com/DTS-STN/DECD-Design-System/wiki/Typography).
