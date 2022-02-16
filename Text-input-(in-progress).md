@@ -53,19 +53,13 @@ There are 2 types of input fields.
 
 # Usage
 ## When to use
-* To present a summary and link to additional details and information
-* When you have multiples of the same content – an individual card is typically a member of a collection of similar cards, not a single card in isolation.
+* In forms or dialogs
+* Anywhere a user would need to type in information
 
 ## When NOT to use
-* When you need to emphasize the order of the content (tables organize and order content better)
-* When you have more than two action links
-* When you have inline links (i.e., links within description text)
-* For the sole purpose of styling a single block of content
+* When 
 
 ## How to use
-* Each card should only relate to one concept/idea
-* For cards that contain a title link, you must include at the minimum the title and the description section
-* For cards that do not contain a title link, you must include at the minimum the title, the description section, and 1 action link
 * Card titles should be a maximum of 40 characters long
 * Card descriptions should be short (2-3 sentences) as it is meant to be a summary of information
 
