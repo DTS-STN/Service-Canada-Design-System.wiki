@@ -18,8 +18,20 @@ There are 2 types of labels.
 ## Input fields
 There are 2 types of input fields.
 
-### **1. Input field (one line)**
+### **1. Text input field (one line)**
 
+* For short text inputs that do not go past one line
+* For desktop there are 6 widths to choose from
+* For mobile there are 2 widths to choose from
+* Each variation has a focused/active state as well
+
+
+### **2. Text area field (more than one line)**
+
+* For longer text inputs that go past one line. 
+* For desktop there are 6 widths to choose from
+* For mobile there are 2 widths to choose from
+* Each variation has a focused/active state as well
 
 **Desktop card**
 
