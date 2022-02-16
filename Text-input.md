@@ -28,9 +28,11 @@ There are 2 types of input fields.
 * Each variation has a focused/active state as well
 
 **Desktop text input fields**
+
 **INSERT IMAGE**
 
 **Mobile text input fields**
+
 **INSERT IMAGE**
 
 ### **2. Text area field (more than one line)**
@@ -41,9 +43,11 @@ There are 2 types of input fields.
 * Each variation has a focused/active state as well
 
 **Desktop text area fields**
+
 **INSERT IMAGE**
 
 **Mobile text area fields**
+
 **INSERT IMAGE**
 
 
