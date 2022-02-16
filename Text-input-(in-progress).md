@@ -4,18 +4,18 @@ Text inputs allow users to enter information.
 
 A text input consists of a label and the input field.
 
-**INSERT IMAGE**
+![form input](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Form%20input%20and%20label%20-%20Desktop.png)
 
 ## Labels
 There are 2 types of labels.
  
 ### **1. A label indicating a required input field**
 
-**INSERT IMAGE**
+![required input label](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DOptional.png)
 
 ### **2. A label indicating an optional input field**
 
-**INSERT IMAGE**
+![optional input label](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DOptional.png)
 
 ## Input fields
 There are 2 types of input fields.
@@ -29,11 +29,11 @@ There are 2 types of input fields.
 
 **Desktop text input fields**
 
-**INSERT IMAGE**
+![browser text input field](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Text%20input%20fields.png)
 
 **Mobile text input fields**
 
-**INSERT IMAGE**
+![mobile text input field](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Text%20input%20fields%20-%20mobile.png)
 
 ### **2. Text area field (more than one line)**
 
@@ -44,11 +44,11 @@ There are 2 types of input fields.
 
 **Desktop text area fields**
 
-**INSERT IMAGE**
+![browser text area field](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Text%20area%20fields.png)
 
 **Mobile text area fields**
 
-**INSERT IMAGE**
+![mobile text area field](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Text%20area%20fields%20-%20mobile.png)
 
 
 # Usage
