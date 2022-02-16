@@ -1,4 +1,5 @@
 Text inputs allow users to enter information.
+**INSERT IMAGE**
 
 # Overview 
 
