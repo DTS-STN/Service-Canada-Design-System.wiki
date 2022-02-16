@@ -25,21 +25,25 @@ There are 2 types of input fields.
 * For mobile there are 2 widths to choose from
 * Each variation has a focused/active state as well
 
+**Desktop text input fields**
+**INSERT IMAGE**
+
+**Mobile text input fields**
+**INSERT IMAGE**
 
 ### **2. Text area field (more than one line)**
 
-* For longer text inputs that go past one line. 
+* For longer text inputs that go past one line
 * For desktop there are 6 widths to choose from
 * For mobile there are 2 widths to choose from
 * Each variation has a focused/active state as well
 
-**Desktop card**
+**Desktop text area fields**
+**INSERT IMAGE**
 
-![type no title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DNo%20Title-link.png)
+**Mobile text area fields**
+**INSERT IMAGE**
 
-**Mobile card**
-
-![property no title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Property%201%3D.Mobile%20no-title%20link%20card.png)
 
 # Usage
 ## When to use
