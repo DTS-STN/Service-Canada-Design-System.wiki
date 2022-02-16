@@ -1,9 +1,10 @@
 Text inputs allow users to enter information.
-**INSERT IMAGE**
 
 # Overview 
 
 A text input consists of a label and the input field.
+
+**INSERT IMAGE**
 
 ## Labels
 There are 2 types of labels.
