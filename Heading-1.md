@@ -1,6 +1,6 @@
 Heading 1 is the page title.
 
-# Anatomy
+# Overview
 
 ![H1 Options](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Heading%201%20final.png)
 
