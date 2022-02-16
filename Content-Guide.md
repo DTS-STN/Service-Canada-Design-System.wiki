@@ -13,15 +13,15 @@ The official page includes the following:
 * Providing equivalent content in both official languages
 
 2. [Plain language](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc6)
-> * Start with the most important information
-> * Use simple common words
-> * Use active voice and positive form
-> * Use verbs instead of nouns formed from verbs
-> * Avoid jargon, idioms and expressions
-> * Use simple sentences
-> * Use short sentences and paragraphs
-> * Explain references to legislation
-> * Check the reading level of the content
+* Start with the most important information
+* Use simple common words
+* Use active voice and positive form
+* Use verbs instead of nouns formed from verbs
+* Avoid jargon, idioms and expressions
+* Use simple sentences
+* Use short sentences and paragraphs
+* Explain references to legislation
+* Check the reading level of the content
 
 3. [Tone](https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html#toc7)
 * Write directly to the person - Use an informal tone, and speak directly to people by using the second person ("you," "your"). Examples of statements that use the second person
