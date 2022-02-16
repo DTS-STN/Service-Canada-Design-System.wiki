@@ -5,22 +5,21 @@ Text inputs allow users to enter information.
 A text input consists of a label and the input field.
 
 ## Labels
-There are 2 types of labels: 
-1. A label indicating a required input field
+There are 2 types of labels.
+ 
+### **1. A label indicating a required input field**
 
 **INSERT IMAGE**
 
-2. A label indicating an optional input field
+### **2. A label indicating an optional input field**
 
 **INSERT IMAGE**
 
-**Mobile card**
+## Input fields
+There are 2 types of input fields.
 
-![property title link](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Property%201%3D.Mobile%20card%20with%20title%20link.png)
+### **1. Input field (one line)**
 
-### 2. Cards that do not contain a title link
-* The entire card is NOT clickable; only the action link(s) are
-* There is a divider included in this version to better separate the content – remove the divider if you are keeping the image section in the card, as both are not needed
 
 **Desktop card**
 
