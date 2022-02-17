@@ -91,11 +91,11 @@ There are 2 types of input fields.
 
 ### Desktop
 
-![desktop example labels](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Examples%20-%20desktop.png)
+![desktop label example](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Examples%20-%20desktop%20(1).png)
 
 ### Mobile
 
-![mobile example labels](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Examples%20-%20mobile.png)
+![mobile example labels](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Examples%20-%20mobile%20(1).png)
 
 ## How we created this component - 4A Assessment
 We added the text input component to the Extended GC Design library - DECD as it did not exist in the Canada.ca design system. We conducted research on best practices and designed with accessibility at the forefront. 
