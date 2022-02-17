@@ -81,10 +81,10 @@ There are 2 types of input fields.
 * For text areas, the text field contains 400 characters without spacing - this can be adjusted to your needs by replacing the text with the desired amount of characters
 
 ### Colours
-* The colours used in the input field component should not be changed 
+* The colours used in the input field component should not be changed (except for the input text changing to white to hide it, as mentioned above)
 
 ### Labels
-* When adding a label with a long character count, you can break up the text into 2 lines by hitting the enter key
+* When adding a label with a long character count, you can break up the text into 2+ lines by hitting the enter key
 
 
 ## Examples
