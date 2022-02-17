@@ -63,8 +63,8 @@ There are 2 types of input fields.
 
 ### Input fields
 * Select an input field width based on the estimated length of the user's response (the input field width provides a hint to users as to how much text to write) 
-    * For desktop input widths spanning 4, 5, or 6 columns, use 1 column on mobile
-    * For desktop input widths spanning 1, 2, or 3 columns, use 2 columns on mobile
+    * For desktop input widths spanning 4, 5, or 6 columns, use 2 columns on mobile
+    * For desktop input widths spanning 1, 2, or 3 columns, use 1 column on mobile
 * When a user needs to write paragraphs of text, use a text area field
 * Use one input field (rather than multiple fields) for numbers that have multiple sections (e.g., phone numbers, Social Security Numbers, or credit card numbers) 
 
