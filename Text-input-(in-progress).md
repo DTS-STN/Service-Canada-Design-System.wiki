@@ -58,17 +58,17 @@ There are 2 types of input fields.
 
 ## How to use
 
-**Labels**
+### Labels
 * Labels can span 8 columns long (~60 characters with no spaces) or less, regardless of the width of the input field
 
-**Input fields**
+### Input fields
 * Select an input field width based on the estimated length of the user's response (the input field width provides a hint to users as to how much text to write) 
     * For desktop input widths spanning 4, 5, or 6 columns, use 1 column on mobile
     * For desktop input widths spanning 1, 2, or 3 columns, use 2 columns on mobile
 * When a user needs to write paragraphs of text, use a text area field
 * Use one input field (rather than multiple fields) for numbers that have multiple sections (e.g., phone numbers, Social Security Numbers, or credit card numbers) 
 
-**Form layout**
+### Form layout
 * Use a horizontal layout (a single column) for your text input fields so users can read the form in a straight line down the page
     *  The exception to this is when using 2 smaller width input fields that are related to each other, such as credit card expiry date and security code
 
