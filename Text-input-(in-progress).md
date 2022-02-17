@@ -63,24 +63,22 @@ There are 2 types of input fields.
     * For desktop input widths spanning 1, 2, or 3 columns, use 2 columns on mobile
 * When a user needs to write paragraphs of text, use a text area field
 * Use one input field (rather than multiple fields) for numbers that have multiple sections (e.g., phone numbers, Social Security Numbers, or credit card numbers) 
-* 
+* Use a horizontal layout (a single column) for your text input fields so users can read the form in a straight line down the page
+    *  The exception to this is when using 2 smaller width input fields that are related to each other, such as credit card expiry date and security code
 
-## Customizing cards
-### Content/sections
-* The card content can be customized to your needs by removing sections that are not needed (e.g., if you don't need a label, remove the label layer in the component)
-* For cards with no title link, use either the divider line or an image/illustration, not both
 
-### Card width
+## Customizing text input fields
+### Text
 * Card width can be customized to your needs by dragging the component in or out to increase or decrease the width
   * Ensure you are using the [grid system](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints) to size your cards
   * Use a maximum of 3 cards per row for desktop designs
   * See the below examples for more information 
 
 ### Colours
-* The colours used in the card component should not be changed 
+* The colours used in the input field component should not be changed 
 
 ### Labels
-* When adding a label with a long character count, ensure you have at least 24px of white space between the left side of the label and the left edge of the card by breaking the text into 2 lines.
+* When adding a label with a long character count, you can break up the text into 2 lines by hitting the enter key
 
 
 ## Examples
