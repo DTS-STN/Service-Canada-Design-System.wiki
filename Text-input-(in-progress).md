@@ -93,8 +93,5 @@ There are 2 types of input fields.
 ### Mobile
 
 
-## Accessibility
-When developing a page that uses cards, update the heading level based on the content of your page to make sure card headings are in the correct order. For more information on Headings, view the [typography section](https://github.com/DTS-STN/DECD-Design-System/wiki/Typography).
-
 ## How we created this component - 4A Assessment
-We added the cards component to the Extended GC Design library - DECD as it did not exist in the Canada.ca design system. We started with the [Context-specific features pattern](https://design.canada.ca/common-design-patterns/feature-tiles.html) from the Canada.ca design system, which is the only card-type component. Based on our teams needs, we added in relevant sections to the card component as needed.
+We added the text input component to the Extended GC Design library - DECD as it did not exist in the Canada.ca design system. We conducted research on best practices and designed with accessibility at the forefront. 
