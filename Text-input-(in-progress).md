@@ -39,7 +39,7 @@ There are 2 types of input fields.
 
 * For longer text inputs that go past one line
 * For desktop there are 3 widths to choose from
-* For mobile there are 2 widths to choose from
+* For mobile there is 1 width only
 * Each variation has a focused/active state as well
 
 **Desktop text area fields**
