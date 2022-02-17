@@ -78,6 +78,7 @@ There are 2 types of input fields.
 * For text fields (one-line fields), the text in the field can be removed by deleting the text, rather than deleting the text layer
 * For text areas (multi-line fields), the text in the field can be hidden by changing the text color to white 
     * Don't delete the text, as the size of the input area will decrease as well 
+* For text areas, the text field contains 400 characters without spacing - this can be adjusted to your needs by replacing the text with the desired amount of characters
 
 ### Colours
 * The colours used in the input field component should not be changed 
