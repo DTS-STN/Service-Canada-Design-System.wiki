@@ -68,11 +68,10 @@ There are 2 types of input fields.
 
 
 ## Customizing text input fields
-### Text
-* Card width can be customized to your needs by dragging the component in or out to increase or decrease the width
-  * Ensure you are using the [grid system](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids--Responsive-breakpoints) to size your cards
-  * Use a maximum of 3 cards per row for desktop designs
-  * See the below examples for more information 
+### Text inside the input field
+* For text fields (one-line fields), the text in the field can be removed by deleting the text, rather than deleting the text layer
+* For text areas (multi-line fields), the text in the field can be hidden by changing the text color to white 
+    * Don't delete the text, as the size of the input area will decrease as well 
 
 ### Colours
 * The colours used in the input field component should not be changed 
