@@ -15,3 +15,4 @@ Check out the [Canada.ca design system](https://design.canada.ca/common-design-p
 * Limiting each breadcrumb item to 28 characters and below ensures the breadcrumb will not break onto two lines in mobile.
 
 # How we created this component - 4A Assessment
+We imported the breadcrumb trail from [Core GC Design Library ](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=142%3A0) and altered it by moving the chevron to the end of a breadcrumb rather than the beginning
