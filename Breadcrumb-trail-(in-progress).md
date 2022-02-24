@@ -10,7 +10,7 @@ Check out the [Canada.ca design system](https://design.canada.ca/common-design-p
 
 ## How to use
 
-* Breadcrumbs should be a maximum of 28 characters to avoid the need for a ellipses. 
+* Breadcrumbs should be a maximum of 28 characters to avoid the need for an ellipses. 
 * A breadcrumb item should not break between two lines. 
 * Limiting each breadcrumb item to 28 characters ensures the breadcrumb will not break onto two lines in mobile.
 
