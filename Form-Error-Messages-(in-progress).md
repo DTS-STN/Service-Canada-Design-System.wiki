@@ -11,13 +11,18 @@ IMAGE
 # Usage 
 
 ## When to use
-Always include error messages when an error occurs. 
+Always include error messages when an error occurs at the text input field. 
+
+## When not to use
 
 ## How to use
 * Error messages should be summarized at the top of the page in the following format: **Error number: Summary of error**
 * Error messages should always be indicated at each field with an explanation of how to fix the problem. 
 
 Use the following statements for error messages: 
+
+If an input is missing: 
+[Field] is required. 
 
 INSERT
 
