@@ -1,4 +1,4 @@
-Text inputs allow users to enter information.
+Text inputs allow users to enter information. Text inputs can be accompanied by information pop ups (naming) and error messages. 
 
 # Overview 
 
