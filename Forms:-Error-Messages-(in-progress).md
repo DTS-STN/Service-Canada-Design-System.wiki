@@ -28,6 +28,8 @@ Errors are displayed in an error summary at the top of the form and under each i
 * Error messages always contain the icon and are displayed in red.  
 * Error message should explain how the user can fix the issue. 
 
+## Writing error messages 
+
 Use the following statements for error messages: 
 
 If an input is missing:
