@@ -1,8 +1,8 @@
-Form error messages inform users that there is a validation error with the information they have entered. 
+Form error messages inform users that there is a validation error with the information they have provided.
 
 # Overview 
 
-Errors are displayed in an error summary at the top of the form and at each input field where an error has occurred.
+Errors are displayed in an error summary at the top of the form and under each input field where an error has occurred.
 
 IMAGE 
 
@@ -37,12 +37,11 @@ If the input does not meet the specified criteria:
 If the input is not valid: 
 A valid *input* is required for [field].  
 
-INSERT
-
 If the error message you are looking for does not belong in the list above, remember these best practices when writing error messages: 
 * Use clear and concise language. 
 * Explain how to fix the error. 
 * Don’t blame the user. 
 * Use a positive and polite tone. 
 
- 
+# Accessibility
+* At the input field error include the word "Error" before each explanation so that screen readers will read "Error: explanation of error."
