@@ -1,4 +1,4 @@
-An information expander is used to provide users more information, help or details when filling out a form field. 
+An information accordion is used to provide users more information, help or details when filling out a form field. 
 
 # Overview
 
@@ -10,12 +10,12 @@ An information expander is used to provide users more information, help or detai
 
 # Usage 
 ## When to use 
-* Use the information expander when users may need more details or help. For example: explaining where to find a piece of information on their identification. 
+* Use the information accordion when users may need more details or help answering a form input. For example: explaining where to find a piece of information on their identification. 
 * If a field input must meet certain criteria you can include it in the information expander. For example: password requirements. 
 
 ## When not to use
-* Do not use the form information expander in other components. 
-* Do not use the information expander to supply additional content with in the form. Only provide details about the form field. 
+* Do not use the form information accordion in other components. 
+* Do not use the information expander to supply additional content within the form. Only provide details about the form field. 
 
 ## How to use 
 * Only use one information expander per form field. 
@@ -24,4 +24,5 @@ An information expander is used to provide users more information, help or detai
 
 # Related Components 
 Expand/ collapse 
-Alerts 
+
+[Alerts](https://github.com/DTS-STN/DECD-Design-System/wiki/Alerts) 
