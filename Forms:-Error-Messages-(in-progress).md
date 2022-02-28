@@ -38,7 +38,7 @@ Use the following statements for error messages:
 
 **If the format is incorrect:**
  
-Enter [Field] in format [insert example of correct format}.
+Enter [Field] in format [insert example of correct format].
 
 **If the input does not meet the specified criteria:** 
 
