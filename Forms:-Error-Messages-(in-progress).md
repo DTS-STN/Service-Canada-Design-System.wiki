@@ -38,21 +38,21 @@ If an input is missing:
 
 If the format is incorrect:
  
-Enter [Field] in format *insert example of correct format*
+Enter [Field] in format **insert example of correct format**
 
 If the input does not meet the specified criteria: 
 
-[Field] must include *enter criteria*
+[Field] must include **enter criteria**
 
 If the input is not valid: 
 
-A valid *input* is required for [field].  
+A valid **input** is required for [field].  
 
 If the error message you are looking for does not belong in the list above, remember these best practices when writing error messages: 
 * Use clear and concise language. 
 * Explain how to fix the error. 
 * Don’t blame the user. 
-* Use a positive and polite tone. 
+* Use a polite tone. 
 
 # Accessibility
 * At the input field error include the word "Error" before each explanation so that screen readers will read "Error: explanation of error."
