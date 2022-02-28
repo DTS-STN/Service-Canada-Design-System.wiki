@@ -26,3 +26,5 @@ An information accordion is used to provide users more information, help or deta
 Expand/ collapse 
 
 [Alerts](https://github.com/DTS-STN/DECD-Design-System/wiki/Alerts) 
+
+# How we created this component- 4A assessment
