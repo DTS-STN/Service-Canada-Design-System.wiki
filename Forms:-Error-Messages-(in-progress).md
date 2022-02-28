@@ -11,18 +11,31 @@ IMAGE
 # Usage 
 
 ## When to use
-Always include error messages when an error occurs at the text input field. 
+* Always include error messages when an error occurs at the text input field that the user can fix. 
 
 ## When not to use
+* Do not tell users they are not eligible in an error message.
+* Do not use error messages to tell the user there is a problem they cannot fix.
 
 ## How to use
 * Error messages should be summarized at the top of the page in the following format: **Error number: Summary of error**
-* Error messages should always be indicated at each field with an explanation of how to fix the problem. 
+* Error messages should always be indicated at each field under the input field. 
+* Error messages always contain the icon and are displayed in red.  
+* Error message should explain how the user can fix the issue. 
 
 Use the following statements for error messages: 
 
 If an input is missing: 
-[Field] is required. 
+[Field] is required.
+
+If the format is incorrect: 
+Enter [Field] in format *insert example of correct format*
+
+If the input does not meet the specified criteria: 
+[Field] must include *enter criteria*
+
+If the input is not valid: 
+A valid *input* is required for [field].  
 
 INSERT
 
