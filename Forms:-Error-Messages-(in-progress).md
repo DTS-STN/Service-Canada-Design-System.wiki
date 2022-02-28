@@ -55,7 +55,7 @@ If the error message you are looking for does not belong in the list above, reme
 * Use a polite tone. 
 
 # Accessibility
-* At the input field error include the word "Error" before each explanation so that screen readers will read "Error: explanation of error."
+At the input field error include the word "Error" before each explanation so that screen readers will read "Error: explanation of error."
 
 # Related components 
 If there is an error with the page and not the input provided by the user see [HTTP Error Pages](https://github.com/DTS-STN/DECD-Design-System/wiki/HTTP-Error-Pages)
