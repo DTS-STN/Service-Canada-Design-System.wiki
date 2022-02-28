@@ -1,0 +1,14 @@
+An information expander is used to provide users more information, help or details when filling out a form field. 
+
+# Overview
+
+## Closed
+
+## Expanded
+
+# Usage 
+## When to use 
+* Use the information expander when users may need more details or help. For example: explaining where to find a piece of information on their identification. 
+* If a field input must meet certain criteria you can include it in the information expander. For example: password requirements. 
+
+## When not to use
