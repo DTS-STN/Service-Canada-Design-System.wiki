@@ -17,6 +17,11 @@ An information expander is used to provide users more information, help or detai
 * Do not use the form information expander in other components. 
 * Do not use the information expander to supply additional content with in the form. Only provide details about the form field. 
 
+## How to use 
+* Only use one information expander per form field. 
+* Keep the information expander content to less than 100 characters.
+* Provide a link if more information is required.  
+
 # Related Components 
 Expand/ collapse 
 Alerts 
