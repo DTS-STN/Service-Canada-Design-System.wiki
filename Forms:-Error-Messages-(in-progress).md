@@ -25,7 +25,7 @@ Errors are displayed in an error summary at the top of the form and under each i
 ## How to use
 * Error messages should be summarized at the top of the page in the following format: **Error number: Summary of error**
 * Error messages should always be indicated at each field under the input field. 
-* Error messages always contain the icon and are displayed in red.  
+* Error messages always contain the alert icon and be displayed in red.  
 * Error message should explain how the user can fix the issue. 
 
 ## Writing error messages 
