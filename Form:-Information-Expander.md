@@ -3,8 +3,10 @@ An information expander is used to provide users more information, help or detai
 # Overview
 
 ## Closed
+![Information expander- closed](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Information%20expander-%20closed.png)
 
 ## Expanded
+![Information expander- expanded](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Information%20Expander-%20expanded.png)
 
 # Usage 
 ## When to use 
