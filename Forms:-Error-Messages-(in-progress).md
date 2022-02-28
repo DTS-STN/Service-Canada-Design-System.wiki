@@ -4,9 +4,13 @@ Form error messages inform users that there is a validation error with the infor
 
 Errors are displayed in an error summary at the top of the form and under each input field where an error has occurred.
 
-IMAGE 
+## Desktop
 
-IMAGE 
+![Form error messages mobile](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Form%20example%20errors%20desktop%20(1).png)
+
+## Mobile
+
+![Form error messages mobile](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Form%20example%20errors%20mobile.png)
 
 # Usage 
 
@@ -25,16 +29,20 @@ IMAGE
 
 Use the following statements for error messages: 
 
-If an input is missing: 
+If an input is missing:
+ 
 [Field] is required.
 
-If the format is incorrect: 
+If the format is incorrect:
+ 
 Enter [Field] in format *insert example of correct format*
 
 If the input does not meet the specified criteria: 
+
 [Field] must include *enter criteria*
 
 If the input is not valid: 
+
 A valid *input* is required for [field].  
 
 If the error message you are looking for does not belong in the list above, remember these best practices when writing error messages: 
@@ -45,3 +53,6 @@ If the error message you are looking for does not belong in the list above, reme
 
 # Accessibility
 * At the input field error include the word "Error" before each explanation so that screen readers will read "Error: explanation of error."
+
+# Related components 
+If there is an error with the page and not the input provided by the user see [HTTP Error Pages](https://github.com/DTS-STN/DECD-Design-System/wiki/HTTP-Error-Pages)
