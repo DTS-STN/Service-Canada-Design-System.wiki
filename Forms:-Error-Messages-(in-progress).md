@@ -38,11 +38,11 @@ If an input is missing:
 
 If the format is incorrect:
  
-Enter [Field] in format **insert example of correct format**
+Enter [Field] in format **insert example of correct format.**
 
 If the input does not meet the specified criteria: 
 
-[Field] must include **enter criteria**
+[Field] must include **enter criteria.**
 
 If the input is not valid: 
 
