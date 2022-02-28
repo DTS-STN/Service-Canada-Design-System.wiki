@@ -14,3 +14,9 @@ An information expander is used to provide users more information, help or detai
 * If a field input must meet certain criteria you can include it in the information expander. For example: password requirements. 
 
 ## When not to use
+* Do not use the form information expander in other components. 
+* Do not use the information expander to supply additional content with in the form. Only provide details about the form field. 
+
+# Related Components 
+Expand/ collapse 
+Alerts 
