@@ -15,7 +15,8 @@ Errors are displayed in an error summary at the top of the form and under each i
 # Usage 
 
 ## When to use
-* Always include error messages when an error occurs at the text input field that the user can fix. 
+* Always include error messages when an error occurs that the user can fix. 
+* Always include an error message summary at the top of the page and error messages at each text input field with an error.
 
 ## When not to use
 * Do not tell users they are not eligible in an error message.
