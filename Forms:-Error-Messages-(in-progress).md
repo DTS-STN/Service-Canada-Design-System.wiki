@@ -32,21 +32,21 @@ Errors are displayed in an error summary at the top of the form and under each i
 
 Use the following statements for error messages: 
 
-If an input is missing:
+**If an input is missing:**
  
 [Field] is required.
 
-If the format is incorrect:
+**If the format is incorrect:**
  
-Enter [Field] in format **insert example of correct format.**
+Enter [Field] in format [insert example of correct format}.
 
-If the input does not meet the specified criteria: 
+**If the input does not meet the specified criteria:** 
 
-[Field] must include **enter criteria.**
+[Field] must include [enter criteria].
 
-If the input is not valid: 
+**If the input is not valid:**
 
-A valid **input** is required for [field].  
+A valid [enter input] is required for [field].  
 
 If the error message you are looking for does not belong in the list above, remember these best practices when writing error messages: 
 * Use clear and concise language. 
