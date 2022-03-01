@@ -4,15 +4,12 @@ Large checkboxes and radio buttons are easier to select and use, particularly on
 
 # Overview
 ![Checkboxes and radio button states](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Checkboxes%20and%20radio%20buttons%20states.png)
+
 ## Checkboxes
 Checkboxes consist of a label and the checkbox (selection) options.
 
-INSERT IMAGES
-
 ## Radio buttons
 Radio buttons consist of a label and the radio button (selection) options.
-
-INSERT IMAGES
 
 ## Labels
 There are 2 types of labels.
