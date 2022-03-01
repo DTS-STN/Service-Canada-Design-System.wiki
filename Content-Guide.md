@@ -66,7 +66,7 @@ The official page includes the following:
 * Make sure that links work
 * Linking to non-government content
 
-A more comprehensive Content Management Toolkit is being developed, and is expected to be shared in mid-January 2022. If you have questions, please contact Isabelle Waltzing.
+For more information view the [Content Management Toolkit](https://014gc.sharepoint.com/sites/DECD/SitePages/Content-Management-Toolkit.aspx?xsdata=MDN8MDF8fGYzOWFmMTY5YTcwNTRhYTE4OTU5YmFiYTZiMjI4NDUyfDllZDU1ODQ2OGE4MTQyNDZhY2Q4YjFhMDFhYmZjMGQxfDF8MHw2Mzc4MTMwOTY4ODk3MjczNTl8R29vZHxWR1ZoYlhOVFpXTjFjbWwwZVZObGNuWnBZMlY4ZXlKV0lqb2lNQzR3TGpBd01EQWlMQ0pRSWpvaVYybHVNeklpTENKQlRpSTZJazkwYUdWeUlpd2lWMVFpT2pFeGZRPT0%3D&sdata=QTF6ZnZ6K0cxNVV3KzdGSlkwcTFXaTExc1phNzk0a2QySTRuMVJXbTExUT0%3D&ovuser=9ed55846-8a81-4246-acd8-b1a01abfc0d1%2Chana.nagel%40hrsdc-rhdcc.gc.ca). If you have questions, please contact the Content Management team. 
 
 # 4A Assessment 
 **Accept** unless additional language on Service Canada is required
