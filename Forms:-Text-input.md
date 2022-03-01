@@ -1,12 +1,11 @@
-Text inputs allow users to enter information. Text inputs can be accompanied by information pop-ups (naming) and error messages. 
-
-**Please see the [form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template) to get started with creating your own forms and error messages.**
+* Text inputs allow users to enter information. 
+* Text inputs can be accompanied by information pop-ups (naming) and error messages. 
+* **Please see the [form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template) to get started with creating your own forms and error messages.**
 
 # Overview 
 
-At its core, a text input consists of a label and the input field/text area.
-
-A text input also consists of an [information icon and accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion) and an [inline error message](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages).
+* At its core, a text input consists of a label and the input field/text area.
+* A text input also consists of an [information icon and accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion) and an [inline error message](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages).
 
 ### Desktop
 
