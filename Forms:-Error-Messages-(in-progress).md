@@ -2,7 +2,7 @@ Form error messages inform users that there is a validation error with the infor
 
 # Overview 
 
-Errors are displayed in an error summary at the top of the form and under each input field where an error has occurred. Please see the [FORM TEMPLATES] to get started with creating your own forms and error messages. 
+Errors are displayed in an error summary at the top of the form and under each input field where an error has occurred. **Please see the [FORM TEMPLATES] to get started with creating your own forms and error messages. **
 
 ## Desktop
 
