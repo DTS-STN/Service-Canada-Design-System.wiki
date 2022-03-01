@@ -1,6 +1,6 @@
-Form error messages inform users that there is a validation error with the information they have provided.
+* Form error messages inform users that there is a validation error with the information they have provided.
 
-**Please see the [form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template) to get started with creating your own forms and error messages.**
+* **Please see the [form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template) to get started with creating your own forms and error messages.**
 
 # Overview 
 
