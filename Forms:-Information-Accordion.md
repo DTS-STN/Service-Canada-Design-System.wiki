@@ -1,3 +1,4 @@
+**IN PROGRESS**
 An information accordion is used to provide users more information, help or details when filling out a form field. 
 
 # Overview
