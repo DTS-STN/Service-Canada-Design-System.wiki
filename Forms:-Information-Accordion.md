@@ -24,6 +24,10 @@ INSERT IMAGE
 * Keep the information expander content to less than 100 characters.
 * Provide a link if more information is required.  
 
+## Customizing the information accordion
+* For information text with a long character count, you can break up the text into 2+ lines by hitting the enter key.
+* Otherwise, information accordions should not be changed - please maintain style and colours. 
+
 # Related Components 
 Expand/ collapse 
 
