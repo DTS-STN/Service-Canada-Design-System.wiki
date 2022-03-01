@@ -106,7 +106,7 @@ There are 2 types of input fields.
 
 ### Mobile
 
-INSERT IMAGE
+![mobile form example](https://github.com/DTS-STN/DECD-Design-System/blob/87d10eede0fa508604061401d431bc58a1cfdbb6/src/assets/wiki_images/Examples%20-%20mobile%20(3).png)
 
 ## How we created this component - 4A Assessment
 We added the text input component to the Extended GC Design library - DECD as it did not exist in the Canada.ca design system. We conducted research on best practices and designed with accessibility at the forefront. 
