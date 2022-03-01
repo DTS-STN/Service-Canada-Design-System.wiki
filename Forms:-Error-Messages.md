@@ -4,7 +4,7 @@
 
 # Overview 
 
-Errors are displayed in an error summary at the top of the form and under each input field where an error has occurred. 
+* Errors are displayed in an error summary at the top of the form and under each input field where an error has occurred. 
 
 ## Desktop
 
