@@ -5,10 +5,12 @@
 # Overview
 
 ## Checkboxes
-Checkboxes consist of a label and the checkbox (selection) options.
+* At its core, a checkbox field consists of a label and the checkbox (selection) options.
+* It also consists of an [information icon and accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion) and an [inline error message](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages). 
 
 ## Radio buttons
-Radio buttons consist of a label and the radio button (selection) options.
+* At its core, a radio button consists of a label and the radio button (selection) options.
+* It also consists of an [information icon and accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion) and an [inline error message](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages). 
 
 ## Labels
 There are 2 types of labels.
