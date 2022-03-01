@@ -18,11 +18,11 @@ There are 2 types of labels.
  
 ### **1. A label indicating a required input field**
 
-![required input label](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DRequired.png)
+INSERT IMAGE
 
 ### **2. A label indicating an optional input field**
 
-![optional input label](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DOptional.png)
+INSERT IMAGE
 
 ## Input fields
 There are 2 types of input fields.
