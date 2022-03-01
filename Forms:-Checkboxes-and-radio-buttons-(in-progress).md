@@ -1,6 +1,6 @@
 Checkboxes and radio buttons are form controls. They help people select an answer to a question or confirm completion.
 
-**Please see the [FORM TEMPLATES] to get started with creating your own forms and error messages.**
+**Please see the [form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template) to get started with creating your own forms and error messages.**
 
 # Overview
 
