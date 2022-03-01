@@ -8,11 +8,11 @@ Errors are displayed in an error summary at the top of the form and under each i
 
 ## Desktop
 
-![Form error messages mobile](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Form%20example%20errors%20desktop%20(1).png)
+![Form error messages desktop](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Form%20example%20errors%20desktop%20(wiki).png)
 
 ## Mobile
 
-![Form error messages mobile](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Form%20example%20errors%20mobile.png)
+![Form error messages mobile](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Form%20example%20errors%20mobile%20(wiki).png)
 
 # Usage 
 
