@@ -2,6 +2,7 @@
 An information accordion is used to provide users more information, help or details when filling out a form field. 
 
 # Overview
+Please see the [FORM TEMPLATES] to get started with creating your own forms and error messages.
 
 ## Closed
 INSERT IMAGE
