@@ -1,4 +1,3 @@
-**IN PROGRESS**
 An information accordion is used to provide users more information, help or details when filling out a form field. 
 
 **Please see the [form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template) to get started with creating your own forms and error messages.**
