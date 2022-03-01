@@ -2,8 +2,9 @@ Checkboxes and radio buttons are form controls. They help people select an answe
 
 Large checkboxes and radio buttons are easier to select and use, particularly on mobile devices.
 
+**Please see the [FORM TEMPLATES] to get started with creating your own forms and error messages.**
+
 # Overview
-Please see the [FORM TEMPLATES] to get started with creating your own forms and error messages.
 
 ## Checkboxes
 Checkboxes consist of a label and the checkbox (selection) options.
