@@ -1,8 +1,6 @@
 All public-facing Government of Canada content is available in both official languages, at a minimum. A language toggle link in the global site header gives people access to the corresponding page in the other official language.
 
-# Overview 
-
-#Usage 
+# Usage 
 Check out the [Canada.ca design system pattern](https://design.canada.ca/common-design-patterns/language-toggle.html) to when and how to use the language toggle. 
 
 # How we created this component - 4A Assessment 
