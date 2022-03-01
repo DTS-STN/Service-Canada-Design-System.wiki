@@ -11,6 +11,8 @@ There are 4 error page types as follows:
 * Error 503 - Service unavailable 
 
 For more information about these errors, please visit [this link about error codes.](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+# Related components 
+[Form error messages](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages-(in-progress))
 
 # 4A Assessment
 We altered 4 main existing error pages in the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=1126%3A215), by creating versions for both the authenticated and non-authenticated spaces, using the proposed Service Canada headers. We also changed the text under 'What next' to link to either the Service Canada homepage (non-authenticated space) or the My Service Canada Account dashboard (authenticated space). 
