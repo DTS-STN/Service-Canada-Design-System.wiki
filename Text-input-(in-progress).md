@@ -9,10 +9,12 @@ At its core, a text input consists of a label and the input field/text area.
 A text input also consists of an information icon and accordion [insert link] and an error message summary [insert link].
 
 ### Desktop
-INSERT IMAGE
+
+![form input](https://github.com/DTS-STN/DECD-Design-System/blob/f42bed8007e84b79bb41a3b22e488d7151020fad/src/assets/wiki_images/Form%20input%20and%20label%20-%20Desktop%20(1).png)
 
 ### Mobile
-INSERT IMAGE
+
+![form input mobile](https://github.com/DTS-STN/DECD-Design-System/blob/f42bed8007e84b79bb41a3b22e488d7151020fad/src/assets/wiki_images/Form%20input%20and%20label%20-%20Mobile.png)
 
 
 ## Labels
