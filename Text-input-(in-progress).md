@@ -1,6 +1,6 @@
 Text inputs allow users to enter information. Text inputs can be accompanied by information pop-ups (naming) and error messages. 
 
-**Please see the [FORM TEMPLATES] to get started with creating your own forms and error messages.**
+**Please see the [form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template) to get started with creating your own forms and error messages.**
 
 # Overview 
 
