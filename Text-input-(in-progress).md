@@ -2,11 +2,22 @@ Text inputs allow users to enter information. Text inputs can be accompanied by 
 
 # Overview 
 
-A text input consists of a label, an information icon and accordion, a text input field/text area, and an error message summary.
-
 At its core, a text input consists of a label and the input field/text area.
 
-![form input](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Form%20input%20and%20label%20-%20Desktop.png)
+## Desktop
+INSERT IMAGE
+
+## Mobile
+INSERT IMAGE
+
+A text input also consists of an information icon and accordion [insert link] and an error message summary [insert link].
+
+## Desktop
+INSERT IMAGE
+
+## Mobile
+INSERT IMAGE
+
 
 ## Labels
 There are 2 types of labels.
