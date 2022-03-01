@@ -64,3 +64,4 @@ At the input field error include the word "Error" before each explanation so tha
 If there is an error with the page and not the input provided by the user see [HTTP Error Pages](https://github.com/DTS-STN/DECD-Design-System/wiki/HTTP-Error-Pages)
 
 # How we created this component- 4A assessment
+We added this component to the Extended GC Design Library - DECD, as it did not exist in the canada.ca design system or the Core GC Design Library. We followed best practices and aligned with existing canada.ca patterns to create this component. 
