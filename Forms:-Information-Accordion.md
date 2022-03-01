@@ -6,8 +6,7 @@ An information accordion is used to provide users more information, help or deta
 # Overview
 
 ## Closed
-https://github.com/DTS-STN/DECD-Design-System/blob/cbb11882cfb8053de7158c79af68789a700c20df/src/assets/wiki_images/Accordion%20closed.png
-
+![Closed accordion](https://github.com/DTS-STN/DECD-Design-System/blob/cbb11882cfb8053de7158c79af68789a700c20df/src/assets/wiki_images/Accordion%20closed.png)
 
 ## Expanded
 INSERT IMAGE
