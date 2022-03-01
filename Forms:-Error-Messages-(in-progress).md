@@ -29,7 +29,8 @@ Errors are displayed in an error summary at the top of the form and under each i
 * Error message should explain how the user can fix the issue. 
 
 ## Customizing error messages
-* Error messages should not be customized - please maintain the styling and colours. 
+* When adding error text with a long character count, you can break up the text into 2+ lines by hitting the enter key
+* Otherwise, error messages should not be customized - please maintain the styling and colours. 
 
 ## Writing error messages 
 
