@@ -1,4 +1,5 @@
-Text inputs allow users to enter information. Text inputs can be accompanied by information pop ups (naming) and error messages. 
+Text inputs allow users to enter information. Text inputs can be accompanied by information pop-ups (naming) and error messages. 
+**Please see the [FORM TEMPLATES] to get started with creating your own forms and error messages.**
 
 # Overview 
 
