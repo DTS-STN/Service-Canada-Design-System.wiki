@@ -9,10 +9,12 @@ The links in the breadcrumb trail are not intended to reflect the path by which 
 Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/breadcrumb-trail.html) to learn when and how to use the breadcrumb trail.
 
 ## How to use
+* For long title pages, shorten the bread crumb to 28 characters or less. 
+* Breadcrumbs should be a maximum of 28 characters to avoid the breadcrumb wrapping onto a second line in mobile. 
+* Do not use an ellipses to shorten breadcrumbs. 
 
-* Breadcrumbs should be a maximum of 28 characters to avoid the need for an ellipses. 
-* A breadcrumb item should not break between two lines. 
-* Limiting each breadcrumb item to 28 characters ensures the breadcrumb will not break onto two lines in mobile.
+# Accessibility 
+Do not use an ellipses for long breadcrumbs. Using an ellipses does not meet [WCAG standards. ](https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html) 
 
 # How we created this component - 4A Assessment
 We imported the breadcrumb trail from [Core GC Design Library ](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=142%3A0) and altered it by moving the chevron to the end of a breadcrumb rather than the beginning.
