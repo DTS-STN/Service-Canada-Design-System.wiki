@@ -28,6 +28,9 @@ Errors are displayed in an error summary at the top of the form and under each i
 * Indicate the error message under its respective input field – whether text input, text area, checkboxes, or radio buttons.
 * Error message should explain how the user can fix the issue. 
 
+## Customizing error messages
+* Error messages should not be customized - please maintain the styling and colours. 
+
 ## Writing error messages 
 
 Use the following statements for error messages: 
