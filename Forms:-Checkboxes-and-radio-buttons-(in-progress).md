@@ -14,10 +14,13 @@ Radio buttons consist of a label and the radio button (selection) options.
 There are 2 types of labels.
  
 ### **1. A label indicating a required input field**
-INSERT IMAGE
+
+![required label](https://github.com/DTS-STN/DECD-Design-System/blob/6a02a3a470e7132c8461c36fe86b182f2cff08f1/src/assets/wiki_images/Input%20label%20-%20required.png)
+
 
 ### **2. A label indicating an optional input field**
-INSERT IMAGE
+
+![Optional label](https://github.com/DTS-STN/DECD-Design-System/blob/6a02a3a470e7132c8461c36fe86b182f2cff08f1/src/assets/wiki_images/Input%20label%20-%20optional.png)
 
 
 # Usage 
