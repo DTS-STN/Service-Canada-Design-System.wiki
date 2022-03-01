@@ -14,6 +14,17 @@ Radio buttons consist of a label and the radio button (selection) options.
 
 INSERT IMAGES
 
+## Labels
+There are 2 types of labels.
+ 
+### **1. A label indicating a required input field**
+
+![required input label](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DRequired.png)
+
+### **2. A label indicating an optional input field**
+
+![optional input label](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Type%3DOptional.png)
+
 # Usage 
 Check out the [Canada.ca design system pattern](https://design.canada.ca/common-design-patterns/checkboxes-radio-buttons.html) to learn when to use and how to implement checkboxes and radio buttons. 
 
