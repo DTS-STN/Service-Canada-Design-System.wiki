@@ -3,6 +3,7 @@ Text inputs allow users to enter information. Text inputs can be accompanied by 
 # Overview 
 
 At its core, a text input consists of a label and the input field/text area.
+
 A text input also consists of an information icon and accordion [insert link] and an error message summary [insert link].
 
 ### Desktop
