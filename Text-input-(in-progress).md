@@ -4,18 +4,18 @@ Text inputs allow users to enter information. Text inputs can be accompanied by 
 
 At its core, a text input consists of a label and the input field/text area.
 
-## Desktop
+### Desktop
 INSERT IMAGE
 
-## Mobile
+### Mobile
 INSERT IMAGE
 
 A text input also consists of an information icon and accordion [insert link] and an error message summary [insert link].
 
-## Desktop
+### Desktop
 INSERT IMAGE
 
-## Mobile
+### Mobile
 INSERT IMAGE
 
 
