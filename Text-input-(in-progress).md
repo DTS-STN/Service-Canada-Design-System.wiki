@@ -100,7 +100,7 @@ There are 2 types of input fields.
 
 ### Desktop
 
-INSERT IMAGE
+![desktop form example](https://github.com/DTS-STN/DECD-Design-System/blob/f42bed8007e84b79bb41a3b22e488d7151020fad/src/assets/wiki_images/Examples%20-%20desktop%20(2).png)
 
 ### Mobile
 
