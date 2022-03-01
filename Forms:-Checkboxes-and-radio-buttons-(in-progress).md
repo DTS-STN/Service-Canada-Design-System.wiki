@@ -4,6 +4,14 @@ Large checkboxes and radio buttons are easier to select and use, particularly on
 
 # Overview
 
+## Checkboxes
+Checkboxes consist of a label and the checkbox (selection) options.
+
+INSERT IMAGES
+
+## Radio buttons
+Radio buttons consist of a label and the radio button (selection) options.
+
 INSERT IMAGES
 
 # Usage 
