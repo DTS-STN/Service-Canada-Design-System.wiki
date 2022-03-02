@@ -10,6 +10,7 @@ The Extended GC Design Library - DECD contains a form template that can be custo
 
 ## Customizing the review and submit form template
 * Spacing is set up using auto-layout, with 24 px between each question and response pair – this spacing can be customized if needed, as we do not have specific spacing requirements.
+* Colours and styles should not be changed. 
 
 
 # 4A Assessment 
