@@ -43,5 +43,6 @@ There are 2 types of labels.
 ## Customizing checkbox and radio button fields
 * The maximum amount of options you can provide is [INSERT #]
     * Remove any additional options if you need less than this amount
+* Colours and styles should not be changed
 
 # How we created this component- 4A assessment 
