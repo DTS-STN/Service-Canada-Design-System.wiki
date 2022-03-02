@@ -26,6 +26,13 @@ There are 2 types of labels.
 
 
 # Usage 
+
+## When to use
 Check out the [Canada.ca design system pattern](https://design.canada.ca/common-design-patterns/checkboxes-radio-buttons.html) to learn when to use and how to implement checkboxes and radio buttons. 
+
+## How to use
+
+### Labels
+* Labels can span 8 columns long (~60 characters with no spaces) or less, regardless of the width of the input field
 
 # How we created this component- 4A assessment 
