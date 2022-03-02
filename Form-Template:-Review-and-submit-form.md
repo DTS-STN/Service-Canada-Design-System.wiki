@@ -5,9 +5,11 @@ The Extended GC Design Library - DECD contains a form template that can be custo
 # Usage 
 
 ## How to use 
-* Delete any form elements you don't need
-* Duplicate any additional form elements you want to add
-* In the layers panel, unhide any elements you want to see, such as the information accordion 
+* Remove questions by deleting them
+* Add more questions by duplicating any existing ones
+
+## Customizing the review and submit form template
+* Spacing is set up using auto-layout, with 24 px between each question and response pair – this spacing can be customized if needed, as we do not have specific spacing requirements.
 
 
 # 4A Assessment 
