@@ -1,6 +1,6 @@
 **IN PROGRESS**
 # Overview 
-The Extended GC Design Library - DECD contains 2 form templates that can be customized to meet your needs, for both desktop and mobile.
+The Extended GC Design Library - DECD contains 2 [form templates](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=3653%3A12735) that can be customized to meet your needs, for both desktop and mobile.
 
 ## 1. Default form template  
 ### Desktop
