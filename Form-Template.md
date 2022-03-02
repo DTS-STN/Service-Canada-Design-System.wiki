@@ -1,6 +1,7 @@
 **IN PROGRESS**
 # Overview 
-The Extended GC Design Library - DECD contains 2 [form templates](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=3653%3A12735) that can be customized to meet your needs, for both desktop and mobile.
+* The Extended GC Design Library - DECD contains 2 [form templates](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=3653%3A12735) including text inputs, checkboxes, and radio buttons that can be customized to meet your needs, for both desktop and mobile.
+* There are also additional templates included from the [text input wiki page examples](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Text-input) that include text inputs only (not displayed here). 
 
 ## 1. Default form template  
 ### Desktop
