@@ -7,7 +7,10 @@ The Extended GC Design Library - DECD contains a form template that can be custo
 ## How to use 
 * Delete any form elements you don't need
 * Duplicate any additional form elements you want to add
-* In the layers panel, unhide any elements you want to see, such as the information accordion 
+* Replace text with your own (e.g., labels, options)
+* Change labels from required or optional as needed
+* Change state of input fields from default, focused, or error, as needed
+* In the layers panel, unhide any elements you want to see, such as the information accordion, or error message
 
 # 4A Assessment 
 We added this template to the Extended GC Design Library - DECD as a template did not currently exist. 
