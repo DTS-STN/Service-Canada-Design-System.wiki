@@ -1,5 +1,5 @@
 # Overview
-The Extended GC Design Library - DECD contains a form template that can be customized to meet your needs.
+The Extended GC Design Library - DECD contains a review and submit form template for both desktop and mobile that can be customized to meet your needs.
 
 
 # Usage 
