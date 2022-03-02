@@ -28,7 +28,8 @@ There are 2 types of labels.
 # Usage 
 
 ## When to use
-Check out the [Canada.ca design system pattern](https://design.canada.ca/common-design-patterns/checkboxes-radio-buttons.html) to learn when to use and how to implement checkboxes and radio buttons. 
+* In forms 
+* Anywhere a user would need to select one option (radio buttons) or multiple options (checkboxes)
 
 ## How to use
 
