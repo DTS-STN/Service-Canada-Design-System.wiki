@@ -36,7 +36,8 @@ There are 2 types of labels.
 
 ## How to use
 
-### Labels
-* Labels can span 8 columns long (~60 characters with no spaces) or less, regardless of the width of the input field
+### Labels and options
+* On desktop, text for labels and options (per checkbox/radio button) can span 8 columns long (~60 characters with no spaces) or less
+* * After 8 columns, press enter to break the text into 2 lines
 
 # How we created this component- 4A assessment 
