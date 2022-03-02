@@ -69,7 +69,7 @@ There are 2 types of input fields.
 ## How to use
 
 ### Labels
-* Labels can span 8 columns long (~60 characters with no spaces) or less, regardless of the width of the input field
+* On desktop, labels can span 8 columns long (~60 characters with no spaces) or less, regardless of the width of the input field
 
 ### Input fields
 * Select an input field width based on the estimated length of the user's response (the input field width provides a hint to users as to how much text to write) 
