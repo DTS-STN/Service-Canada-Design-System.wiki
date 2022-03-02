@@ -1,6 +1,11 @@
 # Overview
-The Extended GC Design Library - DECD contains a review and submit form template for both desktop and mobile that can be customized to meet your needs.
+The Extended GC Design Library - DECD contains a [review and submit form template](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=2796%3A11063) for both desktop and mobile that can be customized to meet your needs.
 
+## Desktop template
+![desktop template](https://github.com/DTS-STN/DECD-Design-System/blob/4cb48568622c8c09bb361a7097ef786a8a25d5fa/src/assets/wiki_images/Review%20and%20submit%20template%20-%20Desktop.png)
+
+## Mobile template
+![mobile template](https://github.com/DTS-STN/DECD-Design-System/blob/4cb48568622c8c09bb361a7097ef786a8a25d5fa/src/assets/wiki_images/Review%20and%20submit%20template%20-%20Mobile.png)
 
 # Usage 
 
