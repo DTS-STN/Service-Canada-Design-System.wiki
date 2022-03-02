@@ -31,8 +31,9 @@ For inclusivity purposes:
 * ensure icons are always accompanied by a visible text label.
 * avoid using icons with conflicting meanings.
 
-### Icon Libraries 
-If additional icons are required, designers can use icons from the [regular](https://fontawesome.com/search?s=regular) and [solid](https://fontawesome.com/search?s=solid) libraries from [Font Awesome.](https://fontawesome.com/icons) 
+## Customizing icons 
+* If additional icons are required, designers can use icons from the [regular](https://fontawesome.com/search?s=regular) and [solid](https://fontawesome.com/search?s=solid) libraries from [Font Awesome.](https://fontawesome.com/icons) 
+* Please do not use the Figma plugin for icons. 
 
 ## 4A Assessment 
 We **augmented** the Canada.ca Design System with best practices for icons and imported icons from the [Core GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1). We also **augmented** these icons by including a set of general use icons that are ready to be used in buttons, forms, etc.
