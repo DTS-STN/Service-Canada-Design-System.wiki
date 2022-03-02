@@ -9,13 +9,15 @@ The Extended GC Design Library - DECD contains 2 form templates that can be cust
 # Usage 
 
 ## How to use 
+* Refer to our guidance on [text input fields](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Text-input), [checkboxes and radio buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Checkboxes-and-radio-buttons), [information accordions](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion), and [form error messages](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages) for specific guidance on each component
+
+## Customizing the form templates
 * Delete any form elements you don't need
 * Duplicate any additional form elements you want to add
 * Replace text with your own (e.g., labels, options)
 * Change labels from required or optional as needed
 * Change state of input fields from default, focused, or error, as needed
 * In the layers panel, unhide any elements you want to see, such as the information accordion, or error message
-* Refer to our guidance on [text input fields](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Text-input), [checkboxes and radio buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Checkboxes-and-radio-buttons), [information accordions](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion), and [form error messages](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages) for specific guidance on each component
 
 # 4A Assessment 
 We added this template to the Extended GC Design Library - DECD as a template did not currently exist. 
