@@ -31,6 +31,9 @@ There are 2 types of labels.
 * In forms 
 * Anywhere a user would need to select one option (radio buttons) or multiple options (checkboxes)
 
+## When NOT to use
+* See the [Canada.ca guidelines](https://design.canada.ca/common-design-patterns/checkboxes-radio-buttons.html) for when not to use
+
 ## How to use
 
 ### Labels
