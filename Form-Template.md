@@ -3,8 +3,18 @@
 The Extended GC Design Library - DECD contains 2 form templates that can be customized to meet your needs, for both desktop and mobile.
 
 ## 1. Default form template  
+### Desktop
+![desktop form template](https://github.com/DTS-STN/DECD-Design-System/blob/4cb48568622c8c09bb361a7097ef786a8a25d5fa/src/assets/wiki_images/Form%20example%20desktop.png)
+
+### Mobile
+![mobile form template](https://github.com/DTS-STN/DECD-Design-System/blob/4cb48568622c8c09bb361a7097ef786a8a25d5fa/src/assets/wiki_images/Form%20example%20mobile.png)
 
 ## 2. Form template with errors
+### Desktop
+![desktop form template with errors](https://github.com/DTS-STN/DECD-Design-System/blob/4cb48568622c8c09bb361a7097ef786a8a25d5fa/src/assets/wiki_images/errors%20desktop.png)
+
+### Mobile
+![mobile form template with errors](https://github.com/DTS-STN/DECD-Design-System/blob/4cb48568622c8c09bb361a7097ef786a8a25d5fa/src/assets/wiki_images/errors%20mobile.png)
 
 # Usage 
 
