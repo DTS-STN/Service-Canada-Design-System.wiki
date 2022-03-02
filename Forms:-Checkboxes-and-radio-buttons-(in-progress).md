@@ -46,3 +46,4 @@ There are 2 types of labels.
 * Colours and styles should not be changed
 
 # How we created this component- 4A assessment 
+We altered checkboxes and radio buttons slightly from the canada.ca design system to match our other form elements such as text input fields. We also do not distinguish between larger checkboxes for forms and smaller checkboxes (tickboxes) for single items that can be checked, such as for confirmations. This was to maintain consistency within our forms.
