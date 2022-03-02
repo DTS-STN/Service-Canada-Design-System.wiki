@@ -11,6 +11,7 @@ Social media icons:
 
 ![Social Media Icons](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Social%20media%20icons-%20no%20title.png)
 
+
 # Usage
 ## When to use
 Start by checking out the general pattern and guidance on when to use icons from the [Canada.ca design system](https://design.canada.ca/common-design-patterns/icons.html) and refer to the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=111%3A10) for more information on icons.
@@ -29,6 +30,9 @@ When **sizing** an icon:
 For inclusivity purposes:
 * ensure icons are always accompanied by a visible text label.
 * avoid using icons with conflicting meanings.
+
+### Icon Libraries 
+If additional icons are required, designers can use icons from the [regular](https://fontawesome.com/search?s=regular) and [solid](https://fontawesome.com/search?s=solid) libraries from [Font Awesome.](https://fontawesome.com/icons) 
 
 ## 4A Assessment 
 We **augmented** the Canada.ca Design System with best practices for icons and imported icons from the [Core GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=0%3A1). We also **augmented** these icons by including a set of general use icons that are ready to be used in buttons, forms, etc.
