@@ -13,6 +13,9 @@ Check out the [Canada.ca design system](https://design.canada.ca/common-design-p
 * Breadcrumbs should be a maximum of 28 characters to avoid the breadcrumb wrapping onto a second line in mobile. 
 * Do not use an ellipses to shorten breadcrumbs. 
 
+### Collapsing breadcrumbs on mobile
+* When using breadcrumbs on mobile show only the first and last breadcrumb.
+
 # Accessibility 
 Do not use an ellipses for long breadcrumbs. Using an ellipses does not meet [WCAG standards. ](https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html) 
 
