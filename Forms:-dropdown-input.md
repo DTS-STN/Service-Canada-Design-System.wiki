@@ -22,7 +22,8 @@ Research suggest dropdowns can be cumbersome for users and should be avoided whe
 * Use clear concise language and common terms. 
 * Keep each answer to one line of text.
 * Only set default answers when you know that at least 90% of users will select that options. 
-* Do not default answers to say "please select." Leave them blank so that users can easily scan the form and see an answer has not been selected.  
+* Do not default answers to say "please select." Leave them blank so that users can easily scan the form and see an answer has not been selected. 
+* Ensure the dropdown does not block the form input label when expanded.  
 
 
 
