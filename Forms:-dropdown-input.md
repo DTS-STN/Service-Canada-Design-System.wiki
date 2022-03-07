@@ -6,12 +6,25 @@ A dropdown input field can be used for form inputs when users must select from a
 # Usage 
 
 ## When to use 
-* Only use the dropdown input field when there are more than 7 answers from users to choose from. 
+
+Research suggest dropdowns can be cumbersome for users and should be avoided when possible. 
+
+* Only use the dropdown input field when there are more than 7 answers for users to choose from. 
 * If there are more than 15 options always include the type ahead feature. 
 
 ## When not to use 
 * Avoid using a dropdown input field as a filtering feature.
-* Avoid using a dropdown for information that is highly familiar to users (example: birthday). 
+* Avoid using a dropdown for information that is highly familiar to users (example: birthday) or where typing may be faster. 
+
+## How to use 
+* Try to keep the list as small as possible. If necessary ask more questions beforehand to limit the number of options in a dropdown. 
+* Organize the answers in a way that makes sense. The answer do not always need to be in alphabetical order.
+* Use clear concise language and common terms. 
+* Keep each answer to one line of text.
+* Only set default answers when you know that at least 90% of users will select that options. 
+* Do not default answers to say "please select." Leave them blank so that users can easily scan the form and see an answer has not been selected.  
+
+
 
 # How we created this component- 4A assessment 
 
