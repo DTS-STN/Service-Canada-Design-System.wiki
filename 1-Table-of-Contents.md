@@ -67,7 +67,7 @@
 
 [Form template: review and submit](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-template:-review-and-submit-form)
 
-[HTTP Error Pages](https://github.com/DTS-STN/DECD-Design-System/wiki/HTTP-Error-Pages)
+[HTTP error pages](https://github.com/DTS-STN/DECD-Design-System/wiki/HTTP-Error-Pages)
 
 
 
