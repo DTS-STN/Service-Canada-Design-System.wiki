@@ -3,7 +3,7 @@ A horizontal series of links known as a “breadcrumb trail” gives people a se
 The links in the breadcrumb trail are not intended to reflect the path by which the visitor arrived at the current location. Rather, the links always represent the location of the current page as it stands in relation to the site’s user navigation model.
 
 # Overview 
-![Breadcrumb image mobile and desktop](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Breadcrumb%20cropped%20for%20wiki.png)
+![Breadcrumb image mobile and desktop](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Breadcrumbs-%20mobile%20and%20desktop.png)
  
 # Usage 
 Check out the [Canada.ca design system](https://design.canada.ca/common-design-patterns/breadcrumb-trail.html) to learn when and how to use the breadcrumb trail.
