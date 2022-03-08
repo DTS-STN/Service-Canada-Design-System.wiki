@@ -49,11 +49,14 @@
 [Forms: information accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion)
 
 [Forms: text input](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Text-input)
+
 [Heading 1](https://github.com/DTS-STN/DECD-Design-System/wiki/Heading-1)
 
 [Image (IMG)](https://github.com/DTS-STN/DECD-Design-System/wiki/Image-(IMG))
 
 [Labels](https://github.com/DTS-STN/DECD-Design-System/wiki/Labels)
+
+[Language toggle](https://github.com/DTS-STN/DECD-Design-System/wiki/Language-toggle)
 
 [Links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links)
 
