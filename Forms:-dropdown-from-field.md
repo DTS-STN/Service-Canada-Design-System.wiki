@@ -1,4 +1,5 @@
-IN PRGRESS
+IN PROGRESS
+
 A dropdown input field can be used for form inputs when users must select from a set number of answers.
 
 # Overview 
