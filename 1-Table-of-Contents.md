@@ -1,14 +1,14 @@
 # Articles 
 
-[Browser Support](https://github.com/DTS-STN/DECD-Design-System/wiki/Browser-Support)
+[Browser support](https://github.com/DTS-STN/DECD-Design-System/wiki/Browser-Support)
 
-[Device Support](https://github.com/DTS-STN/DECD-Design-System/wiki/Device-Support)
+[Device support](https://github.com/DTS-STN/DECD-Design-System/wiki/Device-Support)
 
-[Governing Standards](https://github.com/DTS-STN/DECD-Design-System/wiki/Governing-Standards)
+[Governing standards](https://github.com/DTS-STN/DECD-Design-System/wiki/Governing-Standards)
 
 # Guidelines 
 
-[Content Guide](https://github.com/DTS-STN/DECD-Design-System/wiki/Content-Guide) 
+[Content guide](https://github.com/DTS-STN/DECD-Design-System/wiki/Content-Guide) 
 
 # Styles 
 
@@ -18,7 +18,7 @@
 
 [Colour](https://github.com/DTS-STN/DECD-Design-System/wiki/Colour)
 
-[Grids/ Responsive Breakpoints](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids-and--responsive-breakpoints)
+[Grids/ responsive breakpoints](https://github.com/DTS-STN/DECD-Design-System/wiki/Grids-and--responsive-breakpoints)
 
 [Icons](https://github.com/DTS-STN/DECD-Design-System/wiki/Icons)
 
@@ -63,7 +63,9 @@
 
 # Templates
 
-[Form Template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template)
+[Form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template)
+
+[Form template: review and submit](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-template:-review-and-submit-form)
 
 [HTTP Error Pages](https://github.com/DTS-STN/DECD-Design-System/wiki/HTTP-Error-Pages)
 
