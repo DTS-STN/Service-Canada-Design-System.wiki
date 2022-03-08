@@ -32,6 +32,8 @@
 
 [Alerts](https://github.com/DTS-STN/DECD-Design-System/wiki/Alerts)  
 
+[Breadcrumb trail](https://github.com/DTS-STN/DECD-Design-System/wiki/Breadcrumb-trail)
+
 [Buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Buttons)  
 
 [Cards](https://github.com/DTS-STN/DECD-Design-System/wiki/Cards)
