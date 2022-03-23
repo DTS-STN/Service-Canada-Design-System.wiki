@@ -24,9 +24,10 @@ Research suggest dropdowns can be cumbersome for users and should be avoided whe
 * Keep each answer to one line of text.
 * Only set default answers when you know that at least 90% of users will select that options. 
 * Do not default answers to say "please select." Leave them blank so that users can easily scan the form and see an answer has not been selected. 
-* Ensure the dropdown does not block the form input label when expanded.  
+* Ensure the dropdown does not block the form input label when expanded.
+* Enable type ahead when there is more than 15 options available  
 
 
 
 # How we created this component- 4A assessment 
-
+We augmented the Canada.ca design system dropdown by changing the open/ closed state, changing the arrow icon, expanding the dropdown to 4 columns, using a consistent design for dropdown with or without typeahead and creating a mobile version. 
