@@ -33,7 +33,8 @@ Research suggest dropdowns can be cumbersome for users and should be avoided whe
 * Ensure the dropdown does not block the form input label when expanded.
 * Enable type ahead when there is more than 15 options available  
 
-
+# Related components 
+[Checkboxes and radio buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-checkboxes-and-radio-buttons)
 
 # How we created this component- 4A assessment 
 We augmented the Canada.ca design system dropdown by changing the open/ closed state, changing the arrow icon, expanding the dropdown to 4 columns, using a consistent design for dropdown with or without typeahead and creating a mobile version. 
