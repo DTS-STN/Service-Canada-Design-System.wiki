@@ -25,16 +25,16 @@ Research suggest dropdowns can be cumbersome for users and should be avoided whe
 
 ## How to use 
 * Try to keep the list as small as possible. If necessary ask more questions beforehand to limit the number of options in a dropdown. 
-* Organize the answers in a way that makes sense. The answer do not always need to be in alphabetical order.
+* Organize the answers in a way that makes sense. The options do not always need to be in alphabetical order.
 * Use clear concise language and common terms. 
 * Keep each answer to one line of text.
-* Only set default answers when you know that at least 90% of users will select that options. 
+* Only set default answers when you know that at least 90% of users will select that option. 
 * Do not default answers to say "please select." Leave them blank so that users can easily scan the form and see an answer has not been selected. 
 * Ensure the dropdown does not block the form input label when expanded.
-* Enable type ahead when there is more than 15 options available  
+* Enable typeahead when there is more than 15 options available.  
 
 # Related components 
 [Checkboxes and radio buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-checkboxes-and-radio-buttons)
 
 # How we created this component- 4A assessment 
-We augmented the Canada.ca design system dropdown by changing the open/ closed state, changing the arrow icon, expanding the dropdown to 4 columns, using a consistent design for dropdown with or without typeahead and creating a mobile version. 
+We augmented the Canada.ca design system dropdown by altering the open/ closed state, altering the dropdown icon, expanding the dropdown to 4 columns, using a consistent design for dropdown with or without typeahead and creating a mobile version. 
