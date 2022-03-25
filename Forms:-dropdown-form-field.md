@@ -17,7 +17,7 @@ A dropdown form field can be used for form inputs when users must select from a 
 Research suggest dropdowns can be cumbersome for users and should be avoided when possible. 
 
 * Only use the dropdown input field when there are more than 7 answers for users to choose from. 
-* If there are more than 15 options always include the type ahead feature. 
+* If there are more than 15 options always include the typeahead feature. 
 
 ## When not to use 
 * Avoid using a dropdown input field as a filtering feature.
