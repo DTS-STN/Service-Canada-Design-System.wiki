@@ -4,6 +4,9 @@ A dropdown input field can be used for form inputs when users must select from a
 
 # Overview 
 
+Desktop dropdown with no typeahead
+![drop down no type ahead](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/4%20column%20dropdown%20input%20-%20Desktop%20(no%20type%20ahead).png)
+
 # Usage 
 
 ## When to use 
