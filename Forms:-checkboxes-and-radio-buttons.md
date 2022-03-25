@@ -1,6 +1,6 @@
-IN PROGRESS * Checkboxes and radio buttons are form controls that help users select an answer to a question.
+Checkboxes and radio buttons are form controls that help users select an answer to a question.
 
-* **Please see the [form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template) to get started with creating your own forms and error messages.**
+**Please see the [form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template) to get started with creating your own forms and error messages.**
 
 # Overview
 
@@ -45,6 +45,9 @@ There are 2 types of labels.
 * The maximum amount of options you can provide is [INSERT #]
     * Remove any additional options if you need less than this amount
 * Colours and styles should not be changed
+
+# Related components
+[Dropdown from field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-dropdown-form-field)
 
 # How we created this component- 4A assessment 
 We altered checkboxes and radio buttons slightly from the canada.ca design system to match our other form elements such as text input fields. We also do not distinguish between larger checkboxes for forms and smaller checkboxes (tickboxes) for single items that can be checked, such as for confirmations. This was to maintain consistency within our forms.
