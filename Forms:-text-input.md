@@ -71,6 +71,9 @@ There are 2 types of input fields.
 ### Labels
 * On desktop, labels can span 8 columns long (~60 characters with no spaces) or less, regardless of the width of the input field
 
+### Help text 
+* Help text can be used to assist users and should be kept to two sentences or less.
+
 ### Input fields
 * Select an input field width based on the estimated length of the user's response (the input field width provides a hint to users as to how much text to write) 
     * For desktop input widths spanning 4, 5, or 6 columns, use 2 columns on mobile
