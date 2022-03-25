@@ -7,14 +7,7 @@
 * At its core, a text input consists of a label and the input field/text area.
 * A text input also consists of an [information icon and accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion) and an [inline error message](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages).
 
-### Desktop
-
-![form input](https://github.com/DTS-STN/DECD-Design-System/blob/f42bed8007e84b79bb41a3b22e488d7151020fad/src/assets/wiki_images/Form%20input%20and%20label%20-%20Desktop%20(1).png)
-
-### Mobile
-
-![form input mobile](https://github.com/DTS-STN/DECD-Design-System/blob/f42bed8007e84b79bb41a3b22e488d7151020fad/src/assets/wiki_images/Form%20input%20and%20label%20-%20Mobile.png)
-
+![Desktop and mobile form input component ](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Text%20input%20fields.png)
 
 ## Labels
 There are 2 types of labels.
