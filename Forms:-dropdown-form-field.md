@@ -1,6 +1,6 @@
-IN PROGRESS
-
 A dropdown input field can be used for form inputs when users must select from a set number of answers.
+
+**Please see the [form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template) to get started with creating your own forms and error messages.**
 
 # Overview 
 
