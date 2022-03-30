@@ -37,7 +37,7 @@ There are 2 types of labels.
 
 ## How to use
 ### Checkboxes
-You can use checkboxes if there are more than 7 options for the user to choose from. If there are more than 7 options consider asking more questions to filter down the number of options and using an exposed after pattern.
+You can use checkboxes if there are more than 7 options for the user to choose from but if there are more than 7 options consider asking more questions to filter down the number of options and using an exposed after pattern. If it is not possible to filter down the number of option you can categorize the options to make it easier for users to scan and choose their desired answers. 
 
 ### Labels and options
 * On desktop, text for labels and options (per checkbox/radio button) can span 8 columns long (~60 characters with no spaces) or less
