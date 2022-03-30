@@ -36,6 +36,8 @@ There are 2 types of labels.
 * See the [Canada.ca guidelines](https://design.canada.ca/common-design-patterns/checkboxes-radio-buttons.html) for when not to use
 
 ## How to use
+### Checkboxes
+You can use checkboxes if there are more than 7 options for the user to choose from. If there are more than 7 options consider asking more questions to filter down the number of options and using an exposed after pattern.
 
 ### Labels and options
 * On desktop, text for labels and options (per checkbox/radio button) can span 8 columns long (~60 characters with no spaces) or less
