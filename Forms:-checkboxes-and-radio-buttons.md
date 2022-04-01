@@ -39,8 +39,8 @@ There are 2 types of labels.
 
 ## How to use
 ### Labels and options
-* On desktop, text for labels and options (per checkbox/radio button) can span 8 columns long (~60 characters with no spaces) or less
-    * After 8 columns, press enter to break the text into 2 lines
+* On desktop, text for labels and options (per checkbox/radio button) can span 8 columns long (~60 characters with no spaces) or less.
+    * After 8 columns, press enter to break the text into 2 lines.
 
 ## Customizing checkbox and radio button fields
 * For radio buttons the maximum amount of options you can provide is 7.
