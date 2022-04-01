@@ -30,16 +30,14 @@ There are 2 types of labels.
 ## When to use
 * In forms 
 * Anywhere a user would need to select one option (radio buttons) or multiple options (checkboxes) from a list of options. 
-* A checkbox can be used when there is only one option to choose from (ex: agree to the terms and conditions, turning on a setting).
-* Only use radio button when there are 7 or fewer options for the user to choose from. If there are more than 7 consider asking more questions to filter down the results or use a [dropdown from field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-dropdown-form-field).
+* A **checkbox** can be used when there is only one option to choose from (ex: agree to the terms and conditions, turning on a setting).
+* You can use **checkboxes** if there are more than 7 options for the user to choose from but this is not recommended. Consider asking more questions to filter down the number of options. 
+* Only use **radio buttons** when there are 7 or fewer options for the user to choose from. If there are more than 7 consider asking more questions to filter down the results or use a [dropdown from field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-dropdown-form-field).
 
 ## When not to use
 * See the [Canada.ca guidelines](https://design.canada.ca/common-design-patterns/checkboxes-radio-buttons.html) for when not to use.
 
 ## How to use
-### Checkboxes
-You can use checkboxes if there are more than 7 options for the user to choose from but this is not recommended. Consider asking more questions to filter down the number of options. 
-
 ### Labels and options
 * On desktop, text for labels and options (per checkbox/radio button) can span 8 columns long (~60 characters with no spaces) or less
     * After 8 columns, press enter to break the text into 2 lines
