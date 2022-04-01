@@ -6,11 +6,11 @@ Checkboxes and radio buttons are form controls that help users select an answer 
 
 ## Checkboxes
 * A checkbox field consists of a label and the checkbox (selection) options.
-* It can also consists of an [information icon and accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion) and an [inline error message](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages). 
+* It can also consist of an [information icon and accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion) and an [inline error message](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages). 
 
 ## Radio buttons
 * A radio button consists of a label and the radio button (selection) options.
-* It can also consists of an [information icon and accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion) and an [inline error message](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages). 
+* It can also consist of an [information icon and accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion) and an [inline error message](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Error-Messages). 
 
 ## Labels
 There are 2 types of labels.
