@@ -44,8 +44,8 @@ There are 2 types of labels.
 
 ## Customizing checkbox and radio button fields
 * For radio buttons the maximum amount of options you can provide is 7.
-    * Remove any additional options if you need less than this amount
-* Colours and styles should not be changed
+    * Remove any additional options if you need less than this amount.
+* Colours and styles should not be changed.
 
 # Related components
 [Dropdown form field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-dropdown-form-field)
