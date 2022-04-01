@@ -34,7 +34,7 @@ There are 2 types of labels.
 * Only use radio button when there are 7 or fewer options for the user to choose from. If there are more than 7 consider asking more questions to filter down the results or use a dropdown form field. 
 
 ## When not to use
-* See the [Canada.ca guidelines](https://design.canada.ca/common-design-patterns/checkboxes-radio-buttons.html) for when not to use
+* See the [Canada.ca guidelines](https://design.canada.ca/common-design-patterns/checkboxes-radio-buttons.html) for when not to use.
 
 ## How to use
 ### Checkboxes
