@@ -17,7 +17,9 @@ Below are examples of when to use the different label types.
 * Use the **danger** label to indicate something is closed or a service is down. 
 
 ## When NOT to use
-* Avoid using the label "NEW" to bring attention to an item since the meaning of new is arbitrary. Use a different component to call attention to the item, such as a media call out card.  
+* Do not use labels in a list of links.
+* Avoid using the label "NEW" to bring attention to an item since the meaning of new is arbitrary. Use a different component to call attention to the item, such as a media call out card. 
+ 
 
 # How we created this component- 4A assessment 
 
