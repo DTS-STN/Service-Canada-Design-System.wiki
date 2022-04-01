@@ -29,7 +29,8 @@ There are 2 types of labels.
 
 ## When to use
 * In forms 
-* Anywhere a user would need to select one option (radio buttons) or multiple options (checkboxes). 
+* Anywhere a user would need to select one option (radio buttons) or multiple options (checkboxes) from a list of options. 
+* A checkbox can be used when there is only one option to choose from (ex: agree to the terms an conditions, turning on a setting).
 * Only use radio button when there are 7 or fewer options for the user to choose from. If there are more than 7 consider asking more questions to filter down the results or use a dropdown form field. 
 
 ## When not to use
@@ -37,7 +38,8 @@ There are 2 types of labels.
 
 ## How to use
 ### Checkboxes
-You can use checkboxes if there are more than 7 options for the user to choose from but this is not recommended. If there are more than 7 options: * * * * Consider asking more questions to filter down the number of options; OR
+You can use checkboxes if there are more than 7 options for the user to choose from but this is not recommended. If there are more than 7 options: 
+* Consider asking more questions to filter down the number of options; OR
 * If it is not possible to filter down the number of option, categorize the options to make it easier for users to scan and choose their desired answers. 
 
 ### Labels and options
