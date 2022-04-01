@@ -45,7 +45,7 @@ You can use checkboxes if there are more than 7 options for the user to choose f
     * After 8 columns, press enter to break the text into 2 lines
 
 ## Customizing checkbox and radio button fields
-* For radio buttons he maximum amount of options you can provide is 7.
+* For radio buttons the maximum amount of options you can provide is 7.
     * Remove any additional options if you need less than this amount
 * Colours and styles should not be changed
 
