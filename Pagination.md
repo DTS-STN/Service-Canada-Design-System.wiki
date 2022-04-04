@@ -13,5 +13,8 @@ Do not use pagination when splitting content across multiple pages. Consider a d
 ## How to use 
 Follow the [WET guidance](https://wet-boew.github.io/GCWeb/templates/search/test-pagination.html) on how to display pagination on different sized devices. 
 
-## How we created this component- 4A assessment
+# Related components 
+Subway navigation
+
+# How we created this component- 4A assessment
 We imported and accepted this component from the [GC Design Library.](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1101%3A13582)
