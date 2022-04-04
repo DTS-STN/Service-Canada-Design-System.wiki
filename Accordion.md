@@ -3,6 +3,7 @@ IN PROGRESS
 The accordion component allows content to be hidden until requested. 
 
 # Overview 
+![Desktop expand/ collapse](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Desktop%20expand%20and%20collapse.png)
 
 # Usage 
 ## When to use 
