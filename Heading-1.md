@@ -19,7 +19,7 @@ For more information visit [WCAG.](https://www.w3.org/WAI/tutorials/page-structu
 ### Customizing Heading 1 
 The colour of the red rule underline cannot be changed. Please use the colour built into the component. 
 
-#Related components 
+# Related components 
 
 [Accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Accordion)
 
