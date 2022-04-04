@@ -5,6 +5,7 @@ The accordion component allows content to be hidden until requested.
 # Overview 
 
 # Usage 
+Check out the [Canada.ca design system pattern](https://design.canada.ca/common-design-patterns/collapsible-content.html) for guidance on when and when not use. Additional guidance is below. 
 
 ## When to use 
 
