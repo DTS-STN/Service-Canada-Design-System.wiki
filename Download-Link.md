@@ -6,4 +6,12 @@ Download links are used for referencing and linking to non-HTML files on Canada.
 
 # Usage 
 
+Check out the [Canada.ca design system pattern](https://design.canada.ca/common-design-patterns/download-links.html) for usage guidance. 
+
+The download link component should be used when downloading is the primary call to action. When downloading is not the primary call to action you can use [links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links). 
+
+# Related components
+
+[Links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links)
+
 # How we created this component- 4A assessment 
