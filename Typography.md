@@ -35,6 +35,9 @@ Constrain text line length to 8 columns. This ensures that no lines extend beyon
 
 Page layouts may be wider than 8 columns. The line length restriction applies only to lines of text.
 
+# Related components 
+[Accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Accordion)
+
 # 4A Assessment
 We imported headings and body text details from the [Core GC Design Library](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=1026%3A11668) into the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=4%3A343), then **augmented** the styles with missing line heights, and **added** a new "display" typeface.
 
