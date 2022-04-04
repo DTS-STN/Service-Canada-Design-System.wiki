@@ -5,7 +5,7 @@ Pagination allows people to navigate through multiple pages.
 # Usage 
 
 ## When to use
-Pagination can be used when results (search results, directories, etc) need to be displayed across multiple pages. 
+Pagination is used when results (search results, directories, etc) need to be displayed across multiple pages. 
 
 ## When NOT to use 
 Do not use pagination when splitting content across multiple pages. Consider a different form of navigation, such as subway navigation.  
