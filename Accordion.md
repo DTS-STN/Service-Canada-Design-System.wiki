@@ -19,6 +19,8 @@ Instead of using an accordion:
 * use multiple pages to display the content. 
 * use [headings](https://github.com/DTS-STN/DECD-Design-System/wiki/Typography) to structure and separate the content. 
 
+Check out the [Canada.ca design system pattern](https://design.canada.ca/common-design-patterns/collapsible-content.html) for more guidance on when not to use the accordion. 
+
 ## How to use
 * Include only one topic per accordion.  
 
