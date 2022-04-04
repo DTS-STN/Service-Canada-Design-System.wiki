@@ -26,4 +26,5 @@ Check out the [Canada.ca design system pattern](https://design.canada.ca/common-
 
 # Related components 
 [Typography](https://github.com/DTS-STN/DECD-Design-System/wiki/Typography)
+
 [Heading 1](https://github.com/DTS-STN/DECD-Design-System/wiki/Heading-1)
