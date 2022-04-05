@@ -13,7 +13,7 @@ Check out the [Canada.ca design system pattern](https://design.canada.ca/common-
 Do not use the accordion component if: 
 * users need all the information on the page. 
 * users need to print the page. 
-* you want to call attention and ensure users will see the content.
+* you want to call attention to the content.
 
 Instead of using an accordion:
 * reduce the content that needs to be displayed.
