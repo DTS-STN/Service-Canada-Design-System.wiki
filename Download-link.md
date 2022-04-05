@@ -15,3 +15,4 @@ The download link component should be used when downloading is the primary call 
 [Links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links)
 
 # How we created this component- 4A assessment 
+We imported and accepted this component from the [GC Design Library.](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=545%3A273)
