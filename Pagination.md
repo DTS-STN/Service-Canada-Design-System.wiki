@@ -1,7 +1,7 @@
 Pagination allows people to navigate through multiple pages.
 
 # Overview 
-![Desktop pagination button example](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Pagination%20Buttons.png)
+![Desktop pagination button example](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Pagination-%20mobile%20and%20desktop.png)
 
 # Usage 
 
