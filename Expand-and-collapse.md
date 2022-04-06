@@ -1,5 +1,3 @@
-IN PROGRESS 
-
 The expand and collapse component allows content to be hidden until requested. 
 
 # Overview 
