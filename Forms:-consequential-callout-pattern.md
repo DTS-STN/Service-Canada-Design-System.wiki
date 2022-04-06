@@ -3,6 +3,9 @@ IN PROGRESS
 The consequential callout pattern is used in forms to inform the users of any impacts their selected answer may have.
 
 # Overview 
+![Consequential callout step 1](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/CC%20Step%201.png)
+
+![Consequential callout step 2](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/CC%20Step%202.png)
 
 # Usage 
 ## When to us 
