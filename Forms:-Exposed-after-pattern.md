@@ -3,6 +3,9 @@ IN PROGRESS
 The exposed after pattern is used in forms to show additional questions after a user has answered an additional set of questions. This limits the number of questions shown to help prevent users from feeling overwhelmed. 
 
 # Overview 
+![Exposed after step 1](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Exposed%20after%20step%201.png)
+
+![Exposed after step 2](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Exposed%20after%20step%202.png)
 
 # Usage 
 ## When to use
