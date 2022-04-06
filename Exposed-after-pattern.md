@@ -10,7 +10,7 @@ Use the exposed after pattern when:
 * there is more than one follow up questions.
 * follow up questions only pertinent to certain previous answers. 
 * follow up questions are different for certain answers.
-* the initial question is a radio button, checkbox or drop down form field. 
+* the initial question is a radio button, checkbox or dropdown form field. 
 
 ## When NOT to use 
 * Do not use the exposed after pattern when the initial question is a free form text field. 
