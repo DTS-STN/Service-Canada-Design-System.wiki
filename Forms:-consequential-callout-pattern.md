@@ -12,7 +12,7 @@ If the answer selected has an associated consequence, display the explanation in
 ![Consequential callout step 2](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/CC%20Step%202.png)
 
 # Usage 
-## When to us 
+## When to use 
 Use the consequential callout pattern when: 
 * you want to let users know the impact of their current form field selection. 
 * the form field input is a radio button, checkbox or dropdown. 
