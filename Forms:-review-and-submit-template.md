@@ -11,7 +11,7 @@ The review and submit template is used to allow users to check and confirm their
 # Usage 
 ## When to use
 * For smaller forms use this template after form completion and before users submit the form. 
-* For larger forms you use this template after each section. 
+* For larger forms use this template after each section. 
 
 ## How to use 
 * Always display all questions and answers to help reduce the error rate.
