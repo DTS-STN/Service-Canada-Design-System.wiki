@@ -1,6 +1,6 @@
 IN PROGRESS
 
-The exposed after pattern is used in forms to show additional questions after a user has answered an additional set of questions. This limits the number of questions shown to help prevent users from feeling overwhelmed. 
+The exposed after pattern is used in forms to show additional questions after a user has answered an initial set of questions. This limits the number of questions shown to help prevent users from feeling overwhelmed. 
 
 # Overview 
 ## Step 1 
