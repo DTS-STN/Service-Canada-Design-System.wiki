@@ -16,3 +16,6 @@ The review and submit template is used to allow users to check and confirm their
 ## How to use 
 * Always display all questions and answers to help reduce the error rate.
 * Always allow users the ability to go back and change their answers.
+
+## How we created this component- 4A assessment 
+This pattern is not included in the Canada.ca Design System. We created the pattern and added it the [DECD Extended Figma](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=2796%3A11063).
