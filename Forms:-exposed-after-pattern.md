@@ -14,8 +14,7 @@ If the answer selected has a follow up question display the additional question(
 # Usage 
 ## When to use
 Use the exposed after pattern when: 
-* there is more than one follow up questions.
-* follow up questions only pertinent to certain previous answers. 
+* follow up questions are only pertinent to certain previous answers. 
 * follow up questions are different for certain answers.
 * the initial question is a radio button, checkbox or dropdown form field. 
 
