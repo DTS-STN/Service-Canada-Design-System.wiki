@@ -27,5 +27,7 @@ Do not use the consequential callout pattern when:
 
 [Information accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-information-accordion)
 
+[Alerts](https://github.com/DTS-STN/DECD-Design-System/wiki/Alerts)
+
 # How we created this component- 4A assessment  
 This pattern is not included in the Canada.ca Design System. We created the pattern and added it the Extended Design System.
