@@ -1,0 +1,17 @@
+IN PROGRESS
+The review and submit template is used to allow users to check and confirm their answers before submitting a form. 
+
+# Overview
+
+![Review and submit desktop](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Review%20and%20submit%20template%20-%20Desktop.png)
+
+![Review and submit mobile](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Review%20and%20submit%20template%20-%20Mobile.png)
+
+# Usage 
+## When to use
+* For smaller forms use this template after form completion and before users submit the form. 
+* For larger forms you use this template after each section. 
+
+## How to use 
+* Always display all questions and answers to help reduce the error rate.
+* Always allow users the ability to go back and change their answers.
