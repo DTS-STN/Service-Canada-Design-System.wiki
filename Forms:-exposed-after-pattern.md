@@ -21,5 +21,5 @@ Use the exposed after pattern when:
 ## When NOT to use 
 * Do not use the exposed after pattern when the initial question is a free form text field. 
 
-# How we created this component- 4A assessment 
-This pattern is not included in the Canada.ca Design System. We created the pattern and added it the Extended Design System. [WILL BE LINKING TO STORYBOOK WHEN COMPLETE]
+# How we created this pattern- 4A assessment 
+This pattern is not included in the Canada.ca Design System. We created the pattern and added it the Extended Design System. [LINK TO STORYBOOK WHEN COMPLETE]
