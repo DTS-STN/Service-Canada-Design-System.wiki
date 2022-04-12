@@ -1,4 +1,4 @@
-Designers can use a [text input field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-text-input) or the [WET date picker](https://wet-boew.github.io/wet-boew-legacy/v3.0/demos/datepicker/datepicker-en.html) to allow a user to input a date.
+Use a [text input field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-text-input) or the [WET date picker](https://wet-boew.github.io/wet-boew-legacy/v3.0/demos/datepicker/datepicker-en.html) to allow a user to input a date.
 
 # Overview
 
