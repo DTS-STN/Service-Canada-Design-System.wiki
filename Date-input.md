@@ -1,20 +1,29 @@
-Designers can use a text form field or the WET date picker to allow a user to input a date.
+Designers can use a [text input field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-text-input) or the [WET date picker](https://wet-boew.github.io/wet-boew-legacy/v3.0/demos/datepicker/datepicker-en.html) to allow a user to input a date.
 
 # Overview
 
-## Text form field 
+## Text input field 
 
 ## WET date picker 
 
 # Usage 
 
-## Text form field 
+## Text input field 
 
 ### When to use 
+* Use a [text input field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-text-input) for date inputs that are familiar to the users (example: birthday) or far away from the present date.
+
+### How to use
+* Always include hint text that shows the format required. 
 
 ## WET date picker 
-### When to use 
+### When to use
+* Use a date picker for date inputs that are recent or in the future.
 
+### How to use 
+* Always allow users to input the date manually even if the calendar option is available.  
 
+# How we created this component 
+The date picker was accepted from the [Web Experience Toolkit](https://wet-boew.github.io/wet-boew-legacy/v3.0/demos/datepicker/datepicker-en.html) and the [text input field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-text-input) is a component within the DECD Extended Design System. 
 
 
