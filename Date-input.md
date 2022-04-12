@@ -6,7 +6,7 @@ Designers can use a [text input field](https://github.com/DTS-STN/DECD-Design-Sy
 ![text input field](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Text%20input%20fields-cropped.png)
 
 ## WET date picker 
-![WET Date Picker](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/WET%20Date%20Picker.png)
+![WET Date Picker](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/WET%20Date%20Picker.PNG)
 
 # Usage 
 
