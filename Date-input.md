@@ -16,7 +16,7 @@ Designers can use a [text input field](https://github.com/DTS-STN/DECD-Design-Sy
 * Use a [text input field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-text-input) for date inputs that are familiar to the users (example: birthday) or far away from the present date.
 
 ### How to use
-* Always include hint text that shows the format required. 
+* Always include help text that shows the format required. 
 
 ## WET date picker 
 ### When to use
