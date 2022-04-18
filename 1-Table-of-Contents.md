@@ -44,6 +44,8 @@
 
 [Download link](https://github.com/DTS-STN/DECD-Design-System/wiki/Download-link)
 
+[Expand and collapse](https://github.com/DTS-STN/DECD-Design-System/wiki/Expand-and-collapse)
+
 [Forms: checkboxes and radio buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Checkboxes-and-radio-buttons)
 
 [Forms: dropdown form field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-dropdown-form-field)
