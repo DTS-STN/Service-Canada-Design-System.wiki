@@ -4,5 +4,5 @@ All public-facing Government of Canada content is available in both official lan
 Check out the [Canada.ca design system pattern](https://design.canada.ca/common-design-patterns/language-toggle.html) for guidance around when and how to use the language toggle. 
 
 # How we created this component - 4A Assessment 
-This component was **accepted** from the Canada.ca design system library and can be found in the [Design System Starter Kit.](https://www.figma.com/file/5fFU4nLH24E0wRdOk3amPS/DECD-Design---Starter-Figma-File?node-id=78%3A1889) 
+This component was **accepted** from the Canada.ca design system library and it can be found in the [Design System Starter Kit.](https://www.figma.com/file/5fFU4nLH24E0wRdOk3amPS/DECD-Design---Starter-Figma-File?node-id=78%3A1889) 
 
