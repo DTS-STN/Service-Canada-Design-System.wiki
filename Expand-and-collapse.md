@@ -28,5 +28,7 @@ Check out the [Canada.ca design system pattern](https://design.canada.ca/common-
 
 [Heading 1](https://github.com/DTS-STN/DECD-Design-System/wiki/Heading-1)
 
+[Information accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-information-accordion)
+
 # How we created this component- 4A assessment 
 We imported and accepted this component from the [GC Design Library.](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library?node-id=131%3A223)
