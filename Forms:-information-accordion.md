@@ -29,7 +29,7 @@ An information accordion is used to provide users more information, help or deta
 * Otherwise, information accordions should not be changed - please maintain style and colours. 
 
 # Related Components 
-Expand/ collapse 
+[Expand and collapse](https://github.com/DTS-STN/DECD-Design-System/wiki/Expand-and-collapse)
 
 # How we created this component- 4A assessment
 We added this component to the Extended GC Design Library - DECD as it did not exist in the canada.ca design system or in the Core GC Design Library. We modelled it off of the behaviour of existing forms in Service Canada. As it does not function on hover, it is accessible on mobile as well. 
