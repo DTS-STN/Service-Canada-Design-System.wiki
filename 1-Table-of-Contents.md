@@ -38,6 +38,8 @@
 
 [Cards](https://github.com/DTS-STN/DECD-Design-System/wiki/Cards)
 
+[Date input](https://github.com/DTS-STN/DECD-Design-System/wiki/Date-input)
+
 [Dividers](https://github.com/DTS-STN/DECD-Design-System/wiki/Dividers)
 
 [Forms: checkboxes and radio buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Checkboxes-and-radio-buttons)
