@@ -21,9 +21,5 @@ Dividers are used to divide content when using whitespace isn't enough.
 * Dividers can be used to separate content in a card, table and or content area.
 * Extend the length of dividers to meet your needs. 
 
-# Example
-
-![Horizontal divider example](https://github.com/DTS-STN/DECD-Design-System/blob/master/src/assets/wiki_images/Horizontal%20divider%20example.PNG)
-
 # How we created this component- 4A Assessment
 We added line dividers, as they did not exist in the Canada.ca Design system or the Core GC Design Library. This component can be found in the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=380%3A269). 
