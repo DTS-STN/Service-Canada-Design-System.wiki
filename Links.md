@@ -47,6 +47,9 @@ Colour
 * Footer links located in the blue footer should be **white.** 
 * If the footer link is on white background use **blue 70b.**
 
+# Related components
+[Buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Buttons)
+
 # How we created this component- 4A Assessment
 
 We assessed all link types used across Canada.ca and augmented them by grouping them into 5 link types which can be found in the [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=0%3A1). We altered some line heights and font styles to create better consistency. 
