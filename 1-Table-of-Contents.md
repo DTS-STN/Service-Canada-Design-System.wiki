@@ -78,6 +78,8 @@
 
 # Templates
 
+[Basic page layout](https://github.com/DTS-STN/DECD-Design-System/wiki/Basic-page-layout)
+
 [Form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template)
 
 [Form template: review and submit](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-template:-review-and-submit-form)
