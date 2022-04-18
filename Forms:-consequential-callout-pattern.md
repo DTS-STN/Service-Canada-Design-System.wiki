@@ -23,7 +23,6 @@ Do not use the consequential callout pattern when:
 * providing information that will help the user properly and accurately answer the question.
 
 # Related components 
-[Text input](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-text-input)
 
 [Information accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-information-accordion)
 
