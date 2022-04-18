@@ -42,6 +42,8 @@
 
 [Dividers](https://github.com/DTS-STN/DECD-Design-System/wiki/Dividers)
 
+[Download link](https://github.com/DTS-STN/DECD-Design-System/wiki/Download-link)
+
 [Forms: checkboxes and radio buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Checkboxes-and-radio-buttons)
 
 [Forms: dropdown form field](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-dropdown-form-field)
