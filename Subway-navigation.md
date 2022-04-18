@@ -5,7 +5,7 @@ Subway navigation can help break up long and complex content into sections that 
 # Usage 
 Check out the [Canada.ca design system pattern](https://design.canada.ca/common-design-patterns/subway-navigation.html) for guidance around when and how to use subway navigation.
 
-# Related patterns
+# Related components
 [Pagination](https://github.com/DTS-STN/DECD-Design-System/wiki/Pagination)
 
 # How we created this component- 4A assessment 
