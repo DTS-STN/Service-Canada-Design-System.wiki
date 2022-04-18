@@ -72,6 +72,8 @@
 
 [Forms: consequential callout](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-consequential-callout-pattern)
 
+[Forms: exposed after](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-exposed-after)
+
 # Templates
 
 [Form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template)
