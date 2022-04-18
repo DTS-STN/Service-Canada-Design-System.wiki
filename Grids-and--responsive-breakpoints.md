@@ -21,7 +21,7 @@ When designing for phone, use a **Figma artboard size width of 320px**, with a *
 
 # Usage
 Start by checking out the [Canada.ca design system](https://design.canada.ca/styles/layouts.html) for guidance on layouts. 
-The full grid layouts (including the additional tablet and phone layouts) can be found in the [Extended GC Design Library - DECD.] (https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480).
+The full grid layouts (including the additional tablet and phone layouts) can be found in the [Extended GC Design Library - DECD.](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=198%3A480).
 
 # 4A Assessment
 We **augmented** the Canada.ca design system [existing layout guidance](https://design.canada.ca/styles/layouts.html) with grids for tablets and phones, as well as additional details around column sizes. All grid layouts use Bootstrap 3 grids (same as the GCDS).
