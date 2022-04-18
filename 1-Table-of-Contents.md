@@ -68,6 +68,8 @@
 
 [Links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links)
 
+[Pagination](https://github.com/DTS-STN/DECD-Design-System/wiki/Pagination)
+
 # Patterns 
 
 [Forms: consequential callout](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-consequential-callout-pattern)
