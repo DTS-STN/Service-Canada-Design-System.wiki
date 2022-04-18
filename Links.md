@@ -49,6 +49,7 @@ Colour
 
 # Related components
 [Buttons](https://github.com/DTS-STN/DECD-Design-System/wiki/Buttons)
+[Download link](https://github.com/DTS-STN/DECD-Design-System/wiki/Download-link)
 
 # How we created this component- 4A Assessment
 
