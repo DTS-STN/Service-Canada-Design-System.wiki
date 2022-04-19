@@ -54,8 +54,6 @@
 
 [Forms: information accordion](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Information-Accordion)
 
-[Forms: review and submit template](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-review-and-submit-template)
-
 [Forms: text input](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-Text-input)
 
 [Heading 1](https://github.com/DTS-STN/DECD-Design-System/wiki/Heading-1)
@@ -82,7 +80,7 @@
 
 [Form template](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-Template)
 
-[Form template: review and submit](https://github.com/DTS-STN/DECD-Design-System/wiki/Form-template:-review-and-submit-form)
+[Form template: review and submit](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-review-and-submit-template)
 
 [HTTP error pages](https://github.com/DTS-STN/DECD-Design-System/wiki/HTTP-Error-Pages)
 
