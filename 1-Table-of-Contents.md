@@ -72,7 +72,7 @@
 
 [Content guidance: consequential callout](https://github.com/DTS-STN/DECD-Design-System/wiki/Content-guidance:-consequential-callout)
 
-[Content guidance: exposed after](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-exposed-after)
+[Content guidance: exposed after](https://github.com/DTS-STN/DECD-Design-System/wiki/Content-guidance:-exposed-after)
 
 # Templates
 
