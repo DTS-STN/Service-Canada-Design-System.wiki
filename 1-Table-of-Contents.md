@@ -70,9 +70,9 @@
 
 # Patterns 
 
-[Forms: consequential callout](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-consequential-callout-pattern)
+[Content guidance: consequential callout](https://github.com/DTS-STN/DECD-Design-System/wiki/Content-guidance:-consequential-callout)
 
-[Forms: exposed after](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-exposed-after)
+[Content guidance: exposed after](https://github.com/DTS-STN/DECD-Design-System/wiki/Forms:-exposed-after)
 
 # Templates
 
