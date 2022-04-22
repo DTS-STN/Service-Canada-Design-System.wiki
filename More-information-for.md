@@ -1,4 +1,5 @@
 # Overview 
+![More information for](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/More%20Information%20For.png)
 
 # Usage
 Check out the [Canada.ca pattern](https://github.com/DTS-STN/DECD-Design-System/wiki/Social-media-feeds) for guidance on when and how to use the more information for component.
