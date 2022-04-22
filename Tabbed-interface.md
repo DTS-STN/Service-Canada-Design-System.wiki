@@ -1,6 +1,8 @@
 The tabbed interface pattern separates related content into different panes that are viewable one at a time when the respective tab is clicked.
 
 # Overview 
+## Desktop 
+![Tabbed interface for desktop](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Tabbed%20Interface-%20desktop.png)
 
 ## Mobile 
 ![Tabbed interface for mobile ](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Tabbed%20Interface-%20mobile%20(2).png)
