@@ -1,6 +1,7 @@
 The related links pattern is a list of links to content that is related to the page on which it appears.
 
 # Overview 
+![Related links](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Related%20Links.png)
 
 # Usage 
 Check out the [Canada.ca pattern](https://github.com/DTS-STN/DECD-Design-System/wiki/Social-media-feeds) for guidance on when and how to use the related links component.
