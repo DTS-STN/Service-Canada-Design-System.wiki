@@ -1,5 +1,9 @@
-# Overview
 The [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=1126%3A215) contains error page templates for each of 401, 410, 500, and 503 error types in French, English, Bilingual, for desktop and mobile, and for the authenticated and non-authenticated spaces. The bilingual error pages are used when the website cannot determine the user's language preferences, and so the header and footer are removed from these pages. 
+
+# Overview
+
+
+The [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=1126%3A215) contains all error page templates. 
 
 # Usage
 
