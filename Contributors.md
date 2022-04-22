@@ -1,4 +1,5 @@
 # Overview 
+![Contributors](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Contributors.png)
 
 # Usage 
 Check out the [Canada.ca pattern](https://design.canada.ca/common-design-patterns/contributors.html) for guidance on when and how to use the contributors component.
