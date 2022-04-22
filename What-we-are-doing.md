@@ -1,6 +1,7 @@
 What we are doing is a pattern that presents links to content that provides background or explanations of GC activities in support of creating or improving public policy.
 
 # Overview 
+![What we are doing](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/What%20we%20are%20doing.png)
 
 # Usage 
 Check out the [Canada.ca pattern](https://design.canada.ca/common-design-patterns/what-we-are-doing.html) for guidance on when and how to use the pattern.
