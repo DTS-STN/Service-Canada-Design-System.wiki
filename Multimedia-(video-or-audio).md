@@ -1,5 +1,8 @@
 Multimedia is time-based media of a visual or auditory nature that complements or enhances text, including video clips and audio recordings.
 
+# Overview 
+![Multimedia](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Multimedia.png)
+
 # Usage 
 Check out the [Canada.ca pattern](https://design.canada.ca/common-design-patterns/multimedia.html) for guidance on when and how to use the multimedia component.
 
