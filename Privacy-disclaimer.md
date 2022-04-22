@@ -1,7 +1,7 @@
 The disclaimer expand/collapse pattern ensures that terms of use, privacy statements and similar forms of disclaimer are available where required, but do not obstruct access to the main content of the page.
 
 # Overview 
-
+![Privacy disclaimer](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Privacy%20Disclaimer.png)
 
 # Usage 
 Check out the [Canada.ca pattern](https://design.canada.ca/common-design-patterns/privacy-disclaimer.html) for guidance on when and how to use the privacy disclaimer. 
