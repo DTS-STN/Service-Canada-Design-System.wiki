@@ -1,6 +1,7 @@
 The Share this page component is intended to allow people to share the content of the page to other users.
 
 # Overview 
+![Share this page](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Share%20this%20page.png)
 
 # Usage 
 Check out the [Canada.ca pattern](https://design.canada.ca/common-design-patterns/share-page.html) for guidance on when and how to use the share this page component. 
