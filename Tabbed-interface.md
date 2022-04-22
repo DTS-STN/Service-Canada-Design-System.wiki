@@ -2,6 +2,9 @@ The tabbed interface pattern separates related content into different panes that
 
 # Overview 
 
+## Mobile 
+![Tabbed interface for mobile ](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Tabbed%20Interface-%20mobile%20(2).png)
+
 # Usage
 Check out the [Canada.ca pattern](https://design.canada.ca/common-design-patterns/tabbed-interface.html) for guidance on when and how to use the tabbed interface.
 
