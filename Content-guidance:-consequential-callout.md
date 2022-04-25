@@ -31,4 +31,4 @@ Do not use the consequential callout pattern when:
 [Alerts](https://github.com/DTS-STN/DECD-Design-System/wiki/Alerts)
 
 # How we created this pattern- 4A assessment  
-This pattern is not included in the Canada.ca Design System. We created the pattern and added it the Extended Design System. [LINK TO STORYBOOK WHEN COMPLETE]
+This pattern is not included in the Canada.ca Design System. We created the pattern from components in the Extended Design System.
