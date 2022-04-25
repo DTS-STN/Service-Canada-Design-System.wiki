@@ -11,6 +11,8 @@ Display questions as normal.
 If the answer selected has an associated consequence, display the explanation in an alert pattern. 
 ![Consequential callout step 2](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/CC%20Step%202.png)
 
+You can see how the exposed after pattern works in [storybook.](https://dts-stn.github.io/DECD-Design-System/main/?path=/docs/story-examples-consequential-callout--default)
+
 # Usage 
 ## When to use 
 Use the consequential callout pattern when: 
