@@ -11,6 +11,8 @@ Display question as normal.
 If the answer selected has a follow up question display the additional question(s).
 ![Exposed after step 2](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Exposed%20after%20step%202.png)
 
+You can see how the exposed after pattern works in [storybook.](https://dts-stn.github.io/DECD-Design-System/main/?path=/story/story-examples-exposed-after-pattern--default)
+
 # Usage 
 ## When to use
 Use the exposed after pattern when: 
@@ -22,4 +24,4 @@ Use the exposed after pattern when:
 * Do not use the exposed after pattern when the initial question is a free form text field. 
 
 # How we created this pattern- 4A assessment 
-This pattern is not included in the Canada.ca Design System. We created the pattern and added it the Extended Design System. [LINK TO STORYBOOK WHEN COMPLETE]
+This pattern is not included in the Canada.ca Design System. We created the pattern from components in the Extended Design System. 
