@@ -1,7 +1,17 @@
 The [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=1126%3A215) contains error page templates for each of 401, 410, 500, and 503 error types in French, English, Bilingual, for desktop and mobile, and for the authenticated and non-authenticated spaces. The bilingual error pages are used when the website cannot determine the user's language preferences, and so the header and footer are removed from these pages. 
 
 # Overview
+## Authenticated desktop
+![Error template for authenticated desktop](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Authenticated%20desktop%20400.png)
 
+## Authenticated mobile 
+![Error Authenticated mobile](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Authenticated%20mobile%20400.png)
+
+## Unauthenticated desktop
+![Unauthenticated 400 desktop](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Unathenticated%20Desktop%20400.png)
+
+## Unauthenticated mobile
+![Unauthenticated 400 mobile](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/Unauthenticated%20mobile%20400.png)
 
 The [Extended GC Design Library - DECD](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Design-System-Extended?node-id=1126%3A215) contains all error page templates. 
 
