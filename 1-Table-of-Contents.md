@@ -38,7 +38,13 @@
 
 [Cards](https://github.com/DTS-STN/DECD-Design-System/wiki/Cards)
 
+[Contact information(https://github.com/DTS-STN/DECD-Design-System/wiki/Contact-information)
+
+[Contributors](https://github.com/DTS-STN/DECD-Design-System/wiki/Contributors)
+
 [Date input](https://github.com/DTS-STN/DECD-Design-System/wiki/Date-input)
+
+[Date modified](https://github.com/DTS-STN/DECD-Design-System/wiki/Date-modified)
 
 [Dividers](https://github.com/DTS-STN/DECD-Design-System/wiki/Dividers)
 
@@ -60,13 +66,31 @@
 
 [Image (IMG)](https://github.com/DTS-STN/DECD-Design-System/wiki/Image-(IMG))
 
+[In page table of contents](https://github.com/DTS-STN/DECD-Design-System/wiki/In-page-table-of-contents)
+
 [Labels](https://github.com/DTS-STN/DECD-Design-System/wiki/Labels)
 
 [Language toggle](https://github.com/DTS-STN/DECD-Design-System/wiki/Language-toggle)
 
 [Links](https://github.com/DTS-STN/DECD-Design-System/wiki/Links)
 
+[More information for](https://github.com/DTS-STN/DECD-Design-System/wiki/More-information-for)
+
+[Multimedia](https://github.com/DTS-STN/DECD-Design-System/wiki/Multimedia-(video-or-audio))
+
 [Pagination](https://github.com/DTS-STN/DECD-Design-System/wiki/Pagination)
+
+[Privacy disclaimer](https://github.com/DTS-STN/DECD-Design-System/wiki/Privacy-disclaimer)
+
+[Related link](https://github.com/DTS-STN/DECD-Design-System/wiki/Related-links)
+
+[Social media feeds](https://github.com/DTS-STN/DECD-Design-System/wiki/Social-media-feeds)
+
+[Subway navigation](https://github.com/DTS-STN/DECD-Design-System/wiki/Subway-navigation)
+
+[Tabbed interface](https://github.com/DTS-STN/DECD-Design-System/wiki/Tabbed-interface)
+
+[What we are doing](https://github.com/DTS-STN/DECD-Design-System/wiki/What-we-are-doing)
 
 # Patterns 
 
