@@ -38,7 +38,7 @@
 
 [Cards](https://github.com/DTS-STN/DECD-Design-System/wiki/Cards)
 
-[Contact information(https://github.com/DTS-STN/DECD-Design-System/wiki/Contact-information)
+[Contact information](https://github.com/DTS-STN/DECD-Design-System/wiki/Contact-information)
 
 [Contributors](https://github.com/DTS-STN/DECD-Design-System/wiki/Contributors)
 
