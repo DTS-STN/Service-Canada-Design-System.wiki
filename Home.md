@@ -9,7 +9,7 @@ Welcome to the design system wiki!
 * Supports product teams to deliver a consistent experience for all digital service users in line with the Digital Service Standard
 
 **The design system is made up of three main parts:**
-* Figma libraries (Starter kit, Extended GC Design Library - DECD, and GC Design system (CORE))
+* Figma libraries (Extended GC Design Library - DECD and GC Design system (CORE))
 * Design system documentation & guidance (this Wiki)
 * React components in a GitHub Repo 
 
@@ -81,6 +81,11 @@ The designs and code that make up the building blocks of the design system. Thes
 **Guidelines**
 
 Content that explains how to best choose or use components to achieve design goals and a repeatable, validated user experience. Examples include: What kind of form do you need? Designing engaging landing pages, Choosing the right header, Effective table design, etc.
+
+***
+**Patterns**
+
+The interaction of components in a user flow to achieve design goals and repeatable, validated user experience. Examples include: consequential callout, exposed after, etc.
 
 ***
 **Templates**
