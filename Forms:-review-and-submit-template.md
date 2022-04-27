@@ -1,4 +1,3 @@
-IN PROGRESS
 The review and submit template is used to allow users to check and confirm their answers before submitting a form. 
 
 # Overview
