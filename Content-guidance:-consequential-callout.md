@@ -1,5 +1,3 @@
-IN PROGRESS
-
 The consequential callout pattern is used in forms to inform the users of any impacts their selected answer may have.
 
 # Overview 
