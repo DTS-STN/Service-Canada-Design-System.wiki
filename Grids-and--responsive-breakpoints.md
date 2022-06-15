@@ -25,3 +25,8 @@ The full grid layouts (including the additional tablet and phone layouts) can be
 
 # 4A Assessment
 We **augmented** the Canada.ca design system [existing layout guidance](https://design.canada.ca/styles/layouts.html) with grids for tablets and phones, as well as additional details around column sizes. All grid layouts use Bootstrap 3 grids (same as the GCDS).
+
+When designing for phone, we use a 320px grid for a number of reasons: 
+* Scaling up is easier than scaling down, which can have variable results
+* Phone sizes vary widely across users, while the smaller grid may mean that user testing with Figma prototypes may result in a less than accurate representation; this is addressed in the coded product where it is responsive
+* Designing for a screen size up excludes the experience of those using phones at a smaller screen size in the coded product 
