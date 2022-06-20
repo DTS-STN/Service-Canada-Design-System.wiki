@@ -16,6 +16,6 @@ Use a [date picker](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-G
 # How we created this component 
 The date picker was added to the Extended GC Design library - DECD based on best practice research, as it did not exist in the Canada.ca design system. 
 
-An alternative is the [WET calendar date picker] (https://wet-boew.github.io/wet-boew-legacy/v3.0/demos/datepicker/datepicker-en.html). However, note that calendar date pickers should only be used to select dates close to the present time (within the same year). They can be frustrating for users who choose dates far in advance because they require too much navigation to get to the desired input; for these users, it would be faster to simply type the year.  
+An alternative is the [WET calendar date picker](https://wet-boew.github.io/wet-boew-legacy/v3.0/demos/datepicker/datepicker-en.html). However, note that calendar date pickers should only be used to select dates close to the present time (within the same year). They can be frustrating for users who choose dates far in advance because they require too much navigation to get to the desired input; for these users, it would be faster to simply type the year.  
 
 
