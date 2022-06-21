@@ -3,7 +3,7 @@ Use a [date picker](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-G
 # Overview
 
 ## Date picker
-[](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/date%20picker.png)
+![image of date picker component with month, day and year text inputs](https://github.com/DTS-STN/DECD-Design-System/blob/main/src/assets/wiki_images/date%20picker.png)
 
 # Usage 
 
