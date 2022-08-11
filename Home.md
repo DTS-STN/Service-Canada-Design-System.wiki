@@ -20,7 +20,7 @@ Welcome to the design system wiki!
 
 This library contains the approved Canada.ca components. Check out the library [here](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library). 
  
-### Extended GC Design Library- DECD
+### Service Canada Design System
 
 This library contains the proposed components and are good for prototyping and user testing. Any components that have been alters, augments, or added can be found in this library. Check out the library [here](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=0%3A1). 
 
