@@ -9,7 +9,7 @@ Welcome to the design system wiki!
 * Supports product teams to deliver a consistent experience for all digital service users in line with the Digital Service Standard
 
 **The design system is made up of three main parts:**
-* Figma libraries (Service Canada Design System and GC Design system (CORE))
+* Figma libraries (Extended GC Design Library and GC Design system (CORE))
 * Design system documentation & guidance (this Wiki)
 * React components in a GitHub Repo 
 
@@ -20,7 +20,7 @@ Welcome to the design system wiki!
 
 This library contains the approved Canada.ca components. Check out the library [here](https://www.figma.com/file/TodbPq5LF1G6l1E3Kx2qPP/GC-Design-Library). 
  
-### Service Canada Design System
+### Extended GC Design Library 
 
 This library contains the proposed components and are good for prototyping and user testing. Any components that have been alters, augments, or added can be found in this library. Check out the library [here](https://www.figma.com/file/YFz6bzcX1DSAQfu4BSfm6G/Extended-GC-Design-Library---DECD?node-id=0%3A1). 
 
