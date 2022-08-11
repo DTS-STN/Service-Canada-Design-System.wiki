@@ -40,7 +40,7 @@ Please see the [Dev Resources](https://github.com/DTS-STN/DECD-Design-System/wik
 **After you have enabled the libraries:** 
 * Components from both libraries can be found in the assets panel on the left. 
 * Styles can be selected from the right panel under the 4-dots icons beside each respective label.
-* Use components and styles from the Extended GC Design Library- DECD first. Only use components and styles from the GC Design Library (Core) if you cannot find what you need in the DECD library. 
+* Use components and styles from the Service Canada Design System first. Only use components and styles from the GC Design Library (Core) if you cannot find what you need in the Service Canada Design System. 
 * This starter kit file contains basic screen templates (in both languages and both authenticated and non-authenticated) to provide a starting point for your designs. 
 * Refer to the documentation provided when implementing a component. 
  
